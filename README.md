@@ -1,88 +1,49 @@
-# 🇮🇹 Italian Course — Nuovo Espresso 1
+# Italian Course
 
-A beginner-friendly course organized **one textbook lesson at a time**. Each textbook lesson has a small folder with a clear overview, grammar, vocabulary and exercises.
+**Learn Italian for real conversations — from your first introduction to everyday life in Italy.**
 
-## Start learning
+Start with greetings and personal information, then build towards ordering food, making plans, travelling, describing routines and talking about family. The A1 course combines dialogues, illustrated vocabulary, grammar explanations and exercises, with guided speaking and writing practice.
 
-**[A1 — Open the course menu](a1/README.md)**
+### Start here
 
-**[Lezione 1 — Primi contatti (first focus)](a1/lesson-01/lesson.md)**
+**[Explore the A1 course →](a1/README.md)** · **[Begin Lesson 1 →](a1/lesson-01/README.md)**
 
-The book contains ten lessons. The course is being **refined gradually**, beginning with Lezione 1. All ten lessons now have four-file modules; ongoing reviews may refine their source references and companion exercises.
+## A1 · Course overview
 
-## Our two sources
+| | Lesson | What you will practise |
+|---|---|---|
+| 01 | [Primi contatti](a1/lesson-01/README.md) | Greetings, introductions, spelling and nationalities |
+| 02 | [Io e gli altri](a1/lesson-02/README.md) | Work, languages, where you live and people's ages |
+| 03 | [Buon appetito!](a1/lesson-03/README.md) | Café and restaurant conversations, orders and preferences |
+| 04 | [Tempo libero](a1/lesson-04/README.md) | Hobbies, time, invitations and weekly plans |
+| 05 | [In albergo](a1/lesson-05/README.md) | Reservations, accommodation, prices and problems |
+| 06 | [In giro per l'Italia](a1/lesson-06/README.md) | Cities, landmarks, directions and opening hours |
+| 07 | [Andiamo in vacanza!](a1/lesson-07/README.md) | Holidays, past events, weather and travel stories |
+| 08 | [Sapori d'Italia](a1/lesson-08/README.md) | Food shopping, quantities, ingredients and recipes |
+| 09 | [Vita quotidiana](a1/lesson-09/README.md) | Daily routines, schedules, invitations and celebrations |
+| 10 | [La famiglia](a1/lesson-10/README.md) | Family relationships, descriptions, possessives and comparisons |
 
-| Source | Role |
+## Inside every lesson
+
+Each lesson has a **[study guide](a1/lesson-01/README.md)** with a visual topic map and completion checklist, plus four resources:
+
+| Resource | What it contains |
 |---|---|
-| **Nuovo Espresso 1** | Primary lesson sequence and teaching structure: introductory/main course through the review on p. 144; the exercise section begins at p. 145 |
-| **Nuovo Espresso 1 Glossario** | 65-page Italian–Persian vocabulary reference, organized by the textbook lessons |
+| **Lesson** | Conversations, situations, textbook illustrations and guided practice |
+| **Vocabulary** | English meanings; noun articles and plurals; adjective forms; verb conjugations |
+| **Grammar** | Rules, examples and patterns for constructing your own sentences |
+| **Exercises** | Questions, applied tasks, answer checks and speaking/writing practice |
 
-**Source files differ in length:** the selected *Nuovo_Espresso_1.pdf* has **239 PDF pages**, including the chapter exercises. The alternate uploaded *Nuovo_Espresso_1(2).pdf* has **150 pages** and cuts off early in the exercise section. Chapter pages are verified against the 239-page file; the shorter scan retains the main lesson material through p. 144.
+A useful way to study is **read and listen → recall vocabulary → apply grammar → solve exercises → speak without notes**. Revisit your mistakes the following day and again later in the week.
 
-No other textbooks are in scope for this phase. We will build later lessons only when their pages and corresponding glossary sections have been checked.
+## By the end of A1
 
-## How each lesson folder works
+You should be able to introduce yourself and others, handle common café, shop and hotel exchanges, ask for directions, describe your free time and daily routine, talk about a past trip, and write simple personal messages. Each lesson's checklist shows what to practise before continuing.
 
-```text
-a1/
-└── lesson-01/
-    ├── lesson.md       # overview and source pages
-    ├── grammar.md      # explanations and examples
-    ├── vocabulary.md   # selected glossary words
-    └── exercise.md     # self-check and speaking tasks
-```
+## Textbook and sources
 
-We develop chapters from the two supplied PDFs; Lezioni 1–10 now have four-file folders.
+The course follows *Nuovo Espresso 1* (Lessons 1–10), with original companion explanations, exercises and lesson-specific illustrations. The textbook and its glossary inform the topics and progression; they are not redistributed as complete books. Some lesson images are cropped from the source textbook; their provenance and permissions are described in [A1 photo credits](a1/PHOTO_CREDITS.md). Use a lawfully obtained copy of the textbook and authorized audio where the activities call for them.
 
-## How to use each lesson
+The course files are Markdown and can be studied directly on GitHub; no software installation is needed. The repository is public, so keep personal performance notes and recordings private.
 
-1. **Open the lesson** from the [A1 menu](a1/README.md).
-2. **Study the book pages** listed in that lesson using your own copy.
-3. **Learn vocabulary in context**, with Italian, English, and selected Persian meanings from the glossary.
-4. **Understand one grammar point** with original examples.
-5. **Practise:** try the built-in questions, then click **Show answer** to check.
-6. **Speak:** read the short original dialogue aloud. True shadowing needs an authorized audio source.
-7. **Review:** revisit difficult items; keep personal progress in a private journal.
-
-GitHub renders the lesson pages and clickable answer reveals in a browser. No account or installation is needed to read them.
-
-<details>
-<summary><strong>Optional: download and edit locally</strong></summary>
-
-Install [Git](https://git-scm.com/downloads) and optionally [VS Code](https://code.visualstudio.com/).
-
-```bash
-git clone https://github.com/pmembari/italian-course.git
-cd italian-course
-code .
-```
-
-If `code .` is unavailable, open the directory manually. Use `git pull --ff-only` to retrieve future revisions. Keep private records outside this public checkout.
-
-</details>
-
-<details>
-<summary><strong>Optional: learn with an AI tutor</strong></summary>
-
-Give your tutor the URL of **one** lesson and ask it to teach step by step, wait for your answers, and explain errors before moving on. AI chat does not save progress automatically.
-
-</details>
-
-## How this repository will grow
-
-We will work **incrementally**, not generate a whole course at once:
-
-- **First:** verify Lezione 1 coverage (PDF pp. 3–16: contents p. 3, introduction p. 4, lesson material pp. 5–16) and the glossary's Lezione 1 portion (glossary pp. 1–7).
-- **Next:** improve its explanations and original exercises in small, verifiable updates.
-- **Then:** continue improving Lezioni 2–5 and move to Lezione 6 in book order.
-- **Later:** revisit the separate exercise pages and checkpoints where available.
-
-## Photographs
-
-A1 Lessons 1–5 use real-world photos from Wikimedia Commons instead of abstract SVG vocabulary cards. [Photo credits, original files and license details](a1/PHOTO_CREDITS.md). The book's copyrighted illustrations remain in the original textbook.
-
-## Privacy and copyright
-
-**This repository is public.** Publish only generic teaching materials; never commit an individual's study dates, goals, exam plans, performance, mistakes, conversations or identifiers. Keep personal notes in a separate private location.
-
-Do not upload or reproduce copyrighted textbook pages, the whole glossary or publisher audio. The repository offers original lessons and precise references; readers use their own lawful copies of the source materials.
+[**Open the A1 course**](a1/README.md)
