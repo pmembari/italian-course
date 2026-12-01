@@ -13,26 +13,26 @@
 | Visual + italiano | English | Italian grammar (articles, forms, conjugations) | Original Italian example |
 |---|---|---|---|
 | 🏡 **vita quotidiana** | daily life | la vita quotidiana → le vite quotidiane | Descrivo la mia vita quotidiana. |
-| ⏰ **svegliarsi** | to wake up | Presente (io · tu · lui/lei · noi · voi · loro): mi sveglio · ti sveglii · si sveglia · ci svegliiamo · vi svegliate · si svegliano; passato prossimo: essere + svegliato | Mi sveglio alle sette. |
-| 🛏️ **alzarsi** | to get up | Presente (io · tu · lui/lei · noi · voi · loro): mi alzo · ti alzi · si alza · ci alziamo · vi alzate · si alzano; passato prossimo: essere + alzato | Mi alzo subito. |
-| 🚿 **lavarsi** | to wash oneself | Presente (io · tu · lui/lei · noi · voi · loro): mi lavo · ti lavi · si lava · ci laviamo · vi lavate · si lavano; passato prossimo: essere + lavato | Mi lavo prima di colazione. |
-| 👕 **vestirsi** | to get dressed | Presente (io · tu · lui/lei · noi · voi · loro): mi vesto · ti vesti · si veste · ci vestiamo · vi vestite · si vestono; passato prossimo: essere + vestito | Mi vesto alle otto. |
-| 🪒 **farsi la barba** | to shave | Presente (io · tu · lui/lei · noi · voi · loro): mi faccio la barba · ti fai la barba · si fa la barba · ci facciamo la barba · vi fate la barba · si fanno la barba; passato prossimo: essere + fatto | Mio fratello si fa la barba. |
-| 🪮 **pettinarsi** | to comb one's hair | Presente (io · tu · lui/lei · noi · voi · loro): mi pettino · ti pettini · si pettina · ci pettiniamo · vi pettinate · si pettinano; passato prossimo: essere + pettinato | Mi pettino davanti allo specchio. |
-| 💄 **truccarsi** | to put on makeup | Presente (io · tu · lui/lei · noi · voi · loro): mi trucco · ti trucchi · si trucca · ci trucchiamo · vi truccate · si truccano; passato prossimo: essere + truccato | Si trucca prima di uscire. |
-| 🚿 **farsi la doccia** | to take a shower | Presente (io · tu · lui/lei · noi · voi · loro): mi faccio la doccia · ti fai la doccia · si fa la doccia · ci facciamo la doccia · vi fate la doccia · si fanno la doccia; passato prossimo: essere + fatto | Mi faccio la doccia la sera. |
+| ⏰ **svegliarsi** | to wake up | Presente (io · tu · lui/lei · noi · voi · loro): mi sveglio · ti svegli · si sveglia · ci svegliiamo · vi svegliate · si svegliano; passato prossimo: essere + svegliato/a | Mi sveglio alle sette. |
+| 🛏️ **alzarsi** | to get up | Presente (io · tu · lui/lei · noi · voi · loro): mi alzo · ti alzi · si alza · ci alziamo · vi alzate · si alzano; passato prossimo: essere + alzato/a | Mi alzo subito. |
+| 🚿 **lavarsi** | to wash oneself | Presente (io · tu · lui/lei · noi · voi · loro): mi lavo · ti lavi · si lava · ci laviamo · vi lavate · si lavano; passato prossimo: essere + lavato/a | Mi lavo prima di colazione. |
+| 👕 **vestirsi** | to get dressed | Presente (io · tu · lui/lei · noi · voi · loro): mi vesto · ti vesti · si veste · ci vestiamo · vi vestite · si vestono; passato prossimo: essere + vestito/a | Mi vesto alle otto. |
+| 🪒 **farsi la barba** | to shave | Presente (io · tu · lui/lei · noi · voi · loro): mi faccio la barba · ti fai la barba · si fa la barba · ci facciamo la barba · vi fate la barba · si fanno la barba; passato prossimo: essere + fatto/a | Mio fratello si fa la barba. |
+| 🪮 **pettinarsi** | to comb one's hair | Presente (io · tu · lui/lei · noi · voi · loro): mi pettino · ti pettini · si pettina · ci pettiniamo · vi pettinate · si pettinano; passato prossimo: essere + pettinato/a | Mi pettino davanti allo specchio. |
+| 💄 **truccarsi** | to put on makeup | Presente (io · tu · lui/lei · noi · voi · loro): mi trucco · ti trucchi · si trucca · ci trucchiamo · vi truccate · si truccano; passato prossimo: essere + truccato/a | Si trucca prima di uscire. |
+| 🚿 **farsi la doccia** | to take a shower | Presente (io · tu · lui/lei · noi · voi · loro): mi faccio la doccia · ti fai la doccia · si fa la doccia · ci facciamo la doccia · vi fate la doccia · si fanno la doccia; passato prossimo: essere + fatto/a | Mi faccio la doccia la sera. |
 | 🥐 **fare colazione** | to have breakfast | Presente (io · tu · lui/lei · noi · voi · loro): faccio colazione · fai colazione · fa colazione · facciamo colazione · fate colazione · fanno colazione; passato prossimo: avere + fatto | Faccio colazione alle otto. |
 | 🍝 **pranzare** | to have lunch | Presente (io · tu · lui/lei · noi · voi · loro): pranzo · pranzi · pranza · pranziamo · pranzate · pranzano; passato prossimo: avere + pranzato | Pranzo all'una. |
 | 🍽️ **cenare** | to have dinner | Presente (io · tu · lui/lei · noi · voi · loro): ceno · ceni · cena · ceniamo · cenate · cenano; passato prossimo: avere + cenato | Ceno alle otto. |
 | 💼 **andare al lavoro** | to go to work | Presente (io · tu · lui/lei · noi · voi · loro): vado al lavoro · vai al lavoro · va al lavoro · andiamo al lavoro · andate al lavoro · vanno al lavoro; passato prossimo: essere + andato/a | Vado al lavoro alle nove. |
 | 💻 **lavorare** | to work | Presente (io · tu · lui/lei · noi · voi · loro): lavoro · lavori · lavora · lavoriamo · lavorate · lavorano; passato prossimo: avere + lavorato | Lavoro fino alle cinque. |
-| 📚 **studiare** | to study | Presente (io · tu · lui/lei · noi · voi · loro): studio · studii · studia · studiiamo · studiate · studiano; passato prossimo: avere + studiato | Studio italiano ogni giorno. |
-| 🛋️ **riposare / riposarsi** | to rest | Presente (io · tu · lui/lei · noi · voi · loro): riposo · riposi · riposa · riposiamo · riposate · riposano; passato prossimo: avere + riposato | Domenica mi riposo. |
+| 📚 **studiare** | to study | Presente (io · tu · lui/lei · noi · voi · loro): studio · studi · studia · studiamo · studiate · studiano; passato prossimo: avere + studiato | Studio italiano ogni giorno. |
+| 🛋️ **riposare / riposarsi** | to rest | Presente riposare: riposo · riposi · riposa · riposiamo · riposate · riposano; reflexive riposarsi: mi riposo · ti riposi · si riposa · ci riposiamo · vi riposate · si riposano; passato prossimo: avere + riposato / essere + riposato/a | Domenica mi riposo. |
 | 🛏️ **andare a letto** | to go to bed | Presente (io · tu · lui/lei · noi · voi · loro): vado a letto · vai a letto · va a letto · andiamo a letto · andate a letto · vanno a letto; passato prossimo: essere + andato/a | Vado a letto presto. |
 | 😴 **dormire** | to sleep | Presente (io · tu · lui/lei · noi · voi · loro): dormo · dormi · dorme · dormiamo · dormite · dormono; passato prossimo: avere + dormito | Dormo sette ore. |
-| ▶️ **cominciare a** | to begin to | Presente (io · tu · lui/lei · noi · voi · loro): comincio a · cominci a · comincia a · cominciiamo a · cominciate a · cominciano a; passato prossimo: avere + cominciato | Comincio a lavorare. |
+| ▶️ **cominciare a** | to begin to | Presente (io · tu · lui/lei · noi · voi · loro): comincio a · cominci a · comincia a · cominciamo a · cominciate a · cominciano a; passato prossimo: avere + cominciato | Comincio a lavorare. |
 | 🏁 **finire di** | to finish doing | Presente (io · tu · lui/lei · noi · voi · loro): finisco di · finisci di · finisce di · finiamo di · finite di · finiscono di; passato prossimo: avere + finito | Finisco di studiare. |
-| 🥱 **stancarsi** | to get tired | Presente (io · tu · lui/lei · noi · voi · loro): mi stanco · ti stanchi · si stanca · ci stanchiamo · vi stancate · si stancano; passato prossimo: essere + stancato | Mi stanco dopo il lavoro. |
+| 🥱 **stancarsi** | to get tired | Presente (io · tu · lui/lei · noi · voi · loro): mi stanco · ti stanchi · si stanca · ci stanchiamo · vi stancate · si stancano; passato prossimo: essere + stancato/a | Mi stanco dopo il lavoro. |
 | 👦 **figlio** | son / child | il figlio → i figli (M) | Mio figlio si sveglia presto. |
 | 📺 **cartone animato** | cartoon | il cartone animato → i cartoni animati | Il bambino guarda un cartone. |
 | ⚽ **calcetto** | five-a-side football | il calcetto → i calcetti (M) | Gioco a calcetto. |
@@ -128,7 +128,7 @@
 | 📅 **appuntamento** | appointment | l'appuntamento → gli appuntamenti (M) | Ho un appuntamento. |
 | 🗓️ **occupato / occupata** | busy | Adjective M sg occupato, F sg occupata, M pl occupati, F pl occupate | Domani sono occupata. |
 | 🆓 **libero / libera** | free / available | Adjective M sg libero, F sg libera, M pl liberi, F pl libere | Venerdì sono libero. |
-| 🤝 **promettere** | to promise | Presente (io · tu · lui/lei · noi · voi · loro): prometto · prometti · promette · promettiamo · promettete · promettono; passato prossimo: avere + promettuto | Prometto di chiamarti. |
+| 🤝 **promettere** | to promise | Presente (io · tu · lui/lei · noi · voi · loro): prometto · prometti · promette · promettiamo · promettete · promettono; passato prossimo: avere + promesso | Prometto di chiamarti. |
 
 ## Original book images — see, say, recall
 

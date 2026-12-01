@@ -15,7 +15,7 @@
 | 👅 **sapore** | flavour | il sapore → i sapori (M) | Questo formaggio ha un sapore forte. |
 | 🍂 **stagione** | season | la stagione → le stagioni (F) | Qual è la tua stagione preferita? |
 | 🌷 **primavera** | spring | la primavera → le primavere (F) | In primavera mangio le fragole. |
-| ☀️ **estate** | summer | l'estate → gli estati (M) | In estate compro il cocomero. |
+| ☀️ **estate** | summer | l'estate → le estati (F) | In estate compro il cocomero. |
 | 🍁 **autunno** | autumn | l'autunno → gli autunni (M) | In autunno mangio le castagne. |
 | ❄️ **inverno** | winter | l'inverno → gli inverni (M) | In inverno preferisco la zuppa. |
 | ❤️ **preferito / preferita** | favourite | Adjective M sg preferito, F sg preferita, M pl preferiti, F pl preferite | L'estate è la mia stagione preferita. |
@@ -103,12 +103,12 @@
 | 🍇 **chianti** | Chianti wine (cultural product) | il chianti → i chianti (M) | Il Chianti è un prodotto toscano. |
 | 📋 **ricetta** | recipe | la ricetta → le ricette (F) | Leggo una ricetta. |
 | 🍝 **ragù** | meat-based pasta sauce | il ragù → i ragù (M; invariable) | Preparo un ragù. |
-| 🔪 **tagliare** | to cut | Presente (io · tu · lui/lei · noi · voi · loro): taglio · taglii · taglia · tagliiamo · tagliate · tagliano; passato prossimo: avere + tagliato | Taglio le carote. |
+| 🔪 **tagliare** | to cut | Presente (io · tu · lui/lei · noi · voi · loro): taglio · tagli · taglia · tagliiamo · tagliate · tagliano; passato prossimo: avere + tagliato | Taglio le carote. |
 | 🍲 **cuocere** | to cook | Presente (io · tu · lui/lei · noi · voi · loro): cuocio · cuoci · cuoce · cuociamo · cuocete · cuociono; passato prossimo: avere + cotto | Cuocio le verdure. |
 | 🫗 **versare** | to pour | Presente (io · tu · lui/lei · noi · voi · loro): verso · versi · versa · versiamo · versate · versano; passato prossimo: avere + versato | Verso l'acqua. |
 | 🥄 **mescolare** | to mix/stir | Presente (io · tu · lui/lei · noi · voi · loro): mescolo · mescoli · mescola · mescoliamo · mescolate · mescolano; passato prossimo: avere + mescolato | Mescolo il sugo. |
-| ➕ **aggiungere** | to add | Presente (io · tu · lui/lei · noi · voi · loro): aggiungo · aggiungi · aggiunge · aggiungiamo · aggiungete · aggiungono; passato prossimo: avere + aggiunguto | Aggiungo il sale. |
-| 🫒 **condire** | to season / dress | Presente (io · tu · lui/lei · noi · voi · loro): condo · condi · conde · condiamo · condite · condono; passato prossimo: avere + condito | Condisco l'insalata. |
+| ➕ **aggiungere** | to add | Presente (io · tu · lui/lei · noi · voi · loro): aggiungo · aggiungi · aggiunge · aggiungiamo · aggiungete · aggiungono; passato prossimo: avere + aggiunto | Aggiungo il sale. |
+| 🫒 **condire** | to season / dress | Presente (io · tu · lui/lei · noi · voi · loro): condisco · condisci · condisce · condiamo · condite · condiscono; passato prossimo: avere + condito | Condisco l'insalata. |
 | 🥬 **sedano** | celery | il sedano → i sedani (M) | Taglio il sedano. |
 | 🍅 **passata di pomodoro** | tomato purée | il passata di pomodoro → i passata di pomodori (M) | Aggiungo la passata. |
 | 🍲 **cotto / cotta** | cooked | Adjective M sg cotto, F sg cotta, M pl cotti, F pl cotte | La carne è cotta. |
@@ -119,7 +119,7 @@
 | 🍽️ **a tavola** | at the table | Fixed expression / function word: learn in context (no noun article) | A tavola si mangia insieme. |
 | 🍽️ **si mangia** | people eat / one eats | mangiare: si mangia impersonal sg / si mangiano pl | In Italia si mangia pasta. |
 | 🚫 **vietato** | forbidden | il vietato → i vietati (M) | È vietato entrare. |
-| 👅 **assaggiare** | to taste | Presente (io · tu · lui/lei · noi · voi · loro): assaggio · assaggi · assaggia · assaggiiamo · assaggiate · assaggiano; passato prossimo: avere + assaggiato | Vorrei assaggiare il formaggio. |
+| 👅 **assaggiare** | to taste | Presente (io · tu · lui/lei · noi · voi · loro): assaggio · assaggi · assaggia · assaggiamo · assaggiate · assaggiano; passato prossimo: avere + assaggiato | Vorrei assaggiare il formaggio. |
 | 🔁 **abitudine** | habit | l'abitudine → le abitudini (F) | È un'abitudine comune. |
 | 🥗 **dieta mediterranea** | Mediterranean diet | la dieta mediterranea → le diete mediterranee | Conosco la dieta mediterranea. |
 | 📦 **prodotto** | product | il prodotto → i prodotti (M) | È un prodotto locale. |

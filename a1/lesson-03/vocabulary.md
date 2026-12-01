@@ -68,7 +68,7 @@ Identify the visible items **in the original source images**, then say the word,
 | 🍊 aranciata | orange soft drink | l'aranciata → le aranciate (F) | Prendiamo un'aranciata. |
 | 🍋 pompelmo | grapefruit | il pompelmo → i pompelmi (M) | Mi piace il pompelmo. |
 | ☕ aperitivo | aperitif / pre-dinner drink | l'aperitivo → gli aperitivi (M) | Prendiamo un aperitivo. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glass-of-water.jpg?width=120" width="54" alt="Photo of glass of water"> **bicchiere** | glass | Presente (io · tu · lui/lei · noi · voi · loro): bicchio · bicchii · bicchie · bicchiiamo · bicchiete · bicchiono | Un bicchiere d'acqua, grazie. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glass-of-water.jpg?width=120" width="54" alt="Photo of glass of water"> **bicchiere** | glass | il bicchiere → i bicchieri (M) | Un bicchiere d'acqua, grazie. |
 | 🍾 bottiglia | bottle | la bottiglia → le bottiglie (F) | C'è una bottiglia sul tavolo. |
 | 💧 ghiaccio | ice | il ghiaccio → i ghiacci (M) | Un'acqua senza ghiaccio, per favore. |
 
@@ -133,7 +133,7 @@ Identify the visible items **in the original source images**, then say the word,
 | 🫒 olio | oil | l'olio → gli oli (M) | L'olio è vicino al pane. |
 | 🍶 aceto | vinegar | l'aceto → gli aceti (M) | C'è l'aceto sul tavolo? |
 | 🧾 conto | bill / check | il conto → i conti (M) | Il conto, per favore. |
-| 👨‍🍳 cameriere / cameriera | waiter / waitress | Presente (io · tu · lui/lei · noi · voi · loro): camerio · camerii · camerie · cameriiamo · cameriete · cameriono | Il cameriere arriva. |
+| 👨‍🍳 cameriere / cameriera | waiter / waitress | il cameriere / la cameriera → i camerieri / le cameriere (M/F) | Il cameriere arriva. |
 | 🙋 cliente | customer | il/la cliente → i/le clienti | Il cliente vuole il menù. |
 | 👍 buono / buona | good (adjective) | Adjective M sg buono, F sg buona, M pl buoni, F pl buone | La pizza è buona. |
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Smiling%20woman%20(Unsplash).jpg?width=120" width="54" alt="Photo of smiling person"> **bene** | well (adverb) | Fixed or invariable expression: no noun article | Qui si mangia bene. |
@@ -174,7 +174,7 @@ Identify the visible items **in the original source images**, then say the word,
 | 💬 dialogo | dialogue | il dialogo → i dialoghi (M) | Leggo un dialogo. |
 | 💬 interrogativo | question word | l'interrogativo → gli interrogativi (M) | Quale è un interrogativo. |
 | 🔤 plurale | plural | Adjective M/F sg plurale, M/F pl plurali | Qual è il plurale? |
-| 🔤 singolare | singular | Presente (io · tu · lui/lei · noi · voi · loro): singolo · singoli · singola · singoliamo · singolate · singolano | La parola è al singolare. |
+| 🔤 singolare | singular | Grammar adjective: singolare (M/F sg), singolari (M/F pl); as noun il singolare | La parola è al singolare. |
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **piacere** | to like / pleasure | Presente (io · tu · lui/lei · noi · voi · loro): piaccio · piaci · piace · piacciamo · piacete · piacciono | Mi piace il gelato. |
 
 

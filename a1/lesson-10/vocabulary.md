@@ -60,14 +60,14 @@
 | 🔖 **loro** | their | Possessive: loro invariable; normally with article | Il loro padre lavora. |
 | 📚 **possessivo** | possessive | il possessivo → i possessivi (M) | Questo è un aggettivo possessivo. |
 | 📖 **articolo** | article | l'articolo → gli articoli (M) | Con 'miei' uso l'articolo. |
-| 1️⃣ **singolare** | singular | Presente (io · tu · lui/lei · noi · voi · loro): singolo · singoli · singola · singoliamo · singolate · singolano; passato prossimo: avere + singolato | Mia sorella è singolare. |
+| 1️⃣ **singolare** | singular | Grammar adjective: singolare (M/F sg), singolari (M/F pl); as noun il singolare | Mia sorella è singolare. |
 | 🔢 **plurale** | plural | Adjective M/F sg plurale, M/F pl plurali | I miei fratelli: plurale. |
 
 ## Family life and relationships
 
 | Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original Italian sentence |
 |---|---|---|---|
-| 💒 **sposarsi** | to get married | Presente (io · tu · lui/lei · noi · voi · loro): mi sposo · ti sposi · si sposa · ci sposiamo · vi sposate · si sposano; passato prossimo: essere + sposato | Mia sorella si sposa. |
+| 💒 **sposarsi** | to get married | Presente (io · tu · lui/lei · noi · voi · loro): mi sposo · ti sposi · si sposa · ci sposiamo · vi sposate · si sposano; passato prossimo: essere + sposato/a | Mia sorella si sposa. |
 | 💍 **sposato / sposata** | married | Adjective M sg sposato, F sg sposata, M pl sposati, F pl sposate | È sposata da tre anni. |
 | 💒 **matrimonio** | marriage / wedding | il matrimonio → i matrimoni (M) | Il matrimonio è in settembre. |
 | 💐 **nozze** | wedding | le nozze (F; normally plural) | Le nozze sono sabato. |
@@ -79,12 +79,12 @@
 | 🏠 **vivere con** | to live with | Presente (io · tu · lui/lei · noi · voi · loro): vivo con · vivi con · vive con · viviamo con · vivete con · vivono con; passato prossimo: avere + vissuto | Vivo con i miei genitori. |
 | 🏠 **vivere da solo / sola** | to live alone | Presente (io · tu · lui/lei · noi · voi · loro): vivo da solo · vivi da solo · vive da solo · viviamo da solo · vivete da solo · vivono da solo; passato prossimo: avere + vissuto | Luca vive da solo. |
 | 🏡 **restare** | to stay/remain | Presente (io · tu · lui/lei · noi · voi · loro): resto · resti · resta · restiamo · restate · restano; passato prossimo: essere + restato/a | Preferisce restare a casa. |
-| 📦 **trasferirsi** | to move home | Presente (io · tu · lui/lei · noi · voi · loro): mi trasfero · ti trasferi · si trasfere · ci trasferiamo · vi trasferite · si trasferono; passato prossimo: essere + trasferito | I miei zii si trasferiscono. |
+| 📦 **trasferirsi** | to move home | Presente (io · tu · lui/lei · noi · voi · loro): mi trasferisco · ti trasferisci · si trasferisce · ci trasferiamo · vi trasferite · si trasferiscono; passato prossimo: essere + trasferito/a | I miei zii si trasferiscono. |
 | 👶 **nascere** | to be born | Presente (io · tu · lui/lei · noi · voi · loro): nasco · nasci · nasce · nasciamo · nascete · nascono; passato prossimo: essere + nato/a | Sono nato a Torino. |
-| 🌱 **crescere** | to grow up | Presente (io · tu · lui/lei · noi · voi · loro): cresco · cresci · cresce · cresciamo · crescete · crescono; passato prossimo: avere + crescuto | Sono cresciuta a Pisa. |
+| 🌱 **crescere** | to grow up | Presente (io · tu · lui/lei · noi · voi · loro): cresco · cresci · cresce · cresciamo · crescete · crescono; passato prossimo: essere/avere + cresciuto/a (according to usage) | Sono cresciuta a Pisa. |
 | 👴 **in pensione** | retired | Fixed expression / function word: learn in context (no noun article) | Mio nonno è in pensione. |
 | 🗓️ **andare in pensione** | to retire | Presente (io · tu · lui/lei · noi · voi · loro): vado in pensione · vai in pensione · va in pensione · andiamo in pensione · andate in pensione · vanno in pensione; passato prossimo: essere + andato/a | Mia zia va in pensione. |
-| 🤲 **occuparsi di** | to take care of | Presente (io · tu · lui/lei · noi · voi · loro): mi occupo di · ti occupi di · si occupa di · ci occupiamo di · vi occupate di · si occupano di; passato prossimo: essere + occupato | Si occupa dei bambini. |
+| 🤲 **occuparsi di** | to take care of | Presente (io · tu · lui/lei · noi · voi · loro): mi occupo di · ti occupi di · si occupa di · ci occupiamo di · vi occupate di · si occupano di; passato prossimo: essere + occupato/a | Si occupa dei bambini. |
 | 📰 **dare una notizia** | to share news | Presente (io · tu · lui/lei · noi · voi · loro): do una notizia · dai una notizia · dà una notizia · diamo una notizia · date una notizia · danno una notizia; passato prossimo: avere + dato | Ti do una bella notizia. |
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Reading.jpg?width=120" width="54" alt="Photograph: reading or letter"> **lettera** | letter | la lettera → le lettere (F) | Scrivo una lettera a Marco. |
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Reading.jpg?width=120" width="54" alt="Photograph: reading or letter"> **e-mail** | email | l'e-mail → le e-mail (F; invariable) | Ho ricevuto un'e-mail. |
@@ -108,7 +108,7 @@
 | ⬇️ **meno ... di** | less ... than | Fixed expression / function word: learn in context (no noun article) | È meno giovane di lui. |
 | 🏆 **il più / la più** | the most | Relative superlative: il più M sg, la più F sg; i/gli/le plurals | È la più giovane. |
 | 🤔 **secondo te** | in your opinion | Fixed expression / function word: learn in context (no noun article) | Secondo te è normale? |
-| 💭 **ritenere** | to consider/believe | Presente (io · tu · lui/lei · noi · voi · loro): riteno · riteni · ritene · riteniamo · ritenete · ritenono; passato prossimo: avere + ritenuto | Ritengo che sia importante. |
+| 💭 **ritenere** | to consider/believe | Presente (io · tu · lui/lei · noi · voi · loro): ritengo · ritieni · ritiene · riteniamo · ritenete · ritengono; passato prossimo: avere + ritenuto | Ritengo che sia importante. |
 | 🎯 **probabile** | likely / probable | Adjective M/F sg probabile, M/F pl probabili | È probabile. |
 | 🔄 **di solito** | usually | Fixed expression / function word: learn in context (no noun article) | Di solito vedo la famiglia. |
 | 🔄 **generalmente** | generally | il generalmente → i generalmenti (M) | Generalmente lavoro di mattina. |
@@ -131,7 +131,7 @@
 | 🔁 **abitudine** | habit / custom | l'abitudine → le abitudini (F) | È un'abitudine di famiglia. |
 | 👥 **parentela allargata** | extended family | la parentela allargata → le parentele allargate | Conosco la parentela allargata. |
 | 🎤 **intervista** | interview | l'intervista → le interviste (F) | Faccio un'intervista. |
-| 📝 **descrivere** | to describe | Presente (io · tu · lui/lei · noi · voi · loro): descrivo · descrivi · descrive · descriviamo · descrivete · descrivono; passato prossimo: avere + descrivuto | Descrivo mia sorella. |
+| 📝 **descrivere** | to describe | Presente (io · tu · lui/lei · noi · voi · loro): descrivo · descrivi · descrive · descriviamo · descrivete · descrivono; passato prossimo: avere + descritto | Descrivo mia sorella. |
 | ✏️ **disegnare** | to draw | Presente (io · tu · lui/lei · noi · voi · loro): disegno · disegni · disegna · disegniamo · disegnate · disegnano; passato prossimo: avere + disegnato | Disegno una famiglia inventata. |
 | ⚖️ **confrontare** | to compare | Presente (io · tu · lui/lei · noi · voi · loro): confronto · confronti · confronta · confrontiamo · confrontate · confrontano; passato prossimo: avere + confrontato | Confronto due famiglie. |
 | ☑️ **scegliere** | to choose | Presente (io · tu · lui/lei · noi · voi · loro): scelgo · scegli · sceglie · scegliamo · scegliete · scelgono; passato prossimo: avere + scelto | Scelgo una risposta. |

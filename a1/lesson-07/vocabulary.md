@@ -42,7 +42,7 @@ Name the original photographed destinations and illustrated holiday/weather scen
 |---|---|---|---|
 | 🧳 **vacanza** | holiday / vacation | la vacanza → le vacanze (F) | La vacanza è stata bellissima. |
 | 🏞️ **lago** | lake | il lago → i laghi (M) | Siamo andati al lago. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Manual%20Antonio%20beach%20panorama.jpg?width=120" width="54" alt="generic beach (not Italy)"> **mare** | sea | Presente (io · tu · lui/lei · noi · voi · loro): mo · mi · ma · miamo · mate · mano; passato prossimo: avere + mato | Siamo stati al mare. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Manual%20Antonio%20beach%20panorama.jpg?width=120" width="54" alt="generic beach (not Italy)"> **mare** | sea | il mare → i mari (M) | Siamo stati al mare. |
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Manual%20Antonio%20beach%20panorama.jpg?width=120" width="54" alt="generic beach (not Italy)"> **spiaggia** | beach | la spiaggia → le spiagge (F) | Abbiamo passeggiato in spiaggia. |
 | 🏔️ **montagna** | mountain | la montagna → le montagne (F) | Sono andata in montagna. |
 | 🏝️ **isola** | island | l'isola → le isole (F) | Abbiamo visitato un'isola. |
@@ -78,7 +78,7 @@ Name the original photographed destinations and illustrated holiday/weather scen
 | 🧳 **partire / partito** | leave / left | Presente (io · tu · lui/lei · noi · voi · loro): parto · parti · parte · partiamo · partite · partono; passato prossimo: essere + partito/a | Siamo partiti venerdì. |
 | 🏛️ **visitare / visitato** | visit / visited | Presente (io · tu · lui/lei · noi · voi · loro): visito · visiti · visita · visitiamo · visitate · visitano; passato prossimo: avere + visitato | Ho visitato il museo. |
 | 💬 **parlare / parlato** | speak / spoken | Presente (io · tu · lui/lei · noi · voi · loro): parlo · parli · parla · parliamo · parlate · parlano; passato prossimo: avere + parlato | Ho parlato con Nina. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Collage%20cucina%20italiana.jpg?width=120" width="54" alt="Italian dishes"> **mangiare / mangiato** | eat / eaten | Presente (io · tu · lui/lei · noi · voi · loro): mangio · mangi · mangia · mangiiamo · mangiate · mangiano; passato prossimo: avere + mangiato | Abbiamo mangiato la pasta. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Collage%20cucina%20italiana.jpg?width=120" width="54" alt="Italian dishes"> **mangiare / mangiato** | eat / eaten | Presente (io · tu · lui/lei · noi · voi · loro): mangio · mangi · mangia · mangiamo · mangiate · mangiano; passato prossimo: avere + mangiato | Abbiamo mangiato la pasta. |
 | 😴 **dormire / dormito** | sleep / slept | Presente (io · tu · lui/lei · noi · voi · loro): dormo · dormi · dorme · dormiamo · dormite · dormono; passato prossimo: avere + dormito | Ho dormito fino a tardi. |
 | 📷 **fare / fatto** | do/make / done | Presente (io · tu · lui/lei · noi · voi · loro): faccio · fai · fa · facciamo · fate · fanno; passato prossimo: avere + fatto | Ho fatto delle fotografie. |
 | ⛵ **prendere / preso** | take / taken | Presente (io · tu · lui/lei · noi · voi · loro): prendo · prendi · prende · prendiamo · prendete · prendono; passato prossimo: avere + preso | Ho preso una barca. |
@@ -133,7 +133,7 @@ Name the original photographed destinations and illustrated holiday/weather scen
 | 🌡️ **temperatura** | temperature | la temperatura → le temperature (F) | La temperatura è alta. |
 | 🍃 **brezza** | breeze | la brezza → le brezze (F) | C'è una brezza leggera. |
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Manual%20Antonio%20beach%20panorama.jpg?width=120" width="54" alt="generic beach (not Italy)"> **costa** | coast | la costa → le coste (F) | Sulla costa c'è vento. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Manual%20Antonio%20beach%20panorama.jpg?width=120" width="54" alt="generic beach (not Italy)"> **mare calmo** | calm sea | Presente (io · tu · lui/lei · noi · voi · loro): mo calmo · mi calmo · ma calmo · miamo calmo · mate calmo · mano calmo; passato prossimo: avere + mato | Oggi il mare è calmo. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Manual%20Antonio%20beach%20panorama.jpg?width=120" width="54" alt="generic beach (not Italy)"> **mare calmo** | calm sea | il mare calmo → i mari calmi (M) | Oggi il mare è calmo. |
 | ⬆️ **nord** | north | il nord → i nord (M) | Al nord ci sono nuvole. |
 | ⬇️ **sud** | south | il sud → i sud (M) | Al sud fa caldo. |
 | ➡️ **est** | east | l'est → gli est (M) | A est c'è il sole. |
@@ -148,7 +148,7 @@ Name the original photographed destinations and illustrated holiday/weather scen
 | 💫 **indimenticabile** | unforgettable | l'indimenticabile → gli indimenticabili (M) | È stato un viaggio indimenticabile. |
 | 🌄 **splendido / splendida** | splendid | Adjective M sg splendido, F sg splendida, M pl splendidi, F pl splendide | Abbiamo visto un panorama splendido. |
 | 🎭 **spettacolo** | show / spectacle | lo spettacolo → gli spettacoli (M) | Abbiamo visto uno spettacolo. |
-| 🌋 **cratere** | volcanic crater | Presente (io · tu · lui/lei · noi · voi · loro): crato · crati · crate · cratiamo · cratete · cratono; passato prossimo: avere + cratuto | Abbiamo visto il cratere. |
+| 🌋 **cratere** | volcanic crater | il cratere → i crateri (M) | Abbiamo visto il cratere. |
 | 🌋 **vulcano** | volcano | il vulcano → i vulcani (M) | Sull'isola c'è un vulcano. |
 | 🌄 **collina** | hill | la collina → le colline (F) | La collina è verde. |
 | 🏘️ **borgo** | small village | il borgo → i borghi (M) | Abbiamo visitato un borgo. |

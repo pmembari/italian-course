@@ -49,7 +49,7 @@ Name and describe items in these exact textbook visuals before checking the voca
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20towers%20in%20Bologna.jpg?width=120" width="54" alt="Bologna towers"> **torre** | tower | la torre → le torri (F) | Le torri sono antiche. |
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20towers%20in%20Bologna.jpg?width=120" width="54" alt="Bologna towers"> **palazzo** | palace/building | il palazzo → i palazzi (M) | Ci sono dei palazzi famosi. |
 | 🏢 **edificio** | building | l'edificio → gli edifici (M) | È un edificio moderno. |
-| 🏘️ **quartiere** | neighbourhood | Presente (io · tu · lui/lei · noi · voi · loro): quartio · quartii · quartie · quartiiamo · quartiete · quartiono | Questo quartiere è tranquillo. |
+| 🏘️ **quartiere** | neighbourhood | il quartiere → i quartieri (M) | Questo quartiere è tranquillo. |
 | 📚 **biblioteca** | library | la biblioteca → le biblioteche (F) | La biblioteca è vicino alla posta. |
 | 🎓 **università** | university | l'università → le università (F; invariable) | L'università è in centro. |
 | 🎭 **teatro** | theatre | il teatro → i teatri (M) | Dov'è il teatro comunale? |
@@ -145,12 +145,12 @@ Name and describe items in these exact textbook visuals before checking the voca
 | 🛣️ **corso** | main street | il corso → i corsi (M) | Passeggiamo lungo il corso. |
 | 🏘️ **vicolo** | alley | il vicolo → i vicoli (M) | Il vicolo è stretto. |
 | 📍 **largo** | small open square / plaza | il largo → i larghi (M) | Ci vediamo in largo Europa. |
-| 🚶 **passeggiare** | to stroll | Presente (io · tu · lui/lei · noi · voi · loro): passeggio · passeggi · passeggia · passeggiiamo · passeggiate · passeggiano | Passeggiamo sotto i portici. |
+| 🚶 **passeggiare** | to stroll | Presente (io · tu · lui/lei · noi · voi · loro): passeggio · passeggi · passeggia · passeggiamo · passeggiate · passeggiano | Passeggiamo sotto i portici. |
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="greeting"> **incontrare** | to meet | Presente (io · tu · lui/lei · noi · voi · loro): incontro · incontri · incontra · incontriamo · incontrate · incontrano | Incontriamo gli amici in piazza. |
 | 💬 **chiacchierare** | to chat | Presente (io · tu · lui/lei · noi · voi · loro): chiacchiero · chiacchieri · chiacchiera · chiacchieriamo · chiacchierate · chiacchierano | Chiacchieriamo al bar. |
 | 🛒 **comprare** | to buy | Presente (io · tu · lui/lei · noi · voi · loro): compro · compri · compra · compriamo · comprate · comprano | Compro un biglietto. |
 | 🏷️ **vendere** | to sell | Presente (io · tu · lui/lei · noi · voi · loro): vendo · vendi · vende · vendiamo · vendete · vendono | Vendono libri al mercato. |
-| 🎉 **festeggiare** | to celebrate | Presente (io · tu · lui/lei · noi · voi · loro): festeggio · festeggi · festeggia · festeggiiamo · festeggiate · festeggiano | Festeggiamo in piazza. |
+| 🎉 **festeggiare** | to celebrate | Presente (io · tu · lui/lei · noi · voi · loro): festeggio · festeggi · festeggia · festeggiamo · festeggiate · festeggiano | Festeggiamo in piazza. |
 
 ## Additional picture recall using original book crops
 

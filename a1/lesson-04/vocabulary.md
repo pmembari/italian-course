@@ -67,8 +67,8 @@ Before reading the tables, look at the **cycling/running photo**, the **reading 
 | 🛒 fare la spesa | to shop for groceries | Presente (io · tu · lui/lei · noi · voi · loro): faccio la spesa · fai la spesa · fa la spesa · facciamo la spesa · fate la spesa · fanno la spesa | Faccio la spesa. |
 | 🎧 ascoltare musica | to listen to music | Presente (io · tu · lui/lei · noi · voi · loro): ascolto musica · ascolti musica · ascolta musica · ascoltiamo musica · ascoltate musica · ascoltano musica | Ascolto musica. |
 | 🌱 lavorare in giardino | to garden | Presente (io · tu · lui/lei · noi · voi · loro): lavoro in giardino · lavori in giardino · lavora in giardino · lavoriamo in giardino · lavorate in giardino · lavorano in giardino | Lavoro in giardino. |
-| ⛷️ sciare | to ski | Presente (io · tu · lui/lei · noi · voi · loro): scio · sci · scia · sciiamo · sciate · sciano | In inverno scio. |
-| 🧳 viaggiare | to travel | Presente (io · tu · lui/lei · noi · voi · loro): viaggio · viaggi · viaggia · viaggiiamo · viaggiate · viaggiano | Mi piace viaggiare. |
+| ⛷️ sciare | to ski | Presente (io · tu · lui/lei · noi · voi · loro): scio · scii · scia · sciamo · sciate · sciano | In inverno scio. |
+| 🧳 viaggiare | to travel | Presente (io · tu · lui/lei · noi · voi · loro): viaggio · viaggi · viaggia · viaggiamo · viaggiate · viaggiano | Mi piace viaggiare. |
 
 ## 2. Frequency and days
 
@@ -119,7 +119,7 @@ Before reading the tables, look at the **cycling/running photo**, the **reading 
 | 🙂 anche a me | me too | l'anche a me → gli anche a mi (M) | Anche a me piace. |
 | 😔 a me no | not me | Fixed expression / function word: learn in context (no noun article) | A me no. |
 | 🙂 volontieri | gladly | Fixed or invariable expression: no noun article | Volentieri, andiamo. |
-| 😔 odiare | to hate | Presente (io · tu · lui/lei · noi · voi · loro): odio · odii · odia · odiiamo · odiate · odiano | Odio aspettare. |
+| 😔 odiare | to hate | Presente (io · tu · lui/lei · noi · voi · loro): odio · odi · odia · odiamo · odiate · odiano | Odio aspettare. |
 | 🔀 invece | whereas / instead | l'invece → gli inveci (M) | Io leggo, lui invece dorme. |
 | 🤔 forse | perhaps | Fixed expression / function word: learn in context (no noun article) | Forse esco stasera. |
 | 📅 domani sera | tomorrow evening | Fixed expression / function word: learn in context (no noun article) | Usciamo domani sera? |

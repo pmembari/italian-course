@@ -156,9 +156,9 @@ Read the objects in these actual book visuals **before** looking at any translat
 | 🎨 disegno | drawing | il disegno → i disegni (M) | Il disegno è semplice. |
 | ✍️ verificare | to check / verify | Presente (io · tu · lui/lei · noi · voi · loro): verifico · verifichi · verifica · verifichiamo · verificate · verificano | Verifico la risposta. |
 | ✍️ ordinare | to order / arrange | Presente (io · tu · lui/lei · noi · voi · loro): ordino · ordini · ordina · ordiniamo · ordinate · ordinano | Ordino le parole. |
-| 🔤 pronunciare | to pronounce | Presente (io · tu · lui/lei · noi · voi · loro): pronuncio · pronunci · pronuncia · pronunciiamo · pronunciate · pronunciano | Pronuncio il nome. |
+| 🔤 pronunciare | to pronounce | Presente (io · tu · lui/lei · noi · voi · loro): pronuncio · pronunci · pronuncia · pronunciamo · pronunciate · pronunciano | Pronuncio il nome. |
 | 🔤 suono | sound | il suono → i suoni (M) | Il suono è diverso. |
-| ✍️ ricostruire | to reconstruct | Presente (io · tu · lui/lei · noi · voi · loro): ricostruo · ricostrui · ricostrue · ricostruiamo · ricostruite · ricostruono | Ricostruisco il dialogo. |
+| ✍️ ricostruire | to reconstruct | Presente (io · tu · lui/lei · noi · voi · loro): ricostruisco · ricostruisci · ricostruisce · ricostruiamo · ricostruite · ricostruiscono | Ricostruisco il dialogo. |
 | 🏷️ frase | sentence | la frase → le frasi (F) | Scrivo una frase. |
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/School%20Classroom%20With%20Equipment%20-%20Creative%20Commons%20Attribution%20Only.jpg?width=120" width="54" alt="Photo of classroom"> **studente** | student | lo studente / la studentessa → gli studenti / le studentesse | Lo studente ascolta. |
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/School%20Classroom%20With%20Equipment%20-%20Creative%20Commons%20Attribution%20Only.jpg?width=120" width="54" alt="Photo of classroom"> **compagno** | classmate | il compagno → i compagni (M) | Il compagno ripete. |
@@ -172,7 +172,7 @@ Read the objects in these actual book visuals **before** looking at any translat
 | Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Example (original) |
 |---|---|---|---|
 | 📍 indirizzo | address | l'indirizzo → gli indirizzi (M) | L'indirizzo è inventato. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Celullar%20or%20mobile%20phone.jpg?width=120" width="54" alt="Photo of mobile phone"> **cellulare** | mobile phone | Presente (io · tu · lui/lei · noi · voi · loro): cellulo · celluli · cellula · celluliamo · cellulate · cellulano | Ho un cellulare. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Celullar%20or%20mobile%20phone.jpg?width=120" width="54" alt="Photo of mobile phone"> **cellulare** | mobile phone | il cellulare → i cellulari (M) | Ho un cellulare. |
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Celullar%20or%20mobile%20phone.jpg?width=120" width="54" alt="Photo of mobile phone"> **numero di telefono** | phone number | il numero di telefono → i numeri di telefono | Qual è il numero di telefono? |
 | 📄 foglio | sheet of paper | il foglio → i fogli (M) | Scrivo su un foglio. |
 | 💬 domanda | question | la domanda → le domande (F) | Faccio una domanda. |

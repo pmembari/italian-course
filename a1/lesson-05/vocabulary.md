@@ -103,7 +103,7 @@ Before reading the tables, look at the **four hotel photographs** and describe w
 | 💬 mi scusi | excuse me (polite) | Fixed expression / function word: learn in context (no noun article) | Mi scusi, ho un problema. |
 | ⚡ subito | immediately | Fixed expression / function word: learn in context (no noun article) | Arrivo subito. |
 | ✅ controllare | to check | Presente (io · tu · lui/lei · noi · voi · loro): controllo · controlli · controlla · controlliamo · controllate · controllano | Controllo la camera. |
-| 🔄 cambiare | to change | Presente (io · tu · lui/lei · noi · voi · loro): cambio · cambii · cambia · cambiiamo · cambiate · cambiano | Possiamo cambiare camera? |
+| 🔄 cambiare | to change | Presente (io · tu · lui/lei · noi · voi · loro): cambio · cambi · cambia · cambiamo · cambiate · cambiano | Possiamo cambiare camera? |
 | 🪟 finestra | window | la finestra → le finestre (F) | La finestra non si apre. |
 | 💡 lampada | lamp | la lampada → le lampade (F) | La lampada è rotta. |
 | ♨️ termosifone | radiator | il termosifone → i termosifoni (M) | Il termosifone non funziona. |
@@ -120,7 +120,7 @@ Before reading the tables, look at the **four hotel photographs** and describe w
 | 🏠 casavacanze | holiday rental | il casavacanze → i casavacanzi (M) | Leggo un annuncio di casevacanze. |
 | 🏠 bilocale | two-room apartment | il bilocale → i bilocali (M) | C'è un bilocale libero. |
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Manual%20Antonio%20beach%20panorama.jpg?width=120" width="54" alt="Photo of beach"> **spiaggia** | beach | la spiaggia → le spiagge (F) | È vicino alla spiaggia. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Manual%20Antonio%20beach%20panorama.jpg?width=120" width="54" alt="Photo of beach shoreline"> **lungomare** | seafront | Presente (io · tu · lui/lei · noi · voi · loro): lungomo · lungomi · lungoma · lungomiamo · lungomate · lungomano | È sul lungomare. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Manual%20Antonio%20beach%20panorama.jpg?width=120" width="54" alt="Photo of beach shoreline"> **lungomare** | seafront | il lungomare → i lungomari (M) | È sul lungomare. |
 | 🚉 stazione | station | la stazione → le stazioni (F) | È vicino alla stazione. |
 | 📍 zona centrale | central area | la zona centrale → le zone centrali | Preferisco una zona centrale. |
 | 👍 ben arredato | well furnished | il ben arredato → i ben arredati (M) | L'appartamento è ben arredato. |

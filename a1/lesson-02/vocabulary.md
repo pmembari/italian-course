@@ -96,7 +96,7 @@ Learn **one themed group** at a time. Read the model sentences, cover the meanin
 | 📰 giornalista | journalist | il/la giornalista → i giornalisti / le giornaliste | Fa la giornalista. |
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Inside%20drugstore.jpg?width=120" width="54" alt="Photo of pharmacy and staff"> **farmacista** | pharmacist | il/la farmacista → i farmacisti / le farmaciste | Lavora in farmacia. |
 | 🛒 commesso / commessa | shop assistant | la commesso / commessa → le commesso / commesse (F) | La commessa lavora in negozio. |
-| 🩺 infermiere / infermiera | nurse | Presente (io · tu · lui/lei · noi · voi · loro): infermio · infermii · infermie · infermiiamo · infermiete · infermiono | Fa l'infermiera. |
+| 🩺 infermiere / infermiera | nurse | l'infermiere / l'infermiera → gli infermieri / le infermiere (M/F) | Fa l'infermiera. |
 | 🏭 operaio / operaia | factory worker | l'operaio / operaia → le operaio / operaie (F) | Lavora in fabbrica. |
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chef%20cooking.jpg?width=120" width="54" alt="Photo of cook at work"> **cuoco / cuoca** | cook / chef | la cuoco / cuoca → le cuoco / cuoche (F) | Sono cuoca. |
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20teacher%20in%20class.jpg?width=120" width="54" alt="Photo of teacher in classroom"> **insegnante** | teacher | l'insegnante (M/F) → gli/le insegnanti | Lavora in una scuola. |
@@ -118,7 +118,7 @@ Learn **one themed group** at a time. Read the model sentences, cover the meanin
 | Foto / visual · Italian | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
 | 🏠 abitare | to live (reside) | Presente (io · tu · lui/lei · noi · voi · loro): abito · abiti · abita · abitiamo · abitate · abitano | Abito a Milano. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Reading.jpg?width=120" width="54" alt="Photo of reading"> **studiare** | to study | Presente (io · tu · lui/lei · noi · voi · loro): studio · studii · studia · studiiamo · studiate · studiano | Studio italiano. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Reading.jpg?width=120" width="54" alt="Photo of reading"> **studiare** | to study | Presente (io · tu · lui/lei · noi · voi · loro): studio · studi · studia · studiamo · studiate · studiano | Studio italiano. |
 | 📍 qui | here | Fixed or invariable expression: no noun article | Abito qui. |
 | 🔎 cercare | to look for | Presente (io · tu · lui/lei · noi · voi · loro): cerco · cerchi · cerca · cerchiamo · cercate · cercano | Cerco una stanza. |
 | 🎁 offrire | to offer | Presente (io · tu · lui/lei · noi · voi · loro): offro · offri · offre · offriamo · offrite · offrono | Offro una stanza. |
@@ -149,7 +149,7 @@ Learn **one themed group** at a time. Read the model sentences, cover the meanin
 | 🧩 vero / falso | true / false | Adjective M sg vero, F sg vera, M pl veri, F pl vere | La risposta è vera o falsa? |
 | 🔤 maschile | masculine | Adjective M/F sg maschile, M/F pl maschili | Questo è maschile. |
 | 🔤 femminile | feminine | Adjective M/F sg femminile, M/F pl femminili | Questa è femminile. |
-| 🔤 singolare | singular | Presente (io · tu · lui/lei · noi · voi · loro): singolo · singoli · singola · singoliamo · singolate · singolano | La parola è singolare. |
+| 🔤 singolare | singular | Grammar adjective: singolare (M/F sg), singolari (M/F pl); as noun il singolare | La parola è singolare. |
 | 🔤 negazione | negation | la negazione → le negazioni (F) | Non è la negazione. |
 | 💬 interrogativo | question word | l'interrogativo → gli interrogativi (M) | Chi è un interrogativo. |
 
