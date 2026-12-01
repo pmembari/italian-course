@@ -1,5 +1,7 @@
 # Lezione 3 — Vocabulary, pictures, sentences and shadowing
 
+> **Grammar-first guide:** For nouns learn definite article, singular and plural (e.g. **il libro → i libri**, **la casa → le case**, **lo studente → gli studenti**). M = masculine, F = feminine. Adjectives show masculine/feminine singular and plural. Verb **presente** forms are ordered **io, tu, lui/lei/Lei, noi, voi, loro**. Reflexive verbs include **mi/ti/si/ci/vi/si**; later lessons include the **passato prossimo** auxiliary and past participle. Fixed expressions do not need articles. Consult [grammar.md](grammar.md) for fuller explanations.
+
 > **Visual key:** For a concrete word with a suitable verified Commons photo, the table shows a **small real photograph**. For abstract words or concepts without a clear matched photo, it shows an **emoji as a fallback**. A photo illustrates the word, not a fictional person or an Italian grammar rule. Photos may be repeated for closely related terms. Always check the Italian wording and example sentence; [photo credits and licenses](../PHOTO_CREDITS.md).
 
 [← Lesson & conversations](lesson.md) · [Grammar](grammar.md) · **Vocabulary** · [Exercises](exercise.md)
@@ -52,128 +54,128 @@ Identify the visible items **in the original source images**, then say the word,
 
 ## 1. Drinks and café orders
 
-| Foto / visual · Italiano | English | فارسی | Original sentence |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original sentence |
 |---|---|---|---|
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glass-of-water.jpg?width=120" width="54" alt="Photo of glass of water"> **bevanda** | drink / beverage | نوشیدنی | Vorrei una bevanda fresca. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Espresso%20Coffee%2001.jpg?width=120" width="54" alt="Photo of espresso"> **caffè** | coffee | قهوه | Prendo un caffè, grazie. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cornetto%20e%20cappuccino.jpg?width=120" width="54" alt="Photo of cappuccino and cornetto"> **cappuccino** | cappuccino | کاپوچینو | Un cappuccino, per favore. |
-| 🍵 tè al limone | lemon tea | چای لیمویی | Vorrei un tè al limone. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glass%20of%20milk.jpg?width=120" width="54" alt="Photo of milk"> **tè al latte** | tea with milk | چای با شیر | Preferisco il tè al latte. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glass%20of%20milk.jpg?width=120" width="54" alt="Photo of milk"> **latte** | milk | شیر | Un bicchiere di latte, grazie. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glass-of-water.jpg?width=120" width="54" alt="Photo of glass of water"> **acqua minerale** | mineral water | آب معدنی | Prendo un'acqua minerale. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glass-of-water.jpg?width=120" width="54" alt="Photo of glass of water"> **acqua naturale** | still water | آب بدون گاز | Preferisco l'acqua naturale. |
-| 🍊 spremuta | freshly squeezed juice | آب‌میوه تازه | Vorrei una spremuta d'arancia. |
-| 🍊 aranciata | orange soft drink | نوشابه پرتقالی | Prendiamo un'aranciata. |
-| 🍋 pompelmo | grapefruit | گریپ‌فروت | Mi piace il pompelmo. |
-| ☕ aperitivo | aperitif / pre-dinner drink | نوشیدنی پیش از غذا | Prendiamo un aperitivo. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glass-of-water.jpg?width=120" width="54" alt="Photo of glass of water"> **bicchiere** | glass | لیوان | Un bicchiere d'acqua, grazie. |
-| 🍾 bottiglia | bottle | بطری | C'è una bottiglia sul tavolo. |
-| 💧 ghiaccio | ice | یخ | Un'acqua senza ghiaccio, per favore. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glass-of-water.jpg?width=120" width="54" alt="Photo of glass of water"> **bevanda** | drink / beverage | la bevanda → le bevande (F) | Vorrei una bevanda fresca. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Espresso%20Coffee%2001.jpg?width=120" width="54" alt="Photo of espresso"> **caffè** | coffee | il caffè → i caffè (M; invariable) | Prendo un caffè, grazie. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cornetto%20e%20cappuccino.jpg?width=120" width="54" alt="Photo of cappuccino and cornetto"> **cappuccino** | cappuccino | il cappuccino → i cappuccini (M) | Un cappuccino, per favore. |
+| 🍵 tè al limone | lemon tea | il tè al limone → i tè al limoni (M) | Vorrei un tè al limone. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glass%20of%20milk.jpg?width=120" width="54" alt="Photo of milk"> **tè al latte** | tea with milk | il tè al latte → i tè al latti (M) | Preferisco il tè al latte. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glass%20of%20milk.jpg?width=120" width="54" alt="Photo of milk"> **latte** | milk | il latte → i latti (M; usually uncountable) | Un bicchiere di latte, grazie. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glass-of-water.jpg?width=120" width="54" alt="Photo of glass of water"> **acqua minerale** | mineral water | l'acqua minerale → gli acqua minerali (M) | Prendo un'acqua minerale. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glass-of-water.jpg?width=120" width="54" alt="Photo of glass of water"> **acqua naturale** | still water | l'acqua naturale → gli acqua naturali (M) | Preferisco l'acqua naturale. |
+| 🍊 spremuta | freshly squeezed juice | la spremuta → le spremute (F) | Vorrei una spremuta d'arancia. |
+| 🍊 aranciata | orange soft drink | l'aranciata → le aranciate (F) | Prendiamo un'aranciata. |
+| 🍋 pompelmo | grapefruit | il pompelmo → i pompelmi (M) | Mi piace il pompelmo. |
+| ☕ aperitivo | aperitif / pre-dinner drink | l'aperitivo → gli aperitivi (M) | Prendiamo un aperitivo. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glass-of-water.jpg?width=120" width="54" alt="Photo of glass of water"> **bicchiere** | glass | Presente (io · tu · lui/lei · noi · voi · loro): bicchio · bicchii · bicchie · bicchiiamo · bicchiete · bicchiono | Un bicchiere d'acqua, grazie. |
+| 🍾 bottiglia | bottle | la bottiglia → le bottiglie (F) | C'è una bottiglia sul tavolo. |
+| 💧 ghiaccio | ice | il ghiaccio → i ghiacci (M) | Un'acqua senza ghiaccio, per favore. |
 
 ## 2. Snacks and ordering language
 
-| Foto / visual · Italiano | English | فارسی | Original sentence |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original sentence |
 |---|---|---|---|
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cornetto%20e%20cappuccino.jpg?width=120" width="54" alt="Photo of cappuccino and cornetto"> **cornetto** | Italian breakfast pastry | کروسان ایتالیایی | Vorrei un cornetto. |
-| 🍮 crema | custard / cream | کرم | Un cornetto con la crema. |
-| 🍓 marmellata | jam | مربا | Preferisco la marmellata. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sandwich.jpg?width=120" width="54" alt="Photo of sandwich"> **panino** | sandwich / bread roll | ساندویچ | Prendo un panino. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sandwich.jpg?width=120" width="54" alt="Photo of sandwich"> **tramezzino** | triangular sandwich | ساندویچ مثلثی | Vorrei un tramezzino. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sandwich.jpg?width=120" width="54" alt="Photo of sandwich"> **toast** | toasted sandwich | تُست | Prendiamo due toast. |
-| 📋 menù | menu | منو | Posso vedere il menù? |
-| 🤲 prendere | to take / order | گرفتن / سفارش دادن | Prendo un tè. |
-| 🤲 desiderare | to wish / want | خواستن | Che cosa desidera? |
-| 🤲 vorrei | I would like | مایلم / می‌خواهم | Vorrei un panino. |
-| 🤲 per me | for me | برای من | Per me un caffè. |
-| 💬 per favore | please | لطفاً | Un tè, per favore. |
-| 💬 per cortesia | please (polite) | لطفاً | Il conto, per cortesia. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Table%20setting%20in%20a%20restaurant.JPG?width=120" width="54" alt="Photo of restaurant table"> **ordinazione** | order (food/drink) | سفارش | Il cameriere prende l'ordinazione. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cornetto%20e%20cappuccino.jpg?width=120" width="54" alt="Photo of cappuccino and cornetto"> **cornetto** | Italian breakfast pastry | il cornetto → i cornetti (M) | Vorrei un cornetto. |
+| 🍮 crema | custard / cream | la crema → le creme (F) | Un cornetto con la crema. |
+| 🍓 marmellata | jam | la marmellata → le marmellate (F) | Preferisco la marmellata. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sandwich.jpg?width=120" width="54" alt="Photo of sandwich"> **panino** | sandwich / bread roll | il panino → i panini (M) | Prendo un panino. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sandwich.jpg?width=120" width="54" alt="Photo of sandwich"> **tramezzino** | triangular sandwich | il tramezzino → i tramezzini (M) | Vorrei un tramezzino. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sandwich.jpg?width=120" width="54" alt="Photo of sandwich"> **toast** | toasted sandwich | il toast → i toast (M) | Prendiamo due toast. |
+| 📋 menù | menu | il menù → i menù (M; invariable) | Posso vedere il menù? |
+| 🤲 prendere | to take / order | Presente (io · tu · lui/lei · noi · voi · loro): prendo · prendi · prende · prendiamo · prendete · prendono | Prendo un tè. |
+| 🤲 desiderare | to wish / want | Presente (io · tu · lui/lei · noi · voi · loro): desidero · desideri · desidera · desideriamo · desiderate · desiderano | Che cosa desidera? |
+| 🤲 vorrei | I would like | volere conditional: vorrei · vorresti · vorrebbe · vorremmo · vorreste · vorrebbero | Vorrei un panino. |
+| 🤲 per me | for me | Fixed expression / function word: learn in context (no noun article) | Per me un caffè. |
+| 💬 per favore | please | Fixed expression / function word: learn in context (no noun article) | Un tè, per favore. |
+| 💬 per cortesia | please (polite) | Fixed expression / function word: learn in context (no noun article) | Il conto, per cortesia. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Table%20setting%20in%20a%20restaurant.JPG?width=120" width="54" alt="Photo of restaurant table"> **ordinazione** | order (food/drink) | l'ordinazione → le ordinazioni (F) | Il cameriere prende l'ordinazione. |
 
 ## 3. Menu courses, foods and preferences
 
-| Foto / visual · Italiano | English | فارسی | Original sentence |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original sentence |
 |---|---|---|---|
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Collage%20cucina%20italiana.jpg?width=120" width="54" alt="Photo of Italian food dishes"> **antipasto** | starter / appetizer | پیش‌غذا | Prendiamo un antipasto. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Spaghetti.jpg?width=120" width="54" alt="Photo of spaghetti"> **primo piatto** | first course | غذای اول | Vorrei un primo piatto. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Collage%20cucina%20italiana.jpg?width=120" width="54" alt="Photo of Italian food dishes"> **secondo piatto** | main course | غذای دوم | Preferisco un secondo. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20salad.jpg?width=120" width="54" alt="Photo of salad"> **contorno** | side dish | مخلفات | Prendo un contorno di verdure. |
-| 🍮 dessert | dessert | دسر | Per dessert prendo un gelato. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Spaghetti.jpg?width=120" width="54" alt="Photo of spaghetti"> **pasta** | pasta | پاستا | Preferisco la pasta. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Spaghetti.jpg?width=120" width="54" alt="Photo of spaghetti"> **spaghetti** | spaghetti | اسپاگتی | Prendo gli spaghetti. |
-| 🍝 tortellini | stuffed pasta | تورتلینی | Vorrei i tortellini. |
-| 🍝 lasagne | lasagne | لازانیا | Le lasagne sono buone. |
-| 🍚 risotto | risotto / rice dish | ریزوتو | Prendiamo un risotto. |
-| 🥩 carne | meat | گوشت | Non mangio carne. |
-| 🐟 pesce | fish | ماهی | Preferisco il pesce. |
-| 🍗 pollo | chicken | مرغ | Prendo il pollo. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20salad.jpg?width=120" width="54" alt="Photo of salad"> **insalata** | salad | سالاد | L'insalata è fresca. |
-| 🍟 patatine fritte | French fries | سیب‌زمینی سرخ‌کرده | Vorrei le patatine fritte. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cheese.jpg?width=120" width="54" alt="Photo of cheese"> **formaggio** | cheese | پنیر | Il formaggio è buono. |
-| 🍇 frutta fresca | fresh fruit | میوه تازه | Prendo la frutta fresca. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gelato%20fatto%20in%20casa.jpg?width=120" width="54" alt="Photo of ice cream"> **gelato** | ice cream | بستنی | Il gelato è buonissimo. |
-| 💜 preferire | to prefer | ترجیح دادن | Preferisco il pesce. |
-| 🤲 volere | to want | خواستن | Vuoi un dolce? |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Collage%20cucina%20italiana.jpg?width=120" width="54" alt="Photo of Italian food dishes"> **antipasto** | starter / appetizer | l'antipasto → gli antipasti (M) | Prendiamo un antipasto. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Spaghetti.jpg?width=120" width="54" alt="Photo of spaghetti"> **primo piatto** | first course | il primo piatto → i primo piatti (M) | Vorrei un primo piatto. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Collage%20cucina%20italiana.jpg?width=120" width="54" alt="Photo of Italian food dishes"> **secondo piatto** | main course | il secondo piatto → i secondo piatti (M) | Preferisco un secondo. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20salad.jpg?width=120" width="54" alt="Photo of salad"> **contorno** | side dish | il contorno → i contorni (M) | Prendo un contorno di verdure. |
+| 🍮 dessert | dessert | il dessert → i dessert (M) | Per dessert prendo un gelato. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Spaghetti.jpg?width=120" width="54" alt="Photo of spaghetti"> **pasta** | pasta | la pasta → le paste (F) | Preferisco la pasta. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Spaghetti.jpg?width=120" width="54" alt="Photo of spaghetti"> **spaghetti** | spaghetti | gli spaghetti (M pl; singular lo spaghetto) | Prendo gli spaghetti. |
+| 🍝 tortellini | stuffed pasta | i tortellini (M pl; singular il tortellino) | Vorrei i tortellini. |
+| 🍝 lasagne | lasagne | le lasagne (F pl; singular la lasagna) | Le lasagne sono buone. |
+| 🍚 risotto | risotto / rice dish | il risotto → i risotti (M) | Prendiamo un risotto. |
+| 🥩 carne | meat | la carne → le carni (F; usually uncountable) | Non mangio carne. |
+| 🐟 pesce | fish | il pesce → i pesci (M) | Preferisco il pesce. |
+| 🍗 pollo | chicken | il pollo → i polli (M) | Prendo il pollo. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20salad.jpg?width=120" width="54" alt="Photo of salad"> **insalata** | salad | l'insalata → le insalate (F) | L'insalata è fresca. |
+| 🍟 patatine fritte | French fries | il patatine fritte → i patatine fritti (M) | Vorrei le patatine fritte. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cheese.jpg?width=120" width="54" alt="Photo of cheese"> **formaggio** | cheese | il formaggio → i formaggi (M) | Il formaggio è buono. |
+| 🍇 frutta fresca | fresh fruit | la frutta fresca (F; uncountable) | Prendo la frutta fresca. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gelato%20fatto%20in%20casa.jpg?width=120" width="54" alt="Photo of ice cream"> **gelato** | ice cream | il gelato → i gelati (M) | Il gelato è buonissimo. |
+| 💜 preferire | to prefer | Presente (io · tu · lui/lei · noi · voi · loro): preferisco · preferisci · preferisce · preferiamo · preferite · preferiscono | Preferisco il pesce. |
+| 🤲 volere | to want | Presente (io · tu · lui/lei · noi · voi · loro): voglio · vuoi · vuole · vogliamo · volete · vogliono | Vuoi un dolce? |
 
 ## 4. Tableware, extras and the bill
 
-| Foto / visual · Italiano | English | فارسی | Original sentence |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original sentence |
 |---|---|---|---|
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Table%20setting%20in%20a%20restaurant.JPG?width=120" width="54" alt="Photo of restaurant table"> **tavolo** | table | میز | Il tavolo è pronto. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Table%20setting%20in%20a%20restaurant.JPG?width=120" width="54" alt="Photo of restaurant table"> **piatto** | plate / dish | بشقاب / غذا | Mi porta un piatto? |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fork%20isolated%20on%20white%20background%2003.jpg?width=120" width="54" alt="Photo of fork"> **forchetta** | fork | چنگال | Manca una forchetta. |
-| 🔪 coltello | knife | چاقو | C'è un coltello sul tavolo. |
-| 🥄 cucchiaio | spoon | قاشق | Vorrei un cucchiaio. |
-| 🥄 cucchiaino | teaspoon | قاشق چای‌خوری | Mi porta un cucchiaino? |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Table%20setting%20in%20a%20restaurant.JPG?width=120" width="54" alt="Photo of restaurant table"> **tovagliolo** | napkin | دستمال سفره | Un tovagliolo, per favore. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Loaf%20Of%20Bread.jpg?width=120" width="54" alt="Photo of bread"> **pane** | bread | نان | Mi porta un po' di pane? |
-| 🧂 sale | salt | نمک | Il sale è sul tavolo. |
-| 🧂 pepe | pepper | فلفل | Vorrei un po' di pepe. |
-| 🫒 olio | oil | روغن | L'olio è vicino al pane. |
-| 🍶 aceto | vinegar | سرکه | C'è l'aceto sul tavolo? |
-| 🧾 conto | bill / check | صورت‌حساب | Il conto, per favore. |
-| 👨‍🍳 cameriere / cameriera | waiter / waitress | پیشخدمت | Il cameriere arriva. |
-| 🙋 cliente | customer | مشتری | Il cliente vuole il menù. |
-| 👍 buono / buona | good (adjective) | خوب | La pizza è buona. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Smiling%20woman%20(Unsplash).jpg?width=120" width="54" alt="Photo of smiling person"> **bene** | well (adverb) | به‌خوبی | Qui si mangia bene. |
-| 🚫 mancare | to be missing / lacking | کم بودن / نبودن | Manca un bicchiere. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Table%20setting%20in%20a%20restaurant.JPG?width=120" width="54" alt="Photo of restaurant table"> **tavolo** | table | il tavolo → i tavoli (M) | Il tavolo è pronto. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Table%20setting%20in%20a%20restaurant.JPG?width=120" width="54" alt="Photo of restaurant table"> **piatto** | plate / dish | il piatto → i piatti (M) | Mi porta un piatto? |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fork%20isolated%20on%20white%20background%2003.jpg?width=120" width="54" alt="Photo of fork"> **forchetta** | fork | la forchetta → le forchette (F) | Manca una forchetta. |
+| 🔪 coltello | knife | il coltello → i coltelli (M) | C'è un coltello sul tavolo. |
+| 🥄 cucchiaio | spoon | il cucchiaio → i cucchiai (M) | Vorrei un cucchiaio. |
+| 🥄 cucchiaino | teaspoon | il cucchiaino → i cucchiaini (M) | Mi porta un cucchiaino? |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Table%20setting%20in%20a%20restaurant.JPG?width=120" width="54" alt="Photo of restaurant table"> **tovagliolo** | napkin | il tovagliolo → i tovaglioli (M) | Un tovagliolo, per favore. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Loaf%20Of%20Bread.jpg?width=120" width="54" alt="Photo of bread"> **pane** | bread | il pane → i pani (M) | Mi porta un po' di pane? |
+| 🧂 sale | salt | il sale → i sali (M) | Il sale è sul tavolo. |
+| 🧂 pepe | pepper | il pepe → i pepi (M) | Vorrei un po' di pepe. |
+| 🫒 olio | oil | l'olio → gli oli (M) | L'olio è vicino al pane. |
+| 🍶 aceto | vinegar | l'aceto → gli aceti (M) | C'è l'aceto sul tavolo? |
+| 🧾 conto | bill / check | il conto → i conti (M) | Il conto, per favore. |
+| 👨‍🍳 cameriere / cameriera | waiter / waitress | Presente (io · tu · lui/lei · noi · voi · loro): camerio · camerii · camerie · cameriiamo · cameriete · cameriono | Il cameriere arriva. |
+| 🙋 cliente | customer | il/la cliente → i/le clienti | Il cliente vuole il menù. |
+| 👍 buono / buona | good (adjective) | Adjective M sg buono, F sg buona, M pl buoni, F pl buone | La pizza è buona. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Smiling%20woman%20(Unsplash).jpg?width=120" width="54" alt="Photo of smiling person"> **bene** | well (adverb) | Fixed or invariable expression: no noun article | Qui si mangia bene. |
+| 🚫 mancare | to be missing / lacking | Presente (io · tu · lui/lei · noi · voi · loro): manco · manchi · manca · manchiamo · mancate · mancano | Manca un bicchiere. |
 
 ## 5. Restaurants, reading ads and reservations
 
-| Foto / visual · Italiano | English | فارسی | Original sentence |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original sentence |
 |---|---|---|---|
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Restaurant%20interior%20with%20empty%20tables%20prepared%20for%20guests.jpg?width=120" width="54" alt="Photo of restaurant interior"> **ristorante** | restaurant | رستوران | Il ristorante è aperto. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Restaurant%20interior%20with%20empty%20tables%20prepared%20for%20guests.jpg?width=120" width="54" alt="Photo of restaurant interior"> **trattoria** | traditional casual restaurant | تراتوریا / غذاخوری سنتی | Ceniamo in trattoria. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Italian%20Pizza.jpg?width=120" width="54" alt="Photo of pizza"> **pizzeria** | pizzeria | پیتزافروشی | La pizzeria è vicina. |
-| ☕ bar | café / bar | کافه / بار | Prendo un caffè al bar. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gelato%20fatto%20in%20casa.jpg?width=120" width="54" alt="Photo of ice cream"> **gelateria** | ice-cream shop | بستنی‌فروشی | Andiamo in gelateria. |
-| 🏪 chiosco | kiosk / snack stand | کیوسک | Il chiosco è aperto. |
-| 🍝 rosticceria | prepared-food shop | فروشگاه غذای آماده | Compro qualcosa in rosticceria. |
-| 📢 annuncio | advertisement / notice | آگهی | Leggo l'annuncio. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20salad.jpg?width=120" width="54" alt="Photo of salad"> **vegetariano / vegetariana** | vegetarian | گیاهخوار | Cerco un ristorante vegetariano. |
-| 🔓 aperto / aperta | open | باز | È aperto stasera? |
-| 🚫 chiuso / chiusa | closed | بسته / تعطیل | Il locale è chiuso lunedì. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Reception%20.jpg?width=120" width="54" alt="Photo of hotel reception"> **prenotare** | to reserve / book | رزرو کردن | Vorrei prenotare un tavolo. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Reception%20.jpg?width=120" width="54" alt="Photo of hotel reception"> **prenotazione** | reservation | رزرو | Ho una prenotazione. |
-| 🎁 invito | invitation | دعوت | Grazie per l'invito. |
-| 🙋 ospite | guest | مهمان | Invitiamo quattro ospiti. |
-| 📅 stasera | this evening | امشب | Stasera andiamo al ristorante. |
-| 📅 a più tardi | see you later | بعداً می‌بینمت | Grazie, a più tardi! |
-| ❓ per quante persone? | for how many people? | برای چند نفر؟ | Un tavolo per quante persone? |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Restaurant%20interior%20with%20empty%20tables%20prepared%20for%20guests.jpg?width=120" width="54" alt="Photo of restaurant interior"> **ristorante** | restaurant | il ristorante → i ristoranti (M) | Il ristorante è aperto. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Restaurant%20interior%20with%20empty%20tables%20prepared%20for%20guests.jpg?width=120" width="54" alt="Photo of restaurant interior"> **trattoria** | traditional casual restaurant | la trattoria → le trattorie (F) | Ceniamo in trattoria. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Italian%20Pizza.jpg?width=120" width="54" alt="Photo of pizza"> **pizzeria** | pizzeria | la pizzeria → le pizzerie (F) | La pizzeria è vicina. |
+| ☕ bar | café / bar | il bar → i bar (M; invariable) | Prendo un caffè al bar. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gelato%20fatto%20in%20casa.jpg?width=120" width="54" alt="Photo of ice cream"> **gelateria** | ice-cream shop | la gelateria → le gelaterie (F) | Andiamo in gelateria. |
+| 🏪 chiosco | kiosk / snack stand | il chiosco → i chioschi (M) | Il chiosco è aperto. |
+| 🍝 rosticceria | prepared-food shop | la rosticceria → le rosticcerie (F) | Compro qualcosa in rosticceria. |
+| 📢 annuncio | advertisement / notice | l'annuncio → gli annunci (M) | Leggo l'annuncio. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20salad.jpg?width=120" width="54" alt="Photo of salad"> **vegetariano / vegetariana** | vegetarian | Adjective M sg vegetariano, F sg vegetariana, M pl vegetariani, F pl vegetariane | Cerco un ristorante vegetariano. |
+| 🔓 aperto / aperta | open | Adjective M sg aperto, F sg aperta, M pl aperti, F pl aperte | È aperto stasera? |
+| 🚫 chiuso / chiusa | closed | Adjective M sg chiuso, F sg chiusa, M pl chiusi, F pl chiuse | Il locale è chiuso lunedì. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Reception%20.jpg?width=120" width="54" alt="Photo of hotel reception"> **prenotare** | to reserve / book | Presente (io · tu · lui/lei · noi · voi · loro): prenoto · prenoti · prenota · prenotiamo · prenotate · prenotano | Vorrei prenotare un tavolo. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Reception%20.jpg?width=120" width="54" alt="Photo of hotel reception"> **prenotazione** | reservation | la prenotazione → le prenotazioni (F) | Ho una prenotazione. |
+| 🎁 invito | invitation | l'invito → gli inviti (M) | Grazie per l'invito. |
+| 🙋 ospite | guest | l'ospite (M/F) → gli/le ospiti | Invitiamo quattro ospiti. |
+| 📅 stasera | this evening | la stasera → le stasere (F) | Stasera andiamo al ristorante. |
+| 📅 a più tardi | see you later | Fixed expression / function word: learn in context (no noun article) | Grazie, a più tardi! |
+| ❓ per quante persone? | for how many people? | Fixed expression / function word: learn in context (no noun article) | Un tavolo per quante persone? |
 
 ## 6. Useful classroom and reading words
 
-| Foto / visual · Italiano | English | فارسی | Original sentence |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original sentence |
 |---|---|---|---|
-| ☑️ scegliere | to choose | انتخاب کردن | Scegli il piatto. |
-| ✍️ abbinare | to match | وصل کردن | Abbina le bevande alle immagini. |
-| 🎧 ascoltare | to listen | گوش دادن | Ascolta il dialogo. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Reading.jpg?width=120" width="54" alt="Photo of reading"> **leggere** | to read | خواندن | Leggi il menù. |
-| ✍️ completare | to complete | کامل کردن | Completa la frase. |
-| 💬 dialogo | dialogue | گفتگو | Leggo un dialogo. |
-| 💬 interrogativo | question word | واژه پرسشی | Quale è un interrogativo. |
-| 🔤 plurale | plural | جمع | Qual è il plurale? |
-| 🔤 singolare | singular | مفرد | La parola è al singolare. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **piacere** | to like / pleasure | دوست داشتن / لذت | Mi piace il gelato. |
+| ☑️ scegliere | to choose | Presente (io · tu · lui/lei · noi · voi · loro): scelgo · scegli · sceglie · scegliamo · scegliete · scelgono | Scegli il piatto. |
+| ✍️ abbinare | to match | Presente (io · tu · lui/lei · noi · voi · loro): abbino · abbini · abbina · abbiniamo · abbinate · abbinano | Abbina le bevande alle immagini. |
+| 🎧 ascoltare | to listen | Presente (io · tu · lui/lei · noi · voi · loro): ascolto · ascolti · ascolta · ascoltiamo · ascoltate · ascoltano | Ascolta il dialogo. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Reading.jpg?width=120" width="54" alt="Photo of reading"> **leggere** | to read | Presente (io · tu · lui/lei · noi · voi · loro): leggo · leggi · legge · leggiamo · leggete · leggono | Leggi il menù. |
+| ✍️ completare | to complete | Presente (io · tu · lui/lei · noi · voi · loro): completo · completi · completa · completiamo · completate · completano | Completa la frase. |
+| 💬 dialogo | dialogue | il dialogo → i dialoghi (M) | Leggo un dialogo. |
+| 💬 interrogativo | question word | l'interrogativo → gli interrogativi (M) | Quale è un interrogativo. |
+| 🔤 plurale | plural | Adjective M/F sg plurale, M/F pl plurali | Qual è il plurale? |
+| 🔤 singolare | singular | Presente (io · tu · lui/lei · noi · voi · loro): singolo · singoli · singola · singoliamo · singolate · singolano | La parola è al singolare. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **piacere** | to like / pleasure | Presente (io · tu · lui/lei · noi · voi · loro): piaccio · piaci · piace · piacciamo · piacete · piacciono | Mi piace il gelato. |
 
 
 ## Picture memory lab — three rounds

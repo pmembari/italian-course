@@ -1,10 +1,12 @@
 # Lezione 1 — Vocabulary with examples and visual practice
 
+> **Grammar-first guide:** For nouns learn definite article, singular and plural (e.g. **il libro → i libri**, **la casa → le case**, **lo studente → gli studenti**). M = masculine, F = feminine. Adjectives show masculine/feminine singular and plural. Verb **presente** forms are ordered **io, tu, lui/lei/Lei, noi, voi, loro**. Reflexive verbs include **mi/ti/si/ci/vi/si**; later lessons include the **passato prossimo** auxiliary and past participle. Fixed expressions do not need articles. Consult [grammar.md](grammar.md) for fuller explanations.
+
 > **Visual key:** For a concrete word with a suitable verified Commons photo, the table shows a **small real photograph**. For abstract words or concepts without a clear matched photo, it shows an **emoji as a fallback**. A photo illustrates the word, not a fictional person or an Italian grammar rule. Photos may be repeated for closely related terms. Always check the Italian wording and example sentence; [photo credits and licenses](../PHOTO_CREDITS.md).
 
 [← Lesson & conversations](lesson.md) · [Grammar](grammar.md) · **Vocabulary** · [Exercises](exercise.md)
 
-> This page draws from the **Lezione 1 section** of *Nuovo Espresso 1 Glossario* (65-page Italian–Persian PDF), pp. **1–7**, checked against the uploaded source. It offers an expanded **selection**, not a reproduction of the complete glossary. English translations, original examples, and new practice tasks are added for self-study. Some sample sentences deliberately preview later grammar.
+> This page draws from the **Lezione 1 section** of *Nuovo Espresso 1 Glossario* (65-page Italian–Italian grammatical PDF), pp. **1–7**, checked against the uploaded source. It offers an expanded **selection**, not a reproduction of the complete glossary. English translations, original examples, and new practice tasks are added for self-study. Some sample sentences deliberately preview later grammar.
 
 **How to learn:** Read one group at a time, cover the translation columns, reconstruct five expressions aloud, then use them in original sentences. The [lesson page](lesson.md) contains the full conversation/activity sequence from the main book.
 
@@ -46,158 +48,158 @@ Read the objects in these actual book visuals **before** looking at any translat
 
 *Glossary pp. 1, 6–7 · book pp. 5–6 and 16*
 
-| Foto / visual · Italiano | English | فارسی | Example (original) |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Example (original) |
 |---|---|---|---|
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **ciao** | hi / bye (informal) | سلام / خداحافظ | Ciao, Rosa! A domani. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **buongiorno** | good morning / hello | روز بخیر | Buongiorno, professore. |
-| 👋 buona sera | good evening | عصر بخیر | Buona sera, signora. |
-| 👋 buona notte | good night | شب بخیر | Buona notte, a domani. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **salve** | hello (neutral) | سلام | Salve, come sta? |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **arrivederci** | goodbye (polite) | به امید دیدار | Arrivederci, signora. |
-| 👋 a presto | see you soon | به زودی می‌بینمت | Ciao, a presto! |
-| 👋 a domani | see you tomorrow | تا فردا | Arrivederci, a domani! |
-| 👋 buona giornata | have a good day | روز خوبی داشته باشید | Buona giornata, professore. |
-| 👋 alla prossima volta | until next time | تا دفعه بعد | A presto, alla prossima volta! |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **piacere** | nice to meet you | خوشبختم | Piacere, sono Luca. |
-| 💬 scusi | excuse me (formal) | ببخشید | Scusi, Lei è di Roma? |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **ciao** | hi / bye (informal) | Fixed or invariable expression: no noun article | Ciao, Rosa! A domani. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **buongiorno** | good morning / hello | il buongiorno → i buongiorni (M) | Buongiorno, professore. |
+| 👋 buona sera | good evening | Fixed expression / function word: learn in context (no noun article) | Buona sera, signora. |
+| 👋 buona notte | good night | Fixed expression / function word: learn in context (no noun article) | Buona notte, a domani. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **salve** | hello (neutral) | il salve → i salvi (M) | Salve, come sta? |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **arrivederci** | goodbye (polite) | Fixed or invariable expression: no noun article | Arrivederci, signora. |
+| 👋 a presto | see you soon | Fixed expression / function word: learn in context (no noun article) | Ciao, a presto! |
+| 👋 a domani | see you tomorrow | Fixed expression / function word: learn in context (no noun article) | Arrivederci, a domani! |
+| 👋 buona giornata | have a good day | Fixed expression / function word: learn in context (no noun article) | Buona giornata, professore. |
+| 👋 alla prossima volta | until next time | Fixed expression / function word: learn in context (no noun article) | A presto, alla prossima volta! |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **piacere** | nice to meet you | Presente (io · tu · lui/lei · noi · voi · loro): piaccio · piaci · piace · piacciamo · piacete · piacciono | Piacere, sono Luca. |
+| 💬 scusi | excuse me (formal) | scusare: formal imperative (Lei) scusi | Scusi, Lei è di Roma? |
 
 ## 2. People, introductions and social language
 
 *Glossary pp. 1–2, 6–7 · book pp. 7–8*
 
-| Foto / visual · Italiano | English | فارسی | Example (original) |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Example (original) |
 |---|---|---|---|
-| 🙋 signore | gentleman / sir | آقا | Il signore si chiama Pietro. |
-| 🙋 signora | lady / madam | خانم | La signora è italiana. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20teacher%20in%20class.jpg?width=120" width="54" alt="Photo of teacher in classroom"> **professore** | professor / teacher | استاد | Buongiorno, professore! |
-| 🙋 persona | person | شخص | Questa persona è di Napoli. |
-| 🙋 gruppo | group | گروه | Il gruppo è qui. |
-| 🏷️ nome | first name / name | نام | Qual è il tuo nome? |
-| 🏷️ cognome | surname | نام خانوادگی | Il mio cognome è Verdi. |
-| 🏷️ chiamarsi | to be called / named | نامیده شدن | Mi chiamo Anna. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **presentarsi** | to introduce oneself | خود را معرفی کردن | È il momento di presentarsi. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **presentare** | to present / introduce | معرفی کردن | Presento una persona. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **fare conoscenza** | to get acquainted | آشنا شدن | Facciamo conoscenza. |
-| 💬 darsi del tu | to use informal you | تو خطاب کردن | Possiamo darci del tu? |
-| 💬 darsi del Lei | to use formal you | شما خطاب کردن | In ufficio ci diamo del Lei. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **amici** | friends | دوستان | I miei amici sono qui. |
-| 🫂 parente | relative | فامیل | Un mio parente vive in Italia. |
-| 🤝 abbraccio | hug | بغل | Un abbraccio, a presto! |
-| 🤝 bacio | kiss | بوسه | Un bacio alla mamma. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **salutare** | to greet / say goodbye | سلام / خداحافظی کردن | Saluto il professore. |
+| 🙋 signore | gentleman / sir | il signore → i signori (M) | Il signore si chiama Pietro. |
+| 🙋 signora | lady / madam | la signora → le signore (F) | La signora è italiana. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20teacher%20in%20class.jpg?width=120" width="54" alt="Photo of teacher in classroom"> **professore** | professor / teacher | il professore → i professori (M) | Buongiorno, professore! |
+| 🙋 persona | person | la persona → le persone (F) | Questa persona è di Napoli. |
+| 🙋 gruppo | group | il gruppo → i gruppi (M) | Il gruppo è qui. |
+| 🏷️ nome | first name / name | il nome → i nomi (M) | Qual è il tuo nome? |
+| 🏷️ cognome | surname | il cognome → i cognomi (M) | Il mio cognome è Verdi. |
+| 🏷️ chiamarsi | to be called / named | Presente (io · tu · lui/lei · noi · voi · loro): mi chiamo · ti chiami · si chiama · ci chiamiamo · vi chiamate · si chiamano | Mi chiamo Anna. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **presentarsi** | to introduce oneself | Presente (io · tu · lui/lei · noi · voi · loro): mi presento · ti presenti · si presenta · ci presentiamo · vi presentate · si presentano | È il momento di presentarsi. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **presentare** | to present / introduce | Presente (io · tu · lui/lei · noi · voi · loro): presento · presenti · presenta · presentiamo · presentate · presentano | Presento una persona. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **fare conoscenza** | to get acquainted | Presente (io · tu · lui/lei · noi · voi · loro): faccio conoscenza · fai conoscenza · fa conoscenza · facciamo conoscenza · fate conoscenza · fanno conoscenza | Facciamo conoscenza. |
+| 💬 darsi del tu | to use informal you | Presente (io · tu · lui/lei · noi · voi · loro): mi do del tu · ti dai del tu · si dà del tu · ci diamo del tu · vi date del tu · si danno del tu | Possiamo darci del tu? |
+| 💬 darsi del Lei | to use formal you | Presente (io · tu · lui/lei · noi · voi · loro): mi do del Lei · ti dai del Lei · si dà del Lei · ci diamo del Lei · vi date del Lei · si danno del Lei | In ufficio ci diamo del Lei. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **amici** | friends | gli amici (M pl; singular l'amico) | I miei amici sono qui. |
+| 🫂 parente | relative | il/la parente → i/le parenti | Un mio parente vive in Italia. |
+| 🤝 abbraccio | hug | l'abbraccio → gli abbracci (M) | Un abbraccio, a presto! |
+| 🤝 bacio | kiss | il bacio → i baci (M) | Un bacio alla mamma. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **salutare** | to greet / say goodbye | Presente (io · tu · lui/lei · noi · voi · loro): saluto · saluti · saluta · salutiamo · salutate · salutano | Saluto il professore. |
 
 ## 3. Pronouns, verbs and questions
 
 *Glossary pp. 1–5 · book pp. 5, 7, 10 and 13*
 
-| Foto / visual · Italiano | English | فارسی | Example (original) |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Example (original) |
 |---|---|---|---|
-| 🙋 io | I | من | Io sono Laura. |
-| 🙋 tu | you (informal) | تو | Tu sei di Roma? |
-| 🙋 Lei | you (formal) | شما | Lei come si chiama? |
-| 🧑‍💻 essere | to be | بودن | Sono di Milano. |
-| 🧑‍💻 sono | I am / they are | هستم | Sono di Firenze. |
-| 🧑‍💻 sei | you are (informal) | هستی | Sei inglese? |
-| 🧑‍💻 è | he/she/you-formal is | هست | Lei è italiana. |
-| 🧑‍💻 avere | to have | داشتن | Ho un indirizzo. |
-| 💬 chiedere | to ask | پرسیدن | Chiedo un nome. |
-| 💬 dire | to say | گفتن | Come si dice? |
-| 💬 come | how | چطور | Come ti chiami? |
-| 💬 quale | which | کدام | Quale parola? |
-| 💬 qual è | which/what is | کدام است | Qual è il numero? |
-| 📍 paese | country | کشور | Di quale paese sei? |
-| 🌍 nazionalità | nationality | ملیت | Qual è la nazionalità? |
-| 📍 provenienza | origin | زادگاه / اصل | Chiedo la provenienza. |
-| ❓ quando | when | وقتی که | Quando arriva Marco? |
-| 🔢 numero | number | عدد | Il numero è sette. |
+| 🙋 io | I | Subject pronoun: 1st-person singular | Io sono Laura. |
+| 🙋 tu | you (informal) | Subject pronoun: 2nd-person singular | Tu sei di Roma? |
+| 🙋 Lei | you (formal) | Subject pronoun: formal you, 3rd-person verb | Lei come si chiama? |
+| 🧑‍💻 essere | to be | Presente (io · tu · lui/lei · noi · voi · loro): sono · sei · è · siamo · siete · sono | Sono di Milano. |
+| 🧑‍💻 sono | I am / they are | essere: io/loro sono | Sono di Firenze. |
+| 🧑‍💻 sei | you are (informal) | essere: tu sei | Sei inglese? |
+| 🧑‍💻 è | he/she/you-formal is | essere: lui/lei/Lei è | Lei è italiana. |
+| 🧑‍💻 avere | to have | Presente (io · tu · lui/lei · noi · voi · loro): ho · hai · ha · abbiamo · avete · hanno | Ho un indirizzo. |
+| 💬 chiedere | to ask | Presente (io · tu · lui/lei · noi · voi · loro): chiedo · chiedi · chiede · chiediamo · chiedete · chiedono | Chiedo un nome. |
+| 💬 dire | to say | Presente (io · tu · lui/lei · noi · voi · loro): dico · dici · dice · diciamo · dite · dicono | Come si dice? |
+| 💬 come | how | Fixed or invariable expression: no noun article | Come ti chiami? |
+| 💬 quale | which | Interrogative: quale sg, quali pl | Quale parola? |
+| 💬 qual è | which/what is | Interrogative: qual è (no apostrophe) | Qual è il numero? |
+| 📍 paese | country | il paese → i paesi (M) | Di quale paese sei? |
+| 🌍 nazionalità | nationality | il nazionalità → i nazionalità (M) | Qual è la nazionalità? |
+| 📍 provenienza | origin | la provenienza → le provenienze (F) | Chiedo la provenienza. |
+| ❓ quando | when | il quando → i quandi (M) | Quando arriva Marco? |
+| 🔢 numero | number | il numero → i numeri (M) | Il numero è sette. |
 
 ## 4. Countries, languages and nationalities
 
 *Glossary pp. 4–5 · book pp. 10–11*
 
-| Foto / visual · Italiano | English | فارسی | Example (original) |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Example (original) |
 |---|---|---|---|
-| 🌍 italiano / italiana | Italian | ایتالیایی | Marco è italiano; Sara è italiana. |
-| 🇬🇧 inglese | English | انگلیسی | Luca è inglese. |
-| 🌍 irlandese | Irish | ایرلندی | Emma è irlandese. |
-| 🌍 tedesco / tedesca | German | آلمانی | Lena è tedesca. |
-| 🌍 austriaco / austriaca | Austrian | اتریشی | Franz è austriaco. |
-| 🌍 svizzero / svizzera | Swiss | سوئیسی | Nina è svizzera. |
-| 🌍 francese | French | فرانسوی | Marie è francese. |
-| 🌍 spagnolo / spagnola | Spanish | اسپانیایی | Rosa è spagnola. |
-| 🌍 portoghese | Portuguese | پرتغالی | Lui è portoghese. |
-| 🇩🇪 Germania | Germany | آلمان | Berlino è in Germania. |
-| 🇦🇹 Austria | Austria | اتریش | Vienna è in Austria. |
-| 🇨🇭 Svizzera | Switzerland | سوئیس | Berna è in Svizzera. |
-| 🇪🇸 Spagna | Spain | اسپانیا | Madrid è in Spagna. |
-| 🇫🇷 Francia | France | فرانسه | Parigi è in Francia. |
-| 🇬🇧 Inghilterra | England | انگلستان | Londra è in Inghilterra. |
-| 🇮🇪 Irlanda | Ireland | ایرلند | Dublino è in Irlanda. |
-| 🇵🇹 Portogallo | Portugal | پرتغال | Lisbona è in Portogallo. |
-| 📍 città | city | شهر | Roma è una città. |
+| 🌍 italiano / italiana | Italian | Adjective M sg italiano, F sg italiana, M pl italiani, F pl italiane | Marco è italiano; Sara è italiana. |
+| 🇬🇧 inglese | English | Italian grammar | Luca è inglese. |
+| 🌍 irlandese | Irish | l'irlandese → gli irlandesi (M) | Emma è irlandese. |
+| 🌍 tedesco / tedesca | German | Adjective M sg tedesco, F sg tedesca, M pl tedesci, F pl tedesce | Lena è tedesca. |
+| 🌍 austriaco / austriaca | Austrian | Adjective M sg austriaco, F sg austriaca, M pl austriaci, F pl austriace | Franz è austriaco. |
+| 🌍 svizzero / svizzera | Swiss | Adjective M sg svizzero, F sg svizzera, M pl svizzeri, F pl svizzere | Nina è svizzera. |
+| 🌍 francese | French | il francese → i francesi (M) | Marie è francese. |
+| 🌍 spagnolo / spagnola | Spanish | Adjective M sg spagnolo, F sg spagnola, M pl spagnoli, F pl spagnole | Rosa è spagnola. |
+| 🌍 portoghese | Portuguese | Adjective M/F sg portoghese, M/F pl portoghesi | Lui è portoghese. |
+| 🇩🇪 Germania | Germany | Germania: proper name, no ordinary plural | Berlino è in Germania. |
+| 🇦🇹 Austria | Austria | Austria: proper name, no ordinary plural | Vienna è in Austria. |
+| 🇨🇭 Svizzera | Switzerland | Svizzera: proper name, no ordinary plural | Berna è in Svizzera. |
+| 🇪🇸 Spagna | Spain | Spagna: proper name, no ordinary plural | Madrid è in Spagna. |
+| 🇫🇷 Francia | France | Francia: proper name, no ordinary plural | Parigi è in Francia. |
+| 🇬🇧 Inghilterra | England | Inghilterra: proper name, no ordinary plural | Londra è in Inghilterra. |
+| 🇮🇪 Irlanda | Ireland | Irlanda: proper name, no ordinary plural | Dublino è in Irlanda. |
+| 🇵🇹 Portogallo | Portugal | Portogallo: proper name, no ordinary plural | Lisbona è in Portogallo. |
+| 📍 città | city | la città → le città (F; invariable) | Roma è una città. |
 
 ## 5. Alphabet, reading and classroom actions
 
 *Glossary pp. 1–6 · book pp. 8–9*
 
-| Foto / visual · Italiano | English | فارسی | Example (original) |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Example (original) |
 |---|---|---|---|
-| 🔤 alfabeto | alphabet | الفبا | L'alfabeto italiano. |
-| 🔤 lettera | letter | حرف | La lettera C. |
-| ✍️ scrivere | to write | نوشتن | Scrivo il nome. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Reading.jpg?width=120" width="54" alt="Photo of reading"> **leggere** | to read | خواندن | Leggo il dialogo. |
-| 🎧 ascoltare | to listen | گوش دادن | Ascolto e ripeto. |
-| 🎧 ripetere | to repeat | تکرار کردن | Ripeto la parola. |
-| ✍️ completare | to complete | کامل کردن | Completo la frase. |
-| 💬 dialogo | dialogue | گفتگو | Leggiamo un dialogo. |
-| ✍️ abbinare | to match | جور کردن | Abbino le parole. |
-| 🎨 disegno | drawing | نقاشی | Il disegno è semplice. |
-| ✍️ verificare | to check / verify | بررسی کردن | Verifico la risposta. |
-| ✍️ ordinare | to order / arrange | مرتب کردن | Ordino le parole. |
-| 🔤 pronunciare | to pronounce | تلفظ کردن | Pronuncio il nome. |
-| 🔤 suono | sound | صدا | Il suono è diverso. |
-| ✍️ ricostruire | to reconstruct | دوباره ساختن | Ricostruisco il dialogo. |
-| 🏷️ frase | sentence | جمله | Scrivo una frase. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/School%20Classroom%20With%20Equipment%20-%20Creative%20Commons%20Attribution%20Only.jpg?width=120" width="54" alt="Photo of classroom"> **studente** | student | دانشجو / دانش‌آموز | Lo studente ascolta. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/School%20Classroom%20With%20Equipment%20-%20Creative%20Commons%20Attribution%20Only.jpg?width=120" width="54" alt="Photo of classroom"> **compagno** | classmate | هم‌کلاسی | Il compagno ripete. |
-| 🔤 modello | model | نمونه | Seguo il modello. |
-| ✍️ esercizio | exercise | تمرین | Faccio un esercizio. |
+| 🔤 alfabeto | alphabet | l'alfabeto → gli alfabeti (M) | L'alfabeto italiano. |
+| 🔤 lettera | letter | la lettera → le lettere (F) | La lettera C. |
+| ✍️ scrivere | to write | Presente (io · tu · lui/lei · noi · voi · loro): scrivo · scrivi · scrive · scriviamo · scrivete · scrivono | Scrivo il nome. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Reading.jpg?width=120" width="54" alt="Photo of reading"> **leggere** | to read | Presente (io · tu · lui/lei · noi · voi · loro): leggo · leggi · legge · leggiamo · leggete · leggono | Leggo il dialogo. |
+| 🎧 ascoltare | to listen | Presente (io · tu · lui/lei · noi · voi · loro): ascolto · ascolti · ascolta · ascoltiamo · ascoltate · ascoltano | Ascolto e ripeto. |
+| 🎧 ripetere | to repeat | Presente (io · tu · lui/lei · noi · voi · loro): ripeto · ripeti · ripete · ripetiamo · ripetete · ripetono | Ripeto la parola. |
+| ✍️ completare | to complete | Presente (io · tu · lui/lei · noi · voi · loro): completo · completi · completa · completiamo · completate · completano | Completo la frase. |
+| 💬 dialogo | dialogue | il dialogo → i dialoghi (M) | Leggiamo un dialogo. |
+| ✍️ abbinare | to match | Presente (io · tu · lui/lei · noi · voi · loro): abbino · abbini · abbina · abbiniamo · abbinate · abbinano | Abbino le parole. |
+| 🎨 disegno | drawing | il disegno → i disegni (M) | Il disegno è semplice. |
+| ✍️ verificare | to check / verify | Presente (io · tu · lui/lei · noi · voi · loro): verifico · verifichi · verifica · verifichiamo · verificate · verificano | Verifico la risposta. |
+| ✍️ ordinare | to order / arrange | Presente (io · tu · lui/lei · noi · voi · loro): ordino · ordini · ordina · ordiniamo · ordinate · ordinano | Ordino le parole. |
+| 🔤 pronunciare | to pronounce | Presente (io · tu · lui/lei · noi · voi · loro): pronuncio · pronunci · pronuncia · pronunciiamo · pronunciate · pronunciano | Pronuncio il nome. |
+| 🔤 suono | sound | il suono → i suoni (M) | Il suono è diverso. |
+| ✍️ ricostruire | to reconstruct | Presente (io · tu · lui/lei · noi · voi · loro): ricostruo · ricostrui · ricostrue · ricostruiamo · ricostruite · ricostruono | Ricostruisco il dialogo. |
+| 🏷️ frase | sentence | la frase → le frasi (F) | Scrivo una frase. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/School%20Classroom%20With%20Equipment%20-%20Creative%20Commons%20Attribution%20Only.jpg?width=120" width="54" alt="Photo of classroom"> **studente** | student | lo studente / la studentessa → gli studenti / le studentesse | Lo studente ascolta. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/School%20Classroom%20With%20Equipment%20-%20Creative%20Commons%20Attribution%20Only.jpg?width=120" width="54" alt="Photo of classroom"> **compagno** | classmate | il compagno → i compagni (M) | Il compagno ripete. |
+| 🔤 modello | model | il modello → i modelli (M) | Seguo il modello. |
+| ✍️ esercizio | exercise | l'esercizio → gli esercizi (M) | Faccio un esercizio. |
 
 ## 6. Contact details and useful everyday words
 
 *Glossary pp. 4–6 · book pp. 11–12*
 
-| Foto / visual · Italiano | English | فارسی | Example (original) |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Example (original) |
 |---|---|---|---|
-| 📍 indirizzo | address | آدرس | L'indirizzo è inventato. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Celullar%20or%20mobile%20phone.jpg?width=120" width="54" alt="Photo of mobile phone"> **cellulare** | mobile phone | موبایل | Ho un cellulare. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Celullar%20or%20mobile%20phone.jpg?width=120" width="54" alt="Photo of mobile phone"> **numero di telefono** | phone number | شماره تلفن | Qual è il numero di telefono? |
-| 📄 foglio | sheet of paper | برگه | Scrivo su un foglio. |
-| 💬 domanda | question | سؤال | Faccio una domanda. |
-| 🔢 risultato | result | نتیجه | Confronto il risultato. |
-| ✍️ confrontare | to compare | مقایسه کردن | Confronto due risposte. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **conoscere** | to know / meet | شناختن | Conosco Anna. |
-| 🧩 immaginario | imaginary / fictional | خیالی | Uso un nome immaginario. |
-| 🧭 a sinistra | on the left | سمت چپ | Il numero è a sinistra. |
-| 🧭 a destra | on the right | سمت راست | Il nome è a destra. |
-| 💬 a turno | in turns | به نوبت | Parliamo a turno. |
+| 📍 indirizzo | address | l'indirizzo → gli indirizzi (M) | L'indirizzo è inventato. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Celullar%20or%20mobile%20phone.jpg?width=120" width="54" alt="Photo of mobile phone"> **cellulare** | mobile phone | Presente (io · tu · lui/lei · noi · voi · loro): cellulo · celluli · cellula · celluliamo · cellulate · cellulano | Ho un cellulare. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Celullar%20or%20mobile%20phone.jpg?width=120" width="54" alt="Photo of mobile phone"> **numero di telefono** | phone number | il numero di telefono → i numeri di telefono | Qual è il numero di telefono? |
+| 📄 foglio | sheet of paper | il foglio → i fogli (M) | Scrivo su un foglio. |
+| 💬 domanda | question | la domanda → le domande (F) | Faccio una domanda. |
+| 🔢 risultato | result | il risultato → i risultati (M) | Confronto il risultato. |
+| ✍️ confrontare | to compare | Presente (io · tu · lui/lei · noi · voi · loro): confronto · confronti · confronta · confrontiamo · confrontate · confrontano | Confronto due risposte. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **conoscere** | to know / meet | Presente (io · tu · lui/lei · noi · voi · loro): conosco · conosci · conosce · conosciamo · conoscete · conoscono | Conosco Anna. |
+| 🧩 immaginario | imaginary / fictional | l'immaginario → gli immaginari (M) | Uso un nome immaginario. |
+| 🧭 a sinistra | on the left | Fixed expression / function word: learn in context (no noun article) | Il numero è a sinistra. |
+| 🧭 a destra | on the right | Fixed expression / function word: learn in context (no noun article) | Il nome è a destra. |
+| 💬 a turno | in turns | Fixed expression / function word: learn in context (no noun article) | Parliamo a turno. |
 
 ## 7. Pronunciation-picture words from book p. 8
 
 *Book p. 8; corresponding glossary entries p. 3*
 
-| Foto / visual · Italiano | English | فارسی | Example (original) |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Example (original) |
 |---|---|---|---|
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Espresso%20Coffee%2001.jpg?width=120" width="54" alt="Photo of espresso"> **caffè** | coffee | قهوه | Il caffè è buono. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Cat.jpg?width=120" width="54" alt="Photo of cat"> **gatto** | cat | گربه | Il gatto è qui. |
-| 🎬 cinema | cinema | سینما | Il cinema è vicino. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Classical%20Guitar.jpg?width=120" width="54" alt="Photo of guitar"> **chitarra** | guitar | گیتار | Ho una chitarra. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gelato%20fatto%20in%20casa.jpg?width=120" width="54" alt="Photo of ice cream"> **gelato** | ice cream | بستنی | Il gelato è buono. |
-| 📖 giornale | newspaper | روزنامه | Leggo il giornale. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cheese.jpg?width=120" width="54" alt="Photo of cheese"> **formaggio** | cheese | پنیر | Mi piace il formaggio. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Photo%20of%20a%20dog.jpg?width=120" width="54" alt="Photo of dog"> **cane** | dog | سگ | Il cane è qui. |
-| 🍬 zucchero | sugar | شکر | Lo zucchero è bianco. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Doctor%20examines%20patient%20with%20stethoscope.jpg?width=120" width="54" alt="Photo of doctor at work"> **medico** | doctor | پزشک | Il medico è italiano. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Espresso%20Coffee%2001.jpg?width=120" width="54" alt="Photo of espresso"> **caffè** | coffee | il caffè → i caffè (M; invariable) | Il caffè è buono. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Cat.jpg?width=120" width="54" alt="Photo of cat"> **gatto** | cat | il gatto → i gatti (M) | Il gatto è qui. |
+| 🎬 cinema | cinema | il cinema → i cinema (M; invariable) | Il cinema è vicino. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Classical%20Guitar.jpg?width=120" width="54" alt="Photo of guitar"> **chitarra** | guitar | la chitarra → le chitarre (F) | Ho una chitarra. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gelato%20fatto%20in%20casa.jpg?width=120" width="54" alt="Photo of ice cream"> **gelato** | ice cream | il gelato → i gelati (M) | Il gelato è buono. |
+| 📖 giornale | newspaper | il giornale → i giornali (M) | Leggo il giornale. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cheese.jpg?width=120" width="54" alt="Photo of cheese"> **formaggio** | cheese | il formaggio → i formaggi (M) | Mi piace il formaggio. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Photo%20of%20a%20dog.jpg?width=120" width="54" alt="Photo of dog"> **cane** | dog | il cane → i cani (M) | Il cane è qui. |
+| 🍬 zucchero | sugar | lo zucchero → gli zuccheri (M) | Lo zucchero è bianco. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Doctor%20examines%20patient%20with%20stethoscope.jpg?width=120" width="54" alt="Photo of doctor at work"> **medico** | doctor | il medico → i medichi (M) | Il medico è italiano. |
 
 
 ## Illustrated vocabulary: picture-to-word

@@ -1,10 +1,12 @@
 # Lezione 5 — Vocabulary, pictures, memory and speaking
 
+> **Grammar-first guide:** For nouns learn definite article, singular and plural (e.g. **il libro → i libri**, **la casa → le case**, **lo studente → gli studenti**). M = masculine, F = feminine. Adjectives show masculine/feminine singular and plural. Verb **presente** forms are ordered **io, tu, lui/lei/Lei, noi, voi, loro**. Reflexive verbs include **mi/ti/si/ci/vi/si**; later lessons include the **passato prossimo** auxiliary and past participle. Fixed expressions do not need articles. Consult [grammar.md](grammar.md) for fuller explanations.
+
 > **Visual key:** For a concrete word with a suitable verified Commons photo, the table shows a **small real photograph**. For abstract words or concepts without a clear matched photo, it shows an **emoji as a fallback**. A photo illustrates the word, not a fictional person or an Italian grammar rule. Photos may be repeated for closely related terms. Always check the Italian wording and example sentence; [photo credits and licenses](../PHOTO_CREDITS.md).
 
 [← Lesson](lesson.md) · [Grammar](grammar.md) · **Vocabulary** · [Exercises](exercise.md)
 
-**Source:** *Nuovo Espresso 1 Glossario* lesson 5, approx. PDF pp. **30–39**, checked alongside main textbook pp. **59–71**. This is a **selected, expanded learning vocabulary** rather than a verbatim reproduction. English and Persian glosses are study aids; the example sentences, picture labels and exercises are original.
+**Source:** *Nuovo Espresso 1 Glossario* lesson 5, approx. PDF pp. **30–39**, checked alongside main textbook pp. **59–71**. This is a **selected, expanded learning vocabulary** rather than a verbatim reproduction. English meanings and Italian grammar forms are study aids; the example sentences, picture labels and exercises are original.
 
 ## Real book image recall — recognize, speak, remember
 
@@ -48,124 +50,124 @@ Before reading the tables, look at the **four hotel photographs** and describe w
 
 ## 1. Hotel, lodging and rooms
 
-| Foto / visual · Italiano | English | فارسی | Original example |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20room.jpg?width=120" width="54" alt="Photo of hotel bedroom"> **albergo** | hotel | هتل | Cerco un albergo. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20room.jpg?width=120" width="54" alt="Photo of hotel bedroom"> **camera** | room | اتاق | Vorrei una camera. |
-| 🏠 camera singola | single room | اتاق یک نفره | Avete una camera singola? |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20room.jpg?width=120" width="54" alt="Photo of hotel bedroom"> **camera doppia** | double/twin room | اتاق دو نفره | Vorrei una camera doppia. |
-| 🏠 camera matrimoniale | double-bed room | اتاق تخت دونفره | Preferisco una matrimoniale. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%2C%20(IMG%208927).jpg?width=120" width="54" alt="Photo of shower"> **bagno** | bathroom | حمام | La camera ha un bagno. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%2C%20(IMG%208927).jpg?width=120" width="54" alt="Photo of shower"> **doccia** | shower | دوش | C'è una doccia? |
-| 🍽️ colazione | breakfast | صبحانه | La colazione è compresa. |
-| 🍽️ colazione compresa | breakfast included | صبحانه شامل | Novanta euro, colazione compresa. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Reception%20.jpg?width=120" width="54" alt="Photo of hotel reception"> **reception** | hotel reception | پذیرش | Chiedo alla reception. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Reception%20.jpg?width=120" width="54" alt="Photo of hotel reception"> **prenotazione** | reservation | رزرو | Ho una prenotazione. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Reception%20.jpg?width=120" width="54" alt="Photo of hotel reception"> **prenotare** | to book | رزرو کردن | Vorrei prenotare. |
-| 🌙 a notte | per night | هر شب | Costa ottanta euro a notte. |
-| 🪴 disponibile | available | موجود / در دسترس | La camera è disponibile. |
-| 🪴 libero / libera | free / vacant | آزاد / خالی | Avete una camera libera? |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20room.jpg?width=120" width="54" alt="Photo of hotel bedroom"> **albergo** | hotel | l'albergo → gli alberghi (M) | Cerco un albergo. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20room.jpg?width=120" width="54" alt="Photo of hotel bedroom"> **camera** | room | la camera → le camere (F) | Vorrei una camera. |
+| 🏠 camera singola | single room | la camera singola → le camere singole | Avete una camera singola? |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20room.jpg?width=120" width="54" alt="Photo of hotel bedroom"> **camera doppia** | double/twin room | la camera doppia → le camere doppie | Vorrei una camera doppia. |
+| 🏠 camera matrimoniale | double-bed room | la camera matrimoniale → le camere matrimoniali | Preferisco una matrimoniale. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%2C%20(IMG%208927).jpg?width=120" width="54" alt="Photo of shower"> **bagno** | bathroom | il bagno → i bagni (M) | La camera ha un bagno. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%2C%20(IMG%208927).jpg?width=120" width="54" alt="Photo of shower"> **doccia** | shower | la doccia → le docce (F) | C'è una doccia? |
+| 🍽️ colazione | breakfast | la colazione → le colazioni (F) | La colazione è compresa. |
+| 🍽️ colazione compresa | breakfast included | la colazione compresa → le colazione comprese (F) | Novanta euro, colazione compresa. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Reception%20.jpg?width=120" width="54" alt="Photo of hotel reception"> **reception** | hotel reception | la reception → le reception (F; invariable) | Chiedo alla reception. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Reception%20.jpg?width=120" width="54" alt="Photo of hotel reception"> **prenotazione** | reservation | la prenotazione → le prenotazioni (F) | Ho una prenotazione. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Reception%20.jpg?width=120" width="54" alt="Photo of hotel reception"> **prenotare** | to book | Presente (io · tu · lui/lei · noi · voi · loro): prenoto · prenoti · prenota · prenotiamo · prenotate · prenotano | Vorrei prenotare. |
+| 🌙 a notte | per night | Fixed expression / function word: learn in context (no noun article) | Costa ottanta euro a notte. |
+| 🪴 disponibile | available | Adjective M/F sg disponibile, M/F pl disponibili | La camera è disponibile. |
+| 🪴 libero / libera | free / vacant | Adjective M sg libero, F sg libera, M pl liberi, F pl libere | Avete una camera libera? |
 
 ## 2. Facilities and service
 
-| Foto / visual · Italiano | English | فارسی | Original example |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| 🅿️ parcheggio | parking | پارکینگ | C'è il parcheggio. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Swimming%20Pool.jpg?width=120" width="54" alt="Photo of swimming pool"> **piscina** | pool | استخر | L'albergo ha una piscina. |
-| 🛗 ascensore | lift | آسانسور | C'è un ascensore. |
-| 📺 televisore | television | تلویزیون | Il televisore non funziona. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Celullar%20or%20mobile%20phone.jpg?width=120" width="54" alt="Photo of mobile phone"> **telefono** | telephone | تلفن | C'è il telefono in camera. |
-| ❄️ aria condizionata | air conditioning | تهویه مطبوع | C'è l'aria condizionata. |
-| ♨️ riscaldamento | heating | گرمایش | Il riscaldamento funziona. |
-| 📶 collegamento Wi-Fi | Wi-Fi connection | اتصال وای‌فای | C'è il Wi-Fi? |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Balcony.JPG?width=120" width="54" alt="Photo of hotel balcony"> **balcone** | balcony | بالکن | La camera ha un balcone. |
-| 🌅 vista sul mare | sea view | چشم‌انداز دریا | Vorrei la vista sul mare. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Photo%20of%20a%20dog.jpg?width=120" width="54" alt="Photo of dog"> **cani ammessi** | dogs allowed | ورود سگ مجاز | Qui sono ammessi i cani. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Washing-machine.jpg?width=120" width="54" alt="Photo of washing machine"> **lavatrice** | washing machine | ماشین لباسشویی | C'è la lavatrice. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20room.jpg?width=120" width="54" alt="Photo of hotel bedroom"> **letto** | bed | تخت | Ci sono due letti. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Atlantic%20in%20Hamburg%20-%20bath%20towel.jpg?width=120" width="54" alt="Photo of bath towel"> **asciugamano** | towel | حوله | Manca un asciugamano. |
-| 🗝️ chiave | key | کلید | Ecco la chiave. |
+| 🅿️ parcheggio | parking | il parcheggio → i parcheggi (M) | C'è il parcheggio. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Swimming%20Pool.jpg?width=120" width="54" alt="Photo of swimming pool"> **piscina** | pool | la piscina → le piscine (F) | L'albergo ha una piscina. |
+| 🛗 ascensore | lift | l'ascensore → gli ascensori (M) | C'è un ascensore. |
+| 📺 televisore | television | il televisore → i televisori (M) | Il televisore non funziona. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Celullar%20or%20mobile%20phone.jpg?width=120" width="54" alt="Photo of mobile phone"> **telefono** | telephone | il telefono → i telefoni (M) | C'è il telefono in camera. |
+| ❄️ aria condizionata | air conditioning | l'aria condizionata (F; usually uncountable) | C'è l'aria condizionata. |
+| ♨️ riscaldamento | heating | il riscaldamento → i riscaldamenti (M) | Il riscaldamento funziona. |
+| 📶 collegamento Wi-Fi | Wi-Fi connection | Fixed or invariable expression: no noun article | C'è il Wi-Fi? |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Balcony.JPG?width=120" width="54" alt="Photo of hotel balcony"> **balcone** | balcony | il balcone → i balconi (M) | La camera ha un balcone. |
+| 🌅 vista sul mare | sea view | la vista sul mare → le viste sul mare | Vorrei la vista sul mare. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Photo%20of%20a%20dog.jpg?width=120" width="54" alt="Photo of dog"> **cani ammessi** | dogs allowed | i cani ammessi (M pl) | Qui sono ammessi i cani. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Washing-machine.jpg?width=120" width="54" alt="Photo of washing machine"> **lavatrice** | washing machine | la lavatrice → le lavatrici (F) | C'è la lavatrice. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20room.jpg?width=120" width="54" alt="Photo of hotel bedroom"> **letto** | bed | il letto → i letti (M) | Ci sono due letti. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Atlantic%20in%20Hamburg%20-%20bath%20towel.jpg?width=120" width="54" alt="Photo of bath towel"> **asciugamano** | towel | l'asciugamano → gli asciugamani (M) | Manca un asciugamano. |
+| 🗝️ chiave | key | la chiave → le chiavi (F) | Ecco la chiave. |
 
 ## 3. Problem solving
 
-| Foto / visual · Italiano | English | فارسی | Original example |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| ⚠️ problema | problem | مشکل | Ho un problema. |
-| 🚫 non funziona | doesn't work | کار نمی‌کند | La lampada non funziona. |
-| 🚫 manca | is missing | کم است / نیست | Manca un bicchiere. |
-| ⚠️ rumore | noise | سر و صدا | C'è molto rumore. |
-| ♨️ caldo | hot | گرم | Fa molto caldo. |
-| ❄️ freddo | cold | سرد | Fa freddo. |
-| 🚫 rotto / rotta | broken | خراب / شکسته | Il televisore è rotto. |
-| 🧹 sporco / sporca | dirty | کثیف | La camera è sporca. |
-| 💬 mi scusi | excuse me (polite) | ببخشید | Mi scusi, ho un problema. |
-| ⚡ subito | immediately | فوراً | Arrivo subito. |
-| ✅ controllare | to check | بررسی کردن | Controllo la camera. |
-| 🔄 cambiare | to change | عوض کردن | Possiamo cambiare camera? |
-| 🪟 finestra | window | پنجره | La finestra non si apre. |
-| 💡 lampada | lamp | چراغ | La lampada è rotta. |
-| ♨️ termosifone | radiator | رادیاتور | Il termosifone non funziona. |
+| ⚠️ problema | problem | il problema → i problemi (M) | Ho un problema. |
+| 🚫 non funziona | doesn't work | funzionare: non funziona, 3rd sg | La lampada non funziona. |
+| 🚫 manca | is missing | mancare: manca sg / mancano pl | Manca un bicchiere. |
+| ⚠️ rumore | noise | il rumore → i rumori (M) | C'è molto rumore. |
+| ♨️ caldo | hot | Adjective M sg caldo, F sg calda, M pl caldi, F pl calde | Fa molto caldo. |
+| ❄️ freddo | cold | Adjective M sg freddo, F sg fredda, M pl freddi, F pl fredde | Fa freddo. |
+| 🚫 rotto / rotta | broken | Adjective M sg rotto, F sg rotta, M pl rotti, F pl rotte | Il televisore è rotto. |
+| 🧹 sporco / sporca | dirty | Adjective M sg sporco, F sg sporca, M pl sporci, F pl sporce | La camera è sporca. |
+| 💬 mi scusi | excuse me (polite) | Fixed expression / function word: learn in context (no noun article) | Mi scusi, ho un problema. |
+| ⚡ subito | immediately | Fixed expression / function word: learn in context (no noun article) | Arrivo subito. |
+| ✅ controllare | to check | Presente (io · tu · lui/lei · noi · voi · loro): controllo · controlli · controlla · controlliamo · controllate · controllano | Controllo la camera. |
+| 🔄 cambiare | to change | Presente (io · tu · lui/lei · noi · voi · loro): cambio · cambii · cambia · cambiiamo · cambiate · cambiano | Possiamo cambiare camera? |
+| 🪟 finestra | window | la finestra → le finestre (F) | La finestra non si apre. |
+| 💡 lampada | lamp | la lampada → le lampade (F) | La lampada è rotta. |
+| ♨️ termosifone | radiator | il termosifone → i termosifoni (M) | Il termosifone non funziona. |
 
 ## 4. Holiday accommodation
 
-| Foto / visual · Italiano | English | فارسی | Original example |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| 🏠 appartamento | apartment | آپارتمان | Affittiamo un appartamento. |
-| 💵 affitto | rent | اجاره | L'affitto è mensile. |
-| 💵 prendere in affitto | to rent | اجاره کردن | Vorrei prendere in affitto una casa. |
-| 🏠 alloggio | accommodation | محل اقامت | Cerco un alloggio. |
-| 🧳 vacanza | holiday | تعطیلات | Siamo in vacanza. |
-| 🏠 casavacanze | holiday rental | خانه تعطیلات | Leggo un annuncio di casevacanze. |
-| 🏠 bilocale | two-room apartment | آپارتمان دو اتاقه | C'è un bilocale libero. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Manual%20Antonio%20beach%20panorama.jpg?width=120" width="54" alt="Photo of beach"> **spiaggia** | beach | ساحل | È vicino alla spiaggia. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Manual%20Antonio%20beach%20panorama.jpg?width=120" width="54" alt="Photo of beach shoreline"> **lungomare** | seafront | ساحل دریا | È sul lungomare. |
-| 🚉 stazione | station | ایستگاه | È vicino alla stazione. |
-| 📍 zona centrale | central area | منطقه مرکزی | Preferisco una zona centrale. |
-| 👍 ben arredato | well furnished | خوب مبله | L'appartamento è ben arredato. |
-| 🏡 proprietario | owner / landlord | مالک | Chiamo il proprietario. |
-| 📄 offerta | offer / listing | پیشنهاد | Leggo un'offerta. |
-| 💵 per persona | per person | برای هر نفر | Costa quaranta euro per persona. |
+| 🏠 appartamento | apartment | l'appartamento → gli appartamenti (M) | Affittiamo un appartamento. |
+| 💵 affitto | rent | l'affitto → gli affitti (M) | L'affitto è mensile. |
+| 💵 prendere in affitto | to rent | Presente (io · tu · lui/lei · noi · voi · loro): prendo in affitto · prendi in affitto · prende in affitto · prendiamo in affitto · prendete in affitto · prendono in affitto | Vorrei prendere in affitto una casa. |
+| 🏠 alloggio | accommodation | l'alloggio → gli alloggi (M) | Cerco un alloggio. |
+| 🧳 vacanza | holiday | la vacanza → le vacanze (F) | Siamo in vacanza. |
+| 🏠 casavacanze | holiday rental | il casavacanze → i casavacanzi (M) | Leggo un annuncio di casevacanze. |
+| 🏠 bilocale | two-room apartment | il bilocale → i bilocali (M) | C'è un bilocale libero. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Manual%20Antonio%20beach%20panorama.jpg?width=120" width="54" alt="Photo of beach"> **spiaggia** | beach | la spiaggia → le spiagge (F) | È vicino alla spiaggia. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Manual%20Antonio%20beach%20panorama.jpg?width=120" width="54" alt="Photo of beach shoreline"> **lungomare** | seafront | Presente (io · tu · lui/lei · noi · voi · loro): lungomo · lungomi · lungoma · lungomiamo · lungomate · lungomano | È sul lungomare. |
+| 🚉 stazione | station | la stazione → le stazioni (F) | È vicino alla stazione. |
+| 📍 zona centrale | central area | la zona centrale → le zone centrali | Preferisco una zona centrale. |
+| 👍 ben arredato | well furnished | il ben arredato → i ben arredati (M) | L'appartamento è ben arredato. |
+| 🏡 proprietario | owner / landlord | il proprietario → i proprietari (M) | Chiamo il proprietario. |
+| 📄 offerta | offer / listing | l'offerta → le offerte (F) | Leggo un'offerta. |
+| 💵 per persona | per person | Fixed expression / function word: learn in context (no noun article) | Costa quaranta euro per persona. |
 
 ## 5. Dates, numbers and correspondence
 
-| Foto / visual · Italiano | English | فارسی | Original example |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| 📅 gennaio | January | ژانویه | Arrivo a gennaio. |
-| 📅 febbraio | February | فوریه | Parto a febbraio. |
-| 📅 marzo | March | مارس | Viaggio a marzo. |
-| 📅 aprile | April | آوریل | Arrivo ad aprile. |
-| 📅 maggio | May | مه | Parto a maggio. |
-| 📅 giugno | June | ژوئن | Vengo a giugno. |
-| 📅 luglio | July | ژوئیه | Arrivo il due luglio. |
-| 📅 agosto | August | اوت | Parto in agosto. |
-| 📅 settembre | September | سپتامبر | Viaggio a settembre. |
-| 📅 ottobre | October | اکتبر | Vengo a ottobre. |
-| 📅 novembre | November | نوامبر | Parto a novembre. |
-| 📅 dicembre | December | دسامبر | Arrivo a dicembre. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Calendar%20(close-up%2C%20shallow%20depth%20of%20field).jpg?width=120" width="54" alt="Photo of calendar"> **data** | date | تاریخ | Qual è la data? |
-| 🎂 primo | first | اول | Il primo luglio. |
-| 🎂 secondo | second | دوم | Il secondo piano. |
-| 🎂 terzo | third | سوم | Il terzo giorno. |
-| 🔢 centesimo | hundredth / cent | صدم / سنت | Un centesimo. |
-| 🔢 mille | one thousand | هزار | Costa mille euro. |
-| ✅ confermare | to confirm | تأیید کردن | Confermo la prenotazione. |
-| 💬 un caro saluto | best wishes (informal) | با آرزوی بهترین‌ها | Un caro saluto, Luca. |
-| 💬 distinti saluti | yours faithfully (formal) | با احترام | Distinti saluti. |
+| 📅 gennaio | January | gennaio: M month name, normally no article | Arrivo a gennaio. |
+| 📅 febbraio | February | febbraio: M month name, normally no article | Parto a febbraio. |
+| 📅 marzo | March | marzo: M month name, normally no article | Viaggio a marzo. |
+| 📅 aprile | April | aprile: M month name, normally no article | Arrivo ad aprile. |
+| 📅 maggio | May | maggio: M month name, normally no article | Parto a maggio. |
+| 📅 giugno | June | giugno: M month name, normally no article | Vengo a giugno. |
+| 📅 luglio | July | luglio: M month name, normally no article | Arrivo il due luglio. |
+| 📅 agosto | August | agosto: M month name, normally no article | Parto in agosto. |
+| 📅 settembre | September | settembre: M month name, normally no article | Viaggio a settembre. |
+| 📅 ottobre | October | ottobre: M month name, normally no article | Vengo a ottobre. |
+| 📅 novembre | November | novembre: M month name, normally no article | Parto a novembre. |
+| 📅 dicembre | December | dicembre: M month name, normally no article | Arrivo a dicembre. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Calendar%20(close-up%2C%20shallow%20depth%20of%20field).jpg?width=120" width="54" alt="Photo of calendar"> **data** | date | la data → le date (F) | Qual è la data? |
+| 🎂 primo | first | il primo → i primi (M) | Il primo luglio. |
+| 🎂 secondo | second | il secondo → i secondi (M) | Il secondo piano. |
+| 🎂 terzo | third | il terzo → i terzi (M) | Il terzo giorno. |
+| 🔢 centesimo | hundredth / cent | il centesimo → i centesimi (M) | Un centesimo. |
+| 🔢 mille | one thousand | il mille → i milli (M) | Costa mille euro. |
+| ✅ confermare | to confirm | Presente (io · tu · lui/lei · noi · voi · loro): confermo · confermi · conferma · confermiamo · confermate · confermano | Confermo la prenotazione. |
+| 💬 un caro saluto | best wishes (informal) | il caro saluto → i caro saluti (M) | Un caro saluto, Luca. |
+| 💬 distinti saluti | yours faithfully (formal) | Fixed or invariable expression: no noun article | Distinti saluti. |
 
 ## 6. Review and café culture
 
-| Foto / visual · Italiano | English | فارسی | Original example |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| 💵 mancia | tip / gratuity | انعام | La mancia non è sempre obbligatoria. |
-| 📄 scontrino | receipt | رسید | Chiedo lo scontrino. |
-| 🛎️ bancone | counter | پیشخوان | Pago al bancone. |
-| 💵 pagare | to pay | پرداخت کردن | Pago alla cassa. |
-| 💵 moneta | coin | سکه | Ho una moneta. |
-| 👨‍🍳 cameriera | waitress | پیشخدمت زن | La cameriera è gentile. |
-| 🚶 in piedi | standing | ایستاده | Bevo un caffè in piedi. |
-| ⌛ aspettare | to wait | منتظر ماندن | Aspetto il barista. |
-| 📦 progetto | project | پروژه | Facciamo un progetto. |
-| 📄 bilancio | self-assessment | ارزیابی | Completo il bilancio. |
+| 💵 mancia | tip / gratuity | la mancia → le mance (F) | La mancia non è sempre obbligatoria. |
+| 📄 scontrino | receipt | lo scontrino → gli scontrini (M) | Chiedo lo scontrino. |
+| 🛎️ bancone | counter | il bancone → i banconi (M) | Pago al bancone. |
+| 💵 pagare | to pay | Presente (io · tu · lui/lei · noi · voi · loro): pago · paghi · paga · paghiamo · pagate · pagano | Pago alla cassa. |
+| 💵 moneta | coin | la moneta → le monete (F) | Ho una moneta. |
+| 👨‍🍳 cameriera | waitress | la cameriera → le cameriere (F) | La cameriera è gentile. |
+| 🚶 in piedi | standing | Fixed expression / function word: learn in context (no noun article) | Bevo un caffè in piedi. |
+| ⌛ aspettare | to wait | Presente (io · tu · lui/lei · noi · voi · loro): aspetto · aspetti · aspetta · aspettiamo · aspettate · aspettano | Aspetto il barista. |
+| 📦 progetto | project | il progetto → i progetti (M) | Facciamo un progetto. |
+| 📄 bilancio | self-assessment | il bilancio → i bilanci (M) | Completo il bilancio. |
 
 
 ## Visual memory prompts — say a sentence, not a translation

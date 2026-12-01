@@ -1,4 +1,6 @@
-# Lezione 10 — Visual vocabulary, Italian · English · فارسی
+# Lezione 10 — Visual vocabulary, Italian · English · Italian grammar
+
+> **Grammar-first guide:** For nouns learn definite article, singular and plural (e.g. **il libro → i libri**, **la casa → le case**, **lo studente → gli studenti**). M = masculine, F = feminine. Adjectives show masculine/feminine singular and plural. Verb **presente** forms are ordered **io, tu, lui/lei/Lei, noi, voi, loro**. Reflexive verbs include **mi/ti/si/ci/vi/si**; later lessons include the **passato prossimo** auxiliary and past participle. Fixed expressions do not need articles. Consult [grammar.md](grammar.md) for fuller explanations.
 
 [← Lesson](lesson.md) · [Grammar](grammar.md) · **Vocabulary** · [Exercises](exercise.md)
 
@@ -8,139 +10,139 @@
 
 ## Family members
 
-| Foto / visual · Italiano | English | فارسی | Original Italian sentence |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original Italian sentence |
 |---|---|---|---|
-| 👨‍👩‍👧‍👦 **famiglia** | family | خانواده | La mia famiglia è numerosa. |
-| 👩 **madre** | mother | مادر | Mia madre lavora in una scuola. |
-| 👨 **padre** | father | پدر | Mio padre è in pensione. |
-| 👩 **mamma** | mum | مامان | La mamma è a casa. |
-| 👨 **papà** | dad | بابا | Il papà cucina. |
-| 👪 **genitori** | parents | والدین | I miei genitori vivono a Torino. |
-| 👦 **figlio** | son | پسر | Mio figlio studia italiano. |
-| 👧 **figlia** | daughter | دختر | Sua figlia ha vent'anni. |
-| 🧒 **figli** | children | فرزندان | I nostri figli vanno a scuola. |
-| 👨 **fratello** | brother | برادر | Mio fratello è più grande. |
-| 👩 **sorella** | sister | خواهر | Mia sorella è sposata. |
-| 👴 **nonno** | grandfather | پدربزرگ | Mio nonno legge il giornale. |
-| 👵 **nonna** | grandmother | مادربزرگ | Mia nonna abita vicino. |
-| 👵 **nonni** | grandparents | پدربزرگ و مادربزرگ | I nonni ci visitano spesso. |
-| 🧒 **nipote** | grandchild / nephew / niece | نوه / خواهرزاده / برادرزاده | Mio nipote ha cinque anni. |
-| 👨 **zio** | uncle | عمو / دایی | Mio zio vive a Roma. |
-| 👩 **zia** | aunt | عمه / خاله | Mia zia è insegnante. |
-| 👦 **cugino** | male cousin | پسرعمو / پسرخاله / ... | Mio cugino lavora a Napoli. |
-| 👧 **cugina** | female cousin | دخترعمو / دخترخاله / ... | Mia cugina si sposa. |
-| 👨 **marito** | husband | شوهر | Suo marito si chiama Davide. |
-| 👩 **moglie** | wife | همسر / زن | Sua moglie è architetta. |
-| 👴 **suocero** | father-in-law | پدرزن / پدرشوهر | Mio suocero è simpatico. |
-| 👵 **suocera** | mother-in-law | مادرزن / مادرشوهر | Mia suocera abita qui. |
-| 👨 **cognato** | brother-in-law | برادرزن / برادرشوهر | Mio cognato è alto. |
-| 👩 **cognata** | sister-in-law | خواهرزن / خواهرشوهر | Mia cognata parla francese. |
-| 👥 **parenti** | relatives | خویشاوندان | Ho molti parenti in Italia. |
-| 🔗 **parentela** | kinship / relations | خویشاوندی | Parliamo della nostra parentela. |
-| 👦 **figlio unico** | only son / only child (male) | تک‌فرزند پسر | Luca è figlio unico. |
-| 👧 **figlia unica** | only daughter / only child (female) | تک‌فرزند دختر | Sara è figlia unica. |
-| 🌳 **albero genealogico** | family tree | شجره‌نامه | Disegno un albero genealogico. |
+| 👨‍👩‍👧‍👦 **famiglia** | family | la famiglia → le famiglie (F) | La mia famiglia è numerosa. |
+| 👩 **madre** | mother | la madre → le madri (F) | Mia madre lavora in una scuola. |
+| 👨 **padre** | father | il padre → i padri (M) | Mio padre è in pensione. |
+| 👩 **mamma** | mum | la mamma → le mamme (F) | La mamma è a casa. |
+| 👨 **papà** | dad | il papà → i papà (M; invariable) | Il papà cucina. |
+| 👪 **genitori** | parents | i genitori (M pl; singular il genitore) | I miei genitori vivono a Torino. |
+| 👦 **figlio** | son | il figlio → i figli (M) | Mio figlio studia italiano. |
+| 👧 **figlia** | daughter | la figlia → le figlie (F) | Sua figlia ha vent'anni. |
+| 🧒 **figli** | children | i figli (M pl; singular il figlio) | I nostri figli vanno a scuola. |
+| 👨 **fratello** | brother | il fratello → i fratelli (M) | Mio fratello è più grande. |
+| 👩 **sorella** | sister | la sorella → le sorelle (F) | Mia sorella è sposata. |
+| 👴 **nonno** | grandfather | il nonno → i nonni (M) | Mio nonno legge il giornale. |
+| 👵 **nonna** | grandmother | la nonna → le nonne (F) | Mia nonna abita vicino. |
+| 👵 **nonni** | grandparents | i nonni (M pl; singular il nonno) | I nonni ci visitano spesso. |
+| 🧒 **nipote** | grandchild / nephew / niece | il/la nipote → i/le nipoti | Mio nipote ha cinque anni. |
+| 👨 **zio** | uncle | lo zio → gli zi (M) | Mio zio vive a Roma. |
+| 👩 **zia** | aunt | la zia → le zie (F) | Mia zia è insegnante. |
+| 👦 **cugino** | male cousin | il cugino → i cugini (M) | Mio cugino lavora a Napoli. |
+| 👧 **cugina** | female cousin | la cugina → le cugine (F) | Mia cugina si sposa. |
+| 👨 **marito** | husband | il marito → i mariti (M) | Suo marito si chiama Davide. |
+| 👩 **moglie** | wife | la moglie → le mogli (F) | Sua moglie è architetta. |
+| 👴 **suocero** | father-in-law | il suocero → i suoceri (M) | Mio suocero è simpatico. |
+| 👵 **suocera** | mother-in-law | la suocera → le suocere (F) | Mia suocera abita qui. |
+| 👨 **cognato** | brother-in-law | il cognato → i cognati (M) | Mio cognato è alto. |
+| 👩 **cognata** | sister-in-law | la cognata → le cognate (F) | Mia cognata parla francese. |
+| 👥 **parenti** | relatives | i parenti (M pl; singular il/la parente) | Ho molti parenti in Italia. |
+| 🔗 **parentela** | kinship / relations | la parentela → le parentele (F) | Parliamo della nostra parentela. |
+| 👦 **figlio unico** | only son / only child (male) | il figlio unico → i figli unici | Luca è figlio unico. |
+| 👧 **figlia unica** | only daughter / only child (female) | la figlia unica → le figlie uniche | Sara è figlia unica. |
+| 🌳 **albero genealogico** | family tree | l'albero genealogico → gli alberi genealogici | Disegno un albero genealogico. |
 
 ## Possessives and reference words
 
-| Foto / visual · Italiano | English | فارسی | Original Italian sentence |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original Italian sentence |
 |---|---|---|---|
-| 🔖 **mio / mia** | my (singular) | مال من / من | Questa è mia sorella. |
-| 🔖 **miei / mie** | my (plural) | مال من / من | I miei fratelli sono qui. |
-| 🔖 **tuo / tua** | your informal (singular) | مال تو | Tua madre è simpatica. |
-| 🔖 **tuoi / tue** | your informal (plural) | مال تو | I tuoi nonni abitano qui? |
-| 🔖 **suo / sua** | his/her/your formal | مال او / شما | Sua sorella lavora. |
-| 🔖 **suoi / sue** | his/her plural | مال او | I suoi amici sono qui. |
-| 🔖 **nostro / nostra** | our (singular) | مال ما | Nostra zia è francese. |
-| 🔖 **nostri / nostre** | our (plural) | مال ما | I nostri figli sono piccoli. |
-| 🔖 **vostro / vostra** | your plural (singular noun) | مال شما | Vostra figlia studia. |
-| 🔖 **vostri / vostre** | your plural (plural noun) | مال شما | I vostri parenti arrivano. |
-| 🔖 **loro** | their | مال آن‌ها | Il loro padre lavora. |
-| 📚 **possessivo** | possessive | ملکی | Questo è un aggettivo possessivo. |
-| 📖 **articolo** | article | حرف تعریف | Con 'miei' uso l'articolo. |
-| 1️⃣ **singolare** | singular | مفرد | Mia sorella è singolare. |
-| 🔢 **plurale** | plural | جمع | I miei fratelli: plurale. |
+| 🔖 **mio / mia** | my (singular) | Possessive: mio M sg, mia F sg, miei M pl, mie F pl | Questa è mia sorella. |
+| 🔖 **miei / mie** | my (plural) | Possessive: mio M sg, mia F sg, miei M pl, mie F pl | I miei fratelli sono qui. |
+| 🔖 **tuo / tua** | your informal (singular) | Possessive: tuo M sg, tua F sg, tuoi M pl, tue F pl | Tua madre è simpatica. |
+| 🔖 **tuoi / tue** | your informal (plural) | Possessive: tuo M sg, tua F sg, tuoi M pl, tue F pl | I tuoi nonni abitano qui? |
+| 🔖 **suo / sua** | his/her/your formal | Possessive: suo M sg, sua F sg, suoi M pl, sue F pl | Sua sorella lavora. |
+| 🔖 **suoi / sue** | his/her plural | Possessive: suo M sg, sua F sg, suoi M pl, sue F pl | I suoi amici sono qui. |
+| 🔖 **nostro / nostra** | our (singular) | Possessive: nostro M sg, nostra F sg, nostri M pl, nostre F pl | Nostra zia è francese. |
+| 🔖 **nostri / nostre** | our (plural) | Possessive: nostro M sg, nostra F sg, nostri M pl, nostre F pl | I nostri figli sono piccoli. |
+| 🔖 **vostro / vostra** | your plural (singular noun) | Possessive: vostro M sg, vostra F sg, vostri M pl, vostre F pl | Vostra figlia studia. |
+| 🔖 **vostri / vostre** | your plural (plural noun) | Possessive: vostro M sg, vostra F sg, vostri M pl, vostre F pl | I vostri parenti arrivano. |
+| 🔖 **loro** | their | Possessive: loro invariable; normally with article | Il loro padre lavora. |
+| 📚 **possessivo** | possessive | il possessivo → i possessivi (M) | Questo è un aggettivo possessivo. |
+| 📖 **articolo** | article | l'articolo → gli articoli (M) | Con 'miei' uso l'articolo. |
+| 1️⃣ **singolare** | singular | Presente (io · tu · lui/lei · noi · voi · loro): singolo · singoli · singola · singoliamo · singolate · singolano; passato prossimo: avere + singolato | Mia sorella è singolare. |
+| 🔢 **plurale** | plural | Adjective M/F sg plurale, M/F pl plurali | I miei fratelli: plurale. |
 
 ## Family life and relationships
 
-| Foto / visual · Italiano | English | فارسی | Original Italian sentence |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original Italian sentence |
 |---|---|---|---|
-| 💒 **sposarsi** | to get married | ازدواج کردن | Mia sorella si sposa. |
-| 💍 **sposato / sposata** | married | متأهل | È sposata da tre anni. |
-| 💒 **matrimonio** | marriage / wedding | ازدواج / عروسی | Il matrimonio è in settembre. |
-| 💐 **nozze** | wedding | عروسی | Le nozze sono sabato. |
-| 🎉 **cerimonia** | ceremony | مراسم | La cerimonia è semplice. |
-| 💍 **fidanzato** | fiancé / boyfriend | نامزد / دوست‌پسر | Il suo fidanzato è gentile. |
-| 💍 **fidanzata** | fiancée / girlfriend | نامزد / دوست‌دختر | La sua fidanzata è simpatica. |
-| 🏠 **convivenza** | cohabitation | زندگی مشترک | Parliamo della convivenza. |
-| 🏠 **casalinga** | homemaker (female) | خانه‌دار | Mia zia è casalinga. |
-| 🏠 **vivere con** | to live with | با ... زندگی کردن | Vivo con i miei genitori. |
-| 🏠 **vivere da solo / sola** | to live alone | تنها زندگی کردن | Luca vive da solo. |
-| 🏡 **restare** | to stay/remain | ماندن | Preferisce restare a casa. |
-| 📦 **trasferirsi** | to move home | اسباب‌کشی کردن | I miei zii si trasferiscono. |
-| 👶 **nascere** | to be born | متولد شدن | Sono nato a Torino. |
-| 🌱 **crescere** | to grow up | بزرگ شدن | Sono cresciuta a Pisa. |
-| 👴 **in pensione** | retired | بازنشسته | Mio nonno è in pensione. |
-| 🗓️ **andare in pensione** | to retire | بازنشسته شدن | Mia zia va in pensione. |
-| 🤲 **occuparsi di** | to take care of | مراقبت کردن از | Si occupa dei bambini. |
-| 📰 **dare una notizia** | to share news | خبری دادن | Ti do una bella notizia. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Reading.jpg?width=120" width="54" alt="Photograph: reading or letter"> **lettera** | letter | نامه | Scrivo una lettera a Marco. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Reading.jpg?width=120" width="54" alt="Photograph: reading or letter"> **e-mail** | email | ایمیل | Ho ricevuto un'e-mail. |
-| 🤝 **incontro** | meeting | ملاقات | È un incontro di famiglia. |
+| 💒 **sposarsi** | to get married | Presente (io · tu · lui/lei · noi · voi · loro): mi sposo · ti sposi · si sposa · ci sposiamo · vi sposate · si sposano; passato prossimo: essere + sposato | Mia sorella si sposa. |
+| 💍 **sposato / sposata** | married | Adjective M sg sposato, F sg sposata, M pl sposati, F pl sposate | È sposata da tre anni. |
+| 💒 **matrimonio** | marriage / wedding | il matrimonio → i matrimoni (M) | Il matrimonio è in settembre. |
+| 💐 **nozze** | wedding | le nozze (F; normally plural) | Le nozze sono sabato. |
+| 🎉 **cerimonia** | ceremony | la cerimonia → le cerimonie (F) | La cerimonia è semplice. |
+| 💍 **fidanzato** | fiancé / boyfriend | il fidanzato → i fidanzati (M) | Il suo fidanzato è gentile. |
+| 💍 **fidanzata** | fiancée / girlfriend | la fidanzata → le fidanzate (F) | La sua fidanzata è simpatica. |
+| 🏠 **convivenza** | cohabitation | la convivenza → le convivenze (F) | Parliamo della convivenza. |
+| 🏠 **casalinga** | homemaker (female) | la casalinga → le casalinghe (F) | Mia zia è casalinga. |
+| 🏠 **vivere con** | to live with | Presente (io · tu · lui/lei · noi · voi · loro): vivo con · vivi con · vive con · viviamo con · vivete con · vivono con; passato prossimo: avere + vissuto | Vivo con i miei genitori. |
+| 🏠 **vivere da solo / sola** | to live alone | Presente (io · tu · lui/lei · noi · voi · loro): vivo da solo · vivi da solo · vive da solo · viviamo da solo · vivete da solo · vivono da solo; passato prossimo: avere + vissuto | Luca vive da solo. |
+| 🏡 **restare** | to stay/remain | Presente (io · tu · lui/lei · noi · voi · loro): resto · resti · resta · restiamo · restate · restano; passato prossimo: essere + restato/a | Preferisce restare a casa. |
+| 📦 **trasferirsi** | to move home | Presente (io · tu · lui/lei · noi · voi · loro): mi trasfero · ti trasferi · si trasfere · ci trasferiamo · vi trasferite · si trasferono; passato prossimo: essere + trasferito | I miei zii si trasferiscono. |
+| 👶 **nascere** | to be born | Presente (io · tu · lui/lei · noi · voi · loro): nasco · nasci · nasce · nasciamo · nascete · nascono; passato prossimo: essere + nato/a | Sono nato a Torino. |
+| 🌱 **crescere** | to grow up | Presente (io · tu · lui/lei · noi · voi · loro): cresco · cresci · cresce · cresciamo · crescete · crescono; passato prossimo: avere + crescuto | Sono cresciuta a Pisa. |
+| 👴 **in pensione** | retired | Fixed expression / function word: learn in context (no noun article) | Mio nonno è in pensione. |
+| 🗓️ **andare in pensione** | to retire | Presente (io · tu · lui/lei · noi · voi · loro): vado in pensione · vai in pensione · va in pensione · andiamo in pensione · andate in pensione · vanno in pensione; passato prossimo: essere + andato/a | Mia zia va in pensione. |
+| 🤲 **occuparsi di** | to take care of | Presente (io · tu · lui/lei · noi · voi · loro): mi occupo di · ti occupi di · si occupa di · ci occupiamo di · vi occupate di · si occupano di; passato prossimo: essere + occupato | Si occupa dei bambini. |
+| 📰 **dare una notizia** | to share news | Presente (io · tu · lui/lei · noi · voi · loro): do una notizia · dai una notizia · dà una notizia · diamo una notizia · date una notizia · danno una notizia; passato prossimo: avere + dato | Ti do una bella notizia. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Reading.jpg?width=120" width="54" alt="Photograph: reading or letter"> **lettera** | letter | la lettera → le lettere (F) | Scrivo una lettera a Marco. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Reading.jpg?width=120" width="54" alt="Photograph: reading or letter"> **e-mail** | email | l'e-mail → le e-mail (F; invariable) | Ho ricevuto un'e-mail. |
+| 🤝 **incontro** | meeting | l'incontro → gli incontri (M) | È un incontro di famiglia. |
 
 ## Description, comparisons and opinions
 
-| Foto / visual · Italiano | English | فارسی | Original Italian sentence |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original Italian sentence |
 |---|---|---|---|
-| 🧑 **giovane** | young | جوان | Mia cugina è giovane. |
-| 👴 **anziano / anziana** | elderly | مسن | Il nonno è anziano. |
-| 📏 **alto / alta** | tall | بلندقد | Mia sorella è alta. |
-| 📏 **basso / bassa** | short (height) | کوتاه‌قد | Mio fratello è basso. |
-| 💇 **biondo / bionda** | blond | بور | È biondo e ha gli occhi azzurri. |
-| 🧔 **barba** | beard | ریش | Mio zio ha la barba. |
-| 🙂 **simpatico / simpatica** | nice / likable | دوست‌داشتنی | Mio padre è simpatico. |
-| 👪 **numeroso / numerosa** | numerous / large | پرجمعیت | È una famiglia numerosa. |
-| 📐 **grande** | big / older | بزرگ / بزرگ‌تر | Luca è più grande di me. |
-| 📐 **piccolo / piccola** | small / younger | کوچک / کوچک‌تر | Sara è la più piccola. |
-| ⬆️ **più ... di** | more ... than | بیشتر از | È più alto di me. |
-| ⬇️ **meno ... di** | less ... than | کمتر از | È meno giovane di lui. |
-| 🏆 **il più / la più** | the most | بیشترین / ترین | È la più giovane. |
-| 🤔 **secondo te** | in your opinion | به نظر تو | Secondo te è normale? |
-| 💭 **ritenere** | to consider/believe | معتقد بودن | Ritengo che sia importante. |
-| 🎯 **probabile** | likely / probable | محتمل | È probabile. |
-| 🔄 **di solito** | usually | معمولاً | Di solito vedo la famiglia. |
-| 🔄 **generalmente** | generally | معمولاً | Generalmente lavoro di mattina. |
-| ➗ **quasi** | almost | تقریباً | Quasi tutti sono qui. |
-| ✅ **già** | already | قبلاً / دیگر | È già sposato. |
-| 🗺️ **lontano** | far | دور | Abitano lontano. |
-| 📍 **vicino** | near | نزدیک | Abitano vicino a noi. |
+| 🧑 **giovane** | young | Adjective M/F sg giovane, M/F pl giovani | Mia cugina è giovane. |
+| 👴 **anziano / anziana** | elderly | Adjective M sg anziano, F sg anziana, M pl anziani, F pl anziane | Il nonno è anziano. |
+| 📏 **alto / alta** | tall | Adjective M sg alto, F sg alta, M pl alti, F pl alte | Mia sorella è alta. |
+| 📏 **basso / bassa** | short (height) | Adjective M sg basso, F sg bassa, M pl bassi, F pl basse | Mio fratello è basso. |
+| 💇 **biondo / bionda** | blond | Adjective M sg biondo, F sg bionda, M pl biondi, F pl bionde | È biondo e ha gli occhi azzurri. |
+| 🧔 **barba** | beard | la barba → le barbe (F) | Mio zio ha la barba. |
+| 🙂 **simpatico / simpatica** | nice / likable | Adjective M sg simpatico, F sg simpatica, M pl simpatici, F pl simpatice | Mio padre è simpatico. |
+| 👪 **numeroso / numerosa** | numerous / large | Adjective M sg numeroso, F sg numerosa, M pl numerosi, F pl numerose | È una famiglia numerosa. |
+| 📐 **grande** | big / older | Adjective M/F sg grande, M/F pl grandi | Luca è più grande di me. |
+| 📐 **piccolo / piccola** | small / younger | Adjective M sg piccolo, F sg piccola, M pl piccoli, F pl piccole | Sara è la più piccola. |
+| ⬆️ **più ... di** | more ... than | Fixed expression / function word: learn in context (no noun article) | È più alto di me. |
+| ⬇️ **meno ... di** | less ... than | Fixed expression / function word: learn in context (no noun article) | È meno giovane di lui. |
+| 🏆 **il più / la più** | the most | Relative superlative: il più M sg, la più F sg; i/gli/le plurals | È la più giovane. |
+| 🤔 **secondo te** | in your opinion | Fixed expression / function word: learn in context (no noun article) | Secondo te è normale? |
+| 💭 **ritenere** | to consider/believe | Presente (io · tu · lui/lei · noi · voi · loro): riteno · riteni · ritene · riteniamo · ritenete · ritenono; passato prossimo: avere + ritenuto | Ritengo che sia importante. |
+| 🎯 **probabile** | likely / probable | Adjective M/F sg probabile, M/F pl probabili | È probabile. |
+| 🔄 **di solito** | usually | Fixed expression / function word: learn in context (no noun article) | Di solito vedo la famiglia. |
+| 🔄 **generalmente** | generally | il generalmente → i generalmenti (M) | Generalmente lavoro di mattina. |
+| ➗ **quasi** | almost | Fixed expression / function word: learn in context (no noun article) | Quasi tutti sono qui. |
+| ✅ **già** | already | Fixed or invariable expression: no noun article | È già sposato. |
+| 🗺️ **lontano** | far | Fixed or invariable expression: no noun article | Abitano lontano. |
+| 📍 **vicino** | near | Fixed or invariable expression: no noun article | Abitano vicino a noi. |
 
 ## Celebrations, gestures and study words
 
-| Foto / visual · Italiano | English | فارسی | Original Italian sentence |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original Italian sentence |
 |---|---|---|---|
-| 🎁 **regalo** | gift | هدیه | Porto un regalo alle nozze. |
-| 📃 **lista di nozze** | wedding gift registry | فهرست هدایای عروسی | Hanno una lista di nozze. |
-| ✈️ **viaggio di nozze** | honeymoon | ماه‌عسل | Fanno un viaggio di nozze. |
-| 🍀 **buona fortuna** | good luck | موفق باشی | Buona fortuna per domani! |
-| 🤌 **gesto** | gesture | اشاره / حرکت دست | Questo gesto significa qualcosa. |
-| 🤌 **gesticolare** | to gesture | با دست اشاره کردن | Gesticola quando parla. |
-| 🌍 **cultura** | culture | فرهنگ | La cultura è diversa. |
-| 🔁 **abitudine** | habit / custom | عادت | È un'abitudine di famiglia. |
-| 👥 **parentela allargata** | extended family | خانواده گسترده | Conosco la parentela allargata. |
-| 🎤 **intervista** | interview | مصاحبه | Faccio un'intervista. |
-| 📝 **descrivere** | to describe | توصیف کردن | Descrivo mia sorella. |
-| ✏️ **disegnare** | to draw | کشیدن | Disegno una famiglia inventata. |
-| ⚖️ **confrontare** | to compare | مقایسه کردن | Confronto due famiglie. |
-| ☑️ **scegliere** | to choose | انتخاب کردن | Scelgo una risposta. |
-| 📋 **bilancio** | self-assessment | ارزیابی | Completo il bilancio. |
-| 🛠️ **progetto** | project | پروژه | Prepariamo un progetto. |
-| 🎥 **filmino** | short video | ویدئوی کوتاه | Registriamo un filmino inventato. |
-| 🎬 **scena** | scene | صحنه | Prepariamo una scena. |
-| 🎬 **regista** | director | کارگردان | La regista organizza il video. |
-| 🎞️ **montaggio** | editing | تدوین | Faccio il montaggio del video. |
-| ⏳ **ci vuole** | it takes / is needed (sing.) | لازم است | Ci vuole tempo. |
-| ⏳ **ci vogliono** | it takes / are needed (plural) | لازم هستند | Ci vogliono due ore. |
+| 🎁 **regalo** | gift | il regalo → i regali (M) | Porto un regalo alle nozze. |
+| 📃 **lista di nozze** | wedding gift registry | la lista di nozze → le liste di nozze | Hanno una lista di nozze. |
+| ✈️ **viaggio di nozze** | honeymoon | il viaggio di nozze → i viaggi di nozze | Fanno un viaggio di nozze. |
+| 🍀 **buona fortuna** | good luck | Fixed expression / function word: learn in context (no noun article) | Buona fortuna per domani! |
+| 🤌 **gesto** | gesture | il gesto → i gesti (M) | Questo gesto significa qualcosa. |
+| 🤌 **gesticolare** | to gesture | Presente (io · tu · lui/lei · noi · voi · loro): gesticolo · gesticoli · gesticola · gesticoliamo · gesticolate · gesticolano; passato prossimo: avere + gesticolato | Gesticola quando parla. |
+| 🌍 **cultura** | culture | la cultura → le culture (F) | La cultura è diversa. |
+| 🔁 **abitudine** | habit / custom | l'abitudine → le abitudini (F) | È un'abitudine di famiglia. |
+| 👥 **parentela allargata** | extended family | la parentela allargata → le parentele allargate | Conosco la parentela allargata. |
+| 🎤 **intervista** | interview | l'intervista → le interviste (F) | Faccio un'intervista. |
+| 📝 **descrivere** | to describe | Presente (io · tu · lui/lei · noi · voi · loro): descrivo · descrivi · descrive · descriviamo · descrivete · descrivono; passato prossimo: avere + descrivuto | Descrivo mia sorella. |
+| ✏️ **disegnare** | to draw | Presente (io · tu · lui/lei · noi · voi · loro): disegno · disegni · disegna · disegniamo · disegnate · disegnano; passato prossimo: avere + disegnato | Disegno una famiglia inventata. |
+| ⚖️ **confrontare** | to compare | Presente (io · tu · lui/lei · noi · voi · loro): confronto · confronti · confronta · confrontiamo · confrontate · confrontano; passato prossimo: avere + confrontato | Confronto due famiglie. |
+| ☑️ **scegliere** | to choose | Presente (io · tu · lui/lei · noi · voi · loro): scelgo · scegli · sceglie · scegliamo · scegliete · scelgono; passato prossimo: avere + scelto | Scelgo una risposta. |
+| 📋 **bilancio** | self-assessment | il bilancio → i bilanci (M) | Completo il bilancio. |
+| 🛠️ **progetto** | project | il progetto → i progetti (M) | Prepariamo un progetto. |
+| 🎥 **filmino** | short video | il filmino → i filmini (M) | Registriamo un filmino inventato. |
+| 🎬 **scena** | scene | la scena → le scene (F) | Prepariamo una scena. |
+| 🎬 **regista** | director | il/la regista → i registi / le registe | La regista organizza il video. |
+| 🎞️ **montaggio** | editing | il montaggio → i montaggi (M) | Faccio il montaggio del video. |
+| ⏳ **ci vuole** | it takes / is needed (sing.) | volerci: ci vuole + sg / ci vogliono + pl | Ci vuole tempo. |
+| ⏳ **ci vogliono** | it takes / are needed (plural) | volerci: ci vuole + sg / ci vogliono + pl | Ci vogliono due ore. |
 
 ## Picture lab — actual photographs and diagrams from the book
 

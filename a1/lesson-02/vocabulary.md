@@ -1,10 +1,12 @@
 # Lezione 2 — Illustrated vocabulary and practice
 
+> **Grammar-first guide:** For nouns learn definite article, singular and plural (e.g. **il libro → i libri**, **la casa → le case**, **lo studente → gli studenti**). M = masculine, F = feminine. Adjectives show masculine/feminine singular and plural. Verb **presente** forms are ordered **io, tu, lui/lei/Lei, noi, voi, loro**. Reflexive verbs include **mi/ti/si/ci/vi/si**; later lessons include the **passato prossimo** auxiliary and past participle. Fixed expressions do not need articles. Consult [grammar.md](grammar.md) for fuller explanations.
+
 > **Visual key:** For a concrete word with a suitable verified Commons photo, the table shows a **small real photograph**. For abstract words or concepts without a clear matched photo, it shows an **emoji as a fallback**. A photo illustrates the word, not a fictional person or an Italian grammar rule. Photos may be repeated for closely related terms. Always check the Italian wording and example sentence; [photo credits and licenses](../PHOTO_CREDITS.md).
 
 [← Lesson & conversations](lesson.md) · [Grammar](grammar.md) · **Vocabulary** · [Exercises →](exercise.md)
 
-> **Source:** `Nuovo Espresso 1 Glossario.pdf`, **Lezione 2**, PDF pp. **7–17** (page boundaries overlap with neighboring chapters). The Italian terms below are a **selected expanded learning set** rather than a transcription of every glossary line. The English glosses and practice sentences are original; Persian glosses are brief study aids. Main-book references: **pp. 17–32**.
+> **Source:** `Nuovo Espresso 1 Glossario.pdf`, **Lezione 2**, PDF pp. **7–17** (page boundaries overlap with neighboring chapters). The Italian terms below are a **selected expanded learning set** rather than a transcription of every glossary line. The English glosses and practice sentences are original; Italian grammar forms are provided as study aids. Main-book references: **pp. 17–32**.
 
 ## Original book image memory cards
 
@@ -32,124 +34,124 @@ Learn **one themed group** at a time. Read the model sentences, cover the meanin
 
 ## 1. Social greetings & feelings
 
-| Foto / visual · Italian | English | فارسی | Original example |
+| Foto / visual · Italian | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **come va?** | how's it going? | اوضاع چطوره؟ | Ciao, come va oggi? |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **come stai?** | how are you? (informal) | حالت چطوره؟ | Come stai, Paola? |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **come sta?** | how are you? (formal) | حالتون چطوره؟ | Buongiorno, come sta? |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Smiling%20woman%20(Unsplash).jpg?width=120" width="54" alt="Photo of smiling person"> **bene** | well | خوب | Sto bene, grazie. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Smiling%20woman%20(Unsplash).jpg?width=120" width="54" alt="Photo of smiling person"> **benissimo** | very well | خیلی خوب | Benissimo, grazie! |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Young%20man%20experiencing%20immense%20sadness.jpg?width=120" width="54" alt="Photo of sad expression"> **male** | badly | بد | Oggi sto male. |
-| 🙂 non c'è male | not bad | بد نیست | Non c'è male, grazie. |
-| 📅 oggi | today | امروز | Oggi lavoro. |
-| 😔 mi dispiace | I'm sorry | متأسفم | Oh, mi dispiace! |
-| 🤝 molto lieto / lieta | very pleased (to meet you) | از آشنایی خوشحالم | Molto lieta, signora. |
-| 💬 grazie | thanks | مرسی | Bene, grazie. |
-| 😔 purtroppo | unfortunately | متأسفانه | Purtroppo oggi lavoro. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **come va?** | how's it going? | andare: va = 3rd sg | Ciao, come va oggi? |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **come stai?** | how are you? (informal) | stare: stai = tu | Come stai, Paola? |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **come sta?** | how are you? (formal) | stare: sta = Lei | Buongiorno, come sta? |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Smiling%20woman%20(Unsplash).jpg?width=120" width="54" alt="Photo of smiling person"> **bene** | well | Fixed or invariable expression: no noun article | Sto bene, grazie. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Smiling%20woman%20(Unsplash).jpg?width=120" width="54" alt="Photo of smiling person"> **benissimo** | very well | il benissimo → i benissimi (M) | Benissimo, grazie! |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Young%20man%20experiencing%20immense%20sadness.jpg?width=120" width="54" alt="Photo of sad expression"> **male** | badly | Fixed or invariable expression: no noun article | Oggi sto male. |
+| 🙂 non c'è male | not bad | Fixed expression / function word: learn in context (no noun article) | Non c'è male, grazie. |
+| 📅 oggi | today | Fixed or invariable expression: no noun article | Oggi lavoro. |
+| 😔 mi dispiace | I'm sorry | dispiacere: mi dispiace sg / mi dispiacciono pl | Oh, mi dispiace! |
+| 🤝 molto lieto / lieta | very pleased (to meet you) | la molto lieto / lieta → le molto lieto / liete (F) | Molto lieta, signora. |
+| 💬 grazie | thanks | Fixed expression / function word: learn in context (no noun article) | Bene, grazie. |
+| 😔 purtroppo | unfortunately | il purtroppo → i purtroppi (M) | Purtroppo oggi lavoro. |
 
 ## 2. Introducing people
 
-| Foto / visual · Italian | English | فارسی | Original example |
+| Foto / visual · Italian | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| 🙋 questo | this (masculine) | این (مذکر) | Questo è Marco. |
-| 🙋 questa | this (feminine) | این (مؤنث) | Questa è Sara. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **un amico** | a male friend | یک دوست (مذکر) | È un mio amico. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **un'amica** | a female friend | یک دوست (مؤنث) | È una mia amica. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **presentazione** | introduction | معرفی | Faccio una presentazione. |
-| 🙋 personaggio | character | شخصیت | Il personaggio si chiama Leo. |
-| 🔀 invece | instead / whereas | در عوض | Io parlo inglese; lei invece parla francese. |
-| 🧑‍💻 sapere | to know | دانستن | Sai parlare italiano? |
-| 💬 sì / no | yes / no | بله / نه | Sì, grazie. No, grazie. |
-| 🎉 festa | party | مهمانی | Vado a una festa. |
-| 📚 libreria | bookshop | کتابفروشی | Lavoro in una libreria. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **conoscente** | acquaintance | آشنا | È un mio conoscente. |
+| 🙋 questo | this (masculine) | Demonstrative: questo M sg, questa F sg, questi M pl, queste F pl | Questo è Marco. |
+| 🙋 questa | this (feminine) | Demonstrative: questo M sg, questa F sg, questi M pl, queste F pl | Questa è Sara. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **un amico** | a male friend | l'amico → gli amici (M) | È un mio amico. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **un'amica** | a female friend | l'amica → le amiche (F) | È una mia amica. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **presentazione** | introduction | la presentazione → le presentazioni (F) | Faccio una presentazione. |
+| 🙋 personaggio | character | il personaggio → i personaggi (M) | Il personaggio si chiama Leo. |
+| 🔀 invece | instead / whereas | Fixed expression / function word: learn in context (no noun article) | Io parlo inglese; lei invece parla francese. |
+| 🧑‍💻 sapere | to know | Presente (io · tu · lui/lei · noi · voi · loro): so · sai · sa · sappiamo · sapete · sanno | Sai parlare italiano? |
+| 💬 sì / no | yes / no | Fixed expression / function word: learn in context (no noun article) | Sì, grazie. No, grazie. |
+| 🎉 festa | party | la festa → le feste (F) | Vado a una festa. |
+| 📚 libreria | bookshop | la libreria → le librerie (F) | Lavoro in una libreria. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **conoscente** | acquaintance | il conoscente → i conoscenti (M) | È un mio conoscente. |
 
 ## 3. Languages & communication
 
-| Foto / visual · Italian | English | فارسی | Original example |
+| Foto / visual · Italian | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| 💬 parlare | to speak | حرف زدن | Parlo italiano. |
-| 💬 lingua | language | زبان | Che lingue parli? |
-| 🌍 l'italiano | Italian language | ایتالیایی | Parlo l'italiano. |
-| 🌍 l'inglese | English language | انگلیسی | Parlo inglese. |
-| 🌍 il francese | French language | فرانسوی | Parla francese. |
-| 🌍 lo spagnolo | Spanish language | اسپانیایی | Parlo lo spagnolo. |
-| 🌍 il tedesco | German language | آلمانی | Parla tedesco. |
-| 🌍 il portoghese | Portuguese language | پرتغالی | Parla portoghese. |
-| 🌍 il russo | Russian language | روسی | Non parlo russo. |
-| 🌍 il greco | Greek language | یونانی | Parli greco? |
-| 🌍 l'olandese | Dutch language | هلندی | Studio olandese. |
-| 🤏 un po' | a little | یه کم | Parlo un po' di italiano. |
-| 💬 molto bene | very well | خیلی خوب | Parla molto bene. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **conoscere** | to know / to be familiar with | شناختن / بلد بودن | Conosco questa lingua. |
+| 💬 parlare | to speak | Presente (io · tu · lui/lei · noi · voi · loro): parlo · parli · parla · parliamo · parlate · parlano | Parlo italiano. |
+| 💬 lingua | language | la lingua → le lingue (F) | Che lingue parli? |
+| 🌍 l'italiano | Italian language | l'italiano → gli italiani (M) | Parlo l'italiano. |
+| 🌍 l'inglese | English language | l'inglese → gli inglesi (M) | Parlo inglese. |
+| 🌍 il francese | French language | il francese → i francesi (M) | Parla francese. |
+| 🌍 lo spagnolo | Spanish language | lo spagnolo → gli spagnoli (M) | Parlo lo spagnolo. |
+| 🌍 il tedesco | German language | il tedesco → i tedeschi (M) | Parla tedesco. |
+| 🌍 il portoghese | Portuguese language | il portoghese → i portoghesi (M) | Parla portoghese. |
+| 🌍 il russo | Russian language | il russo → i russi (M) | Non parlo russo. |
+| 🌍 il greco | Greek language | il greco → i greci (M) | Parli greco? |
+| 🌍 l'olandese | Dutch language | l'olandese → gli olandesi (M) | Studio olandese. |
+| 🤏 un po' | a little | il po' → i po' (M) | Parlo un po' di italiano. |
+| 💬 molto bene | very well | il molto bene → i molto beni (M) | Parla molto bene. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **conoscere** | to know / to be familiar with | Presente (io · tu · lui/lei · noi · voi · loro): conosco · conosci · conosce · conosciamo · conoscete · conoscono | Conosco questa lingua. |
 
 ## 4. Work, professions & workplaces
 
-| Foto / visual · Italian | English | فارسی | Original example |
+| Foto / visual · Italian | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| 🧑‍💻 lavoro | work / job | کار | Che lavoro fai? |
-| 🧑‍💻 fare | to do / make | انجام دادن | Faccio il cuoco. |
-| 🧑‍💻 lavorare | to work | کار کردن | Lavoro in un ufficio. |
-| ⚖️ avvocato / avvocata | lawyer | وکیل | È avvocata. |
-| 📰 giornalista | journalist | خبرنگار | Fa la giornalista. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Inside%20drugstore.jpg?width=120" width="54" alt="Photo of pharmacy and staff"> **farmacista** | pharmacist | داروساز | Lavora in farmacia. |
-| 🛒 commesso / commessa | shop assistant | فروشنده | La commessa lavora in negozio. |
-| 🩺 infermiere / infermiera | nurse | پرستار | Fa l'infermiera. |
-| 🏭 operaio / operaia | factory worker | کارگر | Lavora in fabbrica. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chef%20cooking.jpg?width=120" width="54" alt="Photo of cook at work"> **cuoco / cuoca** | cook / chef | آشپز | Sono cuoca. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20teacher%20in%20class.jpg?width=120" width="54" alt="Photo of teacher in classroom"> **insegnante** | teacher | معلم | Lavora in una scuola. |
-| 🧑‍💻 segretaria | secretary | منشی | Faccio la segretaria. |
-| 🧑‍💻 impiegato / impiegata | office employee | کارمند | Sono impiegata. |
-| 🏗️ architetto / architetta | architect | معمار | È architetto. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Doctor%20examines%20patient%20with%20stethoscope.jpg?width=120" width="54" alt="Photo of doctor at work"> **medico / medica** | doctor | پزشک | Faccio il medico. |
-| 🏭 fabbrica | factory | کارخانه | Lavora in una fabbrica. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Inside%20drugstore.jpg?width=120" width="54" alt="Photo of pharmacy and staff"> **farmacia** | pharmacy | داروخانه | Lavoro in farmacia. |
-| 🏪 negozio | shop | مغازه | Lavora in un negozio. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Restaurant%20interior%20with%20empty%20tables%20prepared%20for%20guests.jpg?width=120" width="54" alt="Photo of restaurant interior"> **ristorante** | restaurant | رستوران | Lavorano in un ristorante. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hospital%20building%20A.jpg?width=120" width="54" alt="Photo of hospital"> **ospedale** | hospital | بیمارستان | Lavora in ospedale. |
-| 🧑‍💻 ufficio | office | دفتر | Sono in ufficio. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/School%20Classroom%20With%20Equipment%20-%20Creative%20Commons%20Attribution%20Only.jpg?width=120" width="54" alt="Photo of classroom"> **scuola** | school | مدرسه | Lavora a scuola. |
-| 🧑‍💻 posto di lavoro | workplace | محل کار | Qual è il tuo posto di lavoro? |
+| 🧑‍💻 lavoro | work / job | il lavoro → i lavori (M) | Che lavoro fai? |
+| 🧑‍💻 fare | to do / make | Presente (io · tu · lui/lei · noi · voi · loro): faccio · fai · fa · facciamo · fate · fanno | Faccio il cuoco. |
+| 🧑‍💻 lavorare | to work | Presente (io · tu · lui/lei · noi · voi · loro): lavoro · lavori · lavora · lavoriamo · lavorate · lavorano | Lavoro in un ufficio. |
+| ⚖️ avvocato / avvocata | lawyer | l'avvocato / avvocata → le avvocato / avvocate (F) | È avvocata. |
+| 📰 giornalista | journalist | il/la giornalista → i giornalisti / le giornaliste | Fa la giornalista. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Inside%20drugstore.jpg?width=120" width="54" alt="Photo of pharmacy and staff"> **farmacista** | pharmacist | il/la farmacista → i farmacisti / le farmaciste | Lavora in farmacia. |
+| 🛒 commesso / commessa | shop assistant | la commesso / commessa → le commesso / commesse (F) | La commessa lavora in negozio. |
+| 🩺 infermiere / infermiera | nurse | Presente (io · tu · lui/lei · noi · voi · loro): infermio · infermii · infermie · infermiiamo · infermiete · infermiono | Fa l'infermiera. |
+| 🏭 operaio / operaia | factory worker | l'operaio / operaia → le operaio / operaie (F) | Lavora in fabbrica. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chef%20cooking.jpg?width=120" width="54" alt="Photo of cook at work"> **cuoco / cuoca** | cook / chef | la cuoco / cuoca → le cuoco / cuoche (F) | Sono cuoca. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20teacher%20in%20class.jpg?width=120" width="54" alt="Photo of teacher in classroom"> **insegnante** | teacher | l'insegnante (M/F) → gli/le insegnanti | Lavora in una scuola. |
+| 🧑‍💻 segretaria | secretary | la segretaria → le segretarie (F) | Faccio la segretaria. |
+| 🧑‍💻 impiegato / impiegata | office employee | l'impiegato / impiegata → le impiegato / impiegate (F) | Sono impiegata. |
+| 🏗️ architetto / architetta | architect | l'architetto / architetta → le architetto / architette (F) | È architetto. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Doctor%20examines%20patient%20with%20stethoscope.jpg?width=120" width="54" alt="Photo of doctor at work"> **medico / medica** | doctor | la medico / medica → le medico / mediche (F) | Faccio il medico. |
+| 🏭 fabbrica | factory | la fabbrica → le fabbriche (F) | Lavora in una fabbrica. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Inside%20drugstore.jpg?width=120" width="54" alt="Photo of pharmacy and staff"> **farmacia** | pharmacy | la farmacia → le farmacie (F) | Lavoro in farmacia. |
+| 🏪 negozio | shop | il negozio → i negozi (M) | Lavora in un negozio. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Restaurant%20interior%20with%20empty%20tables%20prepared%20for%20guests.jpg?width=120" width="54" alt="Photo of restaurant interior"> **ristorante** | restaurant | il ristorante → i ristoranti (M) | Lavorano in un ristorante. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hospital%20building%20A.jpg?width=120" width="54" alt="Photo of hospital"> **ospedale** | hospital | l'ospedale → gli ospedali (M) | Lavora in ospedale. |
+| 🧑‍💻 ufficio | office | l'ufficio → gli uffici (M) | Sono in ufficio. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/School%20Classroom%20With%20Equipment%20-%20Creative%20Commons%20Attribution%20Only.jpg?width=120" width="54" alt="Photo of classroom"> **scuola** | school | la scuola → le scuole (F) | Lavora a scuola. |
+| 🧑‍💻 posto di lavoro | workplace | il posto di lavoro → i posti di lavoro | Qual è il tuo posto di lavoro? |
 
 ## 5. Cities, living and social posts
 
-| Foto / visual · Italian | English | فارسی | Original example |
+| Foto / visual · Italian | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| 🏠 abitare | to live (reside) | زندگی کردن | Abito a Milano. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Reading.jpg?width=120" width="54" alt="Photo of reading"> **studiare** | to study | درس خواندن | Studio italiano. |
-| 📍 qui | here | اینجا | Abito qui. |
-| 🔎 cercare | to look for | جستجو کردن | Cerco una stanza. |
-| 🎁 offrire | to offer | پیشنهاد کردن | Offro una stanza. |
-| 📄 bacheca | noticeboard / social feed | تابلو اعلانات | Leggo una bacheca online. |
-| 🏠 stanza | room | اتاق | Cerco una stanza. |
-| 🪴 libero / libera | free / available | آزاد / خالی | La stanza è libera. |
-| 🔀 in cambio di | in exchange for | در ازای | In cambio offro conversazione. |
-| 📍 vicino | near | نزدیک | Abito vicino al centro. |
-| 🫂 famiglia | family | خانواده | La famiglia vive a Roma. |
-| 🔎 bisogno | need | نیاز | Ho bisogno di aiuto. |
-| 💬 condividere | to share | به اشتراک گذاشتن | Condivido una notizia. |
-| 💬 commentare | to comment | نظر دادن | Commento il post. |
-| 📱 seguire | to follow | دنبال کردن | Seguo la pagina. |
-| 📍 zona | area / district | منطقه | Cerco una stanza in questa zona. |
+| 🏠 abitare | to live (reside) | Presente (io · tu · lui/lei · noi · voi · loro): abito · abiti · abita · abitiamo · abitate · abitano | Abito a Milano. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Reading.jpg?width=120" width="54" alt="Photo of reading"> **studiare** | to study | Presente (io · tu · lui/lei · noi · voi · loro): studio · studii · studia · studiiamo · studiate · studiano | Studio italiano. |
+| 📍 qui | here | Fixed or invariable expression: no noun article | Abito qui. |
+| 🔎 cercare | to look for | Presente (io · tu · lui/lei · noi · voi · loro): cerco · cerchi · cerca · cerchiamo · cercate · cercano | Cerco una stanza. |
+| 🎁 offrire | to offer | Presente (io · tu · lui/lei · noi · voi · loro): offro · offri · offre · offriamo · offrite · offrono | Offro una stanza. |
+| 📄 bacheca | noticeboard / social feed | la bacheca → le bacheche (F) | Leggo una bacheca online. |
+| 🏠 stanza | room | la stanza → le stanze (F) | Cerco una stanza. |
+| 🪴 libero / libera | free / available | Adjective M sg libero, F sg libera, M pl liberi, F pl libere | La stanza è libera. |
+| 🔀 in cambio di | in exchange for | Fixed expression / function word: learn in context (no noun article) | In cambio offro conversazione. |
+| 📍 vicino | near | Fixed or invariable expression: no noun article | Abito vicino al centro. |
+| 🫂 famiglia | family | la famiglia → le famiglie (F) | La famiglia vive a Roma. |
+| 🔎 bisogno | need | il bisogno → i bisogni (M) | Ho bisogno di aiuto. |
+| 💬 condividere | to share | Presente (io · tu · lui/lei · noi · voi · loro): condivido · condividi · condivide · condividiamo · condividete · condividono | Condivido una notizia. |
+| 💬 commentare | to comment | Presente (io · tu · lui/lei · noi · voi · loro): commento · commenti · commenta · commentiamo · commentate · commentano | Commento il post. |
+| 📱 seguire | to follow | Presente (io · tu · lui/lei · noi · voi · loro): seguo · segui · segue · seguiamo · seguite · seguono | Seguo la pagina. |
+| 📍 zona | area / district | la zona → le zone (F) | Cerco una stanza in questa zona. |
 
 ## 6. Numbers, age and study terms
 
-| Foto / visual · Italian | English | فارسی | Original example |
+| Foto / visual · Italian | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| ❓ quanti anni hai? | how old are you? | چند سالته؟ | Quanti anni hai? |
-| 🎂 anno / anni | year / years | سال | Ho ventitré anni. |
-| 🎂 età | age | سن | Qual è la sua età? |
-| 🔢 di più | more / higher | بیشتر | No, di più! |
-| 🔢 di meno | less / lower | کمتر | No, di meno! |
-| 🔢 indovinare | to guess | حدس زدن | Prova a indovinare. |
-| 🔢 numero | number | عدد | Che numero è? |
-| 💬 intervistare | to interview | مصاحبه کردن | Intervisto un compagno. |
-| 🧩 vero / falso | true / false | درست / غلط | La risposta è vera o falsa? |
-| 🔤 maschile | masculine | مذکر | Questo è maschile. |
-| 🔤 femminile | feminine | مؤنث | Questa è femminile. |
-| 🔤 singolare | singular | مفرد | La parola è singolare. |
-| 🔤 negazione | negation | منفی سازی | Non è la negazione. |
-| 💬 interrogativo | question word | پرسشی | Chi è un interrogativo. |
+| ❓ quanti anni hai? | how old are you? | Fixed expression / function word: learn in context (no noun article) | Quanti anni hai? |
+| 🎂 anno / anni | year / years | Fixed or invariable expression: no noun article | Ho ventitré anni. |
+| 🎂 età | age | l'età → le età (F; invariable) | Qual è la sua età? |
+| 🔢 di più | more / higher | Fixed expression / function word: learn in context (no noun article) | No, di più! |
+| 🔢 di meno | less / lower | Fixed expression / function word: learn in context (no noun article) | No, di meno! |
+| 🔢 indovinare | to guess | Presente (io · tu · lui/lei · noi · voi · loro): indovino · indovini · indovina · indoviniamo · indovinate · indovinano | Prova a indovinare. |
+| 🔢 numero | number | il numero → i numeri (M) | Che numero è? |
+| 💬 intervistare | to interview | Presente (io · tu · lui/lei · noi · voi · loro): intervisto · intervisti · intervista · intervistiamo · intervistate · intervistano | Intervisto un compagno. |
+| 🧩 vero / falso | true / false | Adjective M sg vero, F sg vera, M pl veri, F pl vere | La risposta è vera o falsa? |
+| 🔤 maschile | masculine | Adjective M/F sg maschile, M/F pl maschili | Questo è maschile. |
+| 🔤 femminile | feminine | Adjective M/F sg femminile, M/F pl femminili | Questa è femminile. |
+| 🔤 singolare | singular | Presente (io · tu · lui/lei · noi · voi · loro): singolo · singoli · singola · singoliamo · singolate · singolano | La parola è singolare. |
+| 🔤 negazione | negation | la negazione → le negazioni (F) | Non è la negazione. |
+| 💬 interrogativo | question word | l'interrogativo → gli interrogativi (M) | Chi è un interrogativo. |
 
 
 ## Picture-based profession quiz

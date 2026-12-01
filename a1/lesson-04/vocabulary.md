@@ -1,10 +1,12 @@
 # Lezione 4 — Vocabulary, pictures, memory and speaking
 
+> **Grammar-first guide:** For nouns learn definite article, singular and plural (e.g. **il libro → i libri**, **la casa → le case**, **lo studente → gli studenti**). M = masculine, F = feminine. Adjectives show masculine/feminine singular and plural. Verb **presente** forms are ordered **io, tu, lui/lei/Lei, noi, voi, loro**. Reflexive verbs include **mi/ti/si/ci/vi/si**; later lessons include the **passato prossimo** auxiliary and past participle. Fixed expressions do not need articles. Consult [grammar.md](grammar.md) for fuller explanations.
+
 > **Visual key:** For a concrete word with a suitable verified Commons photo, the table shows a **small real photograph**. For abstract words or concepts without a clear matched photo, it shows an **emoji as a fallback**. A photo illustrates the word, not a fictional person or an Italian grammar rule. Photos may be repeated for closely related terms. Always check the Italian wording and example sentence; [photo credits and licenses](../PHOTO_CREDITS.md).
 
 [← Lesson](lesson.md) · [Grammar](grammar.md) · **Vocabulary** · [Exercises](exercise.md)
 
-**Source:** *Nuovo Espresso 1 Glossario* lesson 4, approx. PDF pp. **25–30**, checked alongside main textbook pp. **47–58**. This is a **selected, expanded learning vocabulary** rather than a verbatim reproduction. English and Persian glosses are study aids; the example sentences, picture labels and exercises are original.
+**Source:** *Nuovo Espresso 1 Glossario* lesson 4, approx. PDF pp. **25–30**, checked alongside main textbook pp. **47–58**. This is a **selected, expanded learning vocabulary** rather than a verbatim reproduction. English meanings and Italian grammar forms are study aids; the example sentences, picture labels and exercises are original.
 
 ## Source picture recall — original illustrated book pages
 
@@ -50,94 +52,94 @@ Before reading the tables, look at the **cycling/running photo**, the **reading 
 
 ## 1. Hobbies and leisure
 
-| Foto / visual · Italiano | English | فارسی | Original example |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| 🕒 tempo libero | free time | اوقات فراغت | Nel tempo libero leggo. |
-| 📱 chattare | to chat online | چت کردن | Chatto con gli amici. |
-| 😴 dormire | to sleep | خوابیدن | Dormo otto ore. |
-| 💃 ballare | to dance | رقصیدن | Mi piace ballare. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Running%20and%20cycling.JPG?width=120" width="54" alt="Photo of cycling and running"> **andare in bicicletta** | to cycle | دوچرخه‌سواری کردن | Vado in bicicletta. |
-| 🏋️ fare ginnastica | to exercise | نرمش کردن | Faccio ginnastica. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Running%20and%20cycling.JPG?width=120" width="54" alt="Photo of cycling and running"> **correre** | to run | دویدن | Corro al parco. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Running%20and%20cycling.JPG?width=120" width="54" alt="Photo of cycling and running"> **fare sport** | to do sports | ورزش کردن | Di solito faccio sport. |
-| ⚽ giocare a calcio | to play football | فوتبال بازی کردن | Gioco a calcio. |
-| 🚶 fare una passeggiata | to take a walk | پیاده‌روی کردن | Faccio una passeggiata. |
-| 🛒 fare la spesa | to shop for groceries | خرید کردن | Faccio la spesa. |
-| 🎧 ascoltare musica | to listen to music | موسیقی گوش دادن | Ascolto musica. |
-| 🌱 lavorare in giardino | to garden | باغبانی کردن | Lavoro in giardino. |
-| ⛷️ sciare | to ski | اسکی کردن | In inverno scio. |
-| 🧳 viaggiare | to travel | سفر کردن | Mi piace viaggiare. |
+| 🕒 tempo libero | free time | il tempo libero → i tempi liberi | Nel tempo libero leggo. |
+| 📱 chattare | to chat online | Presente (io · tu · lui/lei · noi · voi · loro): chatto · chatti · chatta · chattiamo · chattate · chattano | Chatto con gli amici. |
+| 😴 dormire | to sleep | Presente (io · tu · lui/lei · noi · voi · loro): dormo · dormi · dorme · dormiamo · dormite · dormono | Dormo otto ore. |
+| 💃 ballare | to dance | Presente (io · tu · lui/lei · noi · voi · loro): ballo · balli · balla · balliamo · ballate · ballano | Mi piace ballare. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Running%20and%20cycling.JPG?width=120" width="54" alt="Photo of cycling and running"> **andare in bicicletta** | to cycle | Presente (io · tu · lui/lei · noi · voi · loro): vado in bicicletta · vai in bicicletta · va in bicicletta · andiamo in bicicletta · andate in bicicletta · vanno in bicicletta | Vado in bicicletta. |
+| 🏋️ fare ginnastica | to exercise | Presente (io · tu · lui/lei · noi · voi · loro): faccio ginnastica · fai ginnastica · fa ginnastica · facciamo ginnastica · fate ginnastica · fanno ginnastica | Faccio ginnastica. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Running%20and%20cycling.JPG?width=120" width="54" alt="Photo of cycling and running"> **correre** | to run | Presente (io · tu · lui/lei · noi · voi · loro): corro · corri · corre · corriamo · correte · corrono | Corro al parco. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Running%20and%20cycling.JPG?width=120" width="54" alt="Photo of cycling and running"> **fare sport** | to do sports | Presente (io · tu · lui/lei · noi · voi · loro): faccio sport · fai sport · fa sport · facciamo sport · fate sport · fanno sport | Di solito faccio sport. |
+| ⚽ giocare a calcio | to play football | Presente (io · tu · lui/lei · noi · voi · loro): gioco a calcio · giochi a calcio · gioca a calcio · giochiamo a calcio · giocate a calcio · giocano a calcio | Gioco a calcio. |
+| 🚶 fare una passeggiata | to take a walk | Presente (io · tu · lui/lei · noi · voi · loro): faccio una passeggiata · fai una passeggiata · fa una passeggiata · facciamo una passeggiata · fate una passeggiata · fanno una passeggiata | Faccio una passeggiata. |
+| 🛒 fare la spesa | to shop for groceries | Presente (io · tu · lui/lei · noi · voi · loro): faccio la spesa · fai la spesa · fa la spesa · facciamo la spesa · fate la spesa · fanno la spesa | Faccio la spesa. |
+| 🎧 ascoltare musica | to listen to music | Presente (io · tu · lui/lei · noi · voi · loro): ascolto musica · ascolti musica · ascolta musica · ascoltiamo musica · ascoltate musica · ascoltano musica | Ascolto musica. |
+| 🌱 lavorare in giardino | to garden | Presente (io · tu · lui/lei · noi · voi · loro): lavoro in giardino · lavori in giardino · lavora in giardino · lavoriamo in giardino · lavorate in giardino · lavorano in giardino | Lavoro in giardino. |
+| ⛷️ sciare | to ski | Presente (io · tu · lui/lei · noi · voi · loro): scio · sci · scia · sciiamo · sciate · sciano | In inverno scio. |
+| 🧳 viaggiare | to travel | Presente (io · tu · lui/lei · noi · voi · loro): viaggio · viaggi · viaggia · viaggiiamo · viaggiate · viaggiano | Mi piace viaggiare. |
 
 ## 2. Frequency and days
 
-| Foto / visual · Italiano | English | فارسی | Original example |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| 🔁 di solito | usually | معمولاً | Di solito esco il sabato. |
-| 🔁 sempre | always | همیشه | Leggo sempre la sera. |
-| 🔁 spesso | often | اغلب | Esco spesso. |
-| 🔁 qualche volta | sometimes | بعضی وقت‌ها | Qualche volta ballo. |
-| 🔁 mai | never / ever | هرگز | Non scio mai. |
-| 🧩 quasi | almost | تقریباً | Quasi sempre studio. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Calendar%20(close-up%2C%20shallow%20depth%20of%20field).jpg?width=120" width="54" alt="Photo of calendar"> **fine settimana** | weekend | آخر هفته | Il fine settimana sono libero. |
-| 📆 lunedì | Monday | دوشنبه | Lunedì lavoro. |
-| 📆 martedì | Tuesday | سه‌شنبه | Martedì studio. |
-| 📆 mercoledì | Wednesday | چهارشنبه | Mercoledì nuoto. |
-| 📆 giovedì | Thursday | پنجشنبه | Giovedì esco. |
-| 📆 venerdì | Friday | جمعه | Venerdì faccio sport. |
-| 📆 sabato | Saturday | شنبه | Sabato gioco a calcio. |
-| 📆 domenica | Sunday | یکشنبه | Domenica riposo. |
+| 🔁 di solito | usually | Fixed expression / function word: learn in context (no noun article) | Di solito esco il sabato. |
+| 🔁 sempre | always | Fixed expression / function word: learn in context (no noun article) | Leggo sempre la sera. |
+| 🔁 spesso | often | Fixed expression / function word: learn in context (no noun article) | Esco spesso. |
+| 🔁 qualche volta | sometimes | Fixed expression / function word: learn in context (no noun article) | Qualche volta ballo. |
+| 🔁 mai | never / ever | Fixed expression / function word: learn in context (no noun article) | Non scio mai. |
+| 🧩 quasi | almost | Fixed expression / function word: learn in context (no noun article) | Quasi sempre studio. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Calendar%20(close-up%2C%20shallow%20depth%20of%20field).jpg?width=120" width="54" alt="Photo of calendar"> **fine settimana** | weekend | il fine settimana → i fine settimana | Il fine settimana sono libero. |
+| 📆 lunedì | Monday | lunedì: M day name, invariable (often used without article) | Lunedì lavoro. |
+| 📆 martedì | Tuesday | martedì: M day name, invariable (often used without article) | Martedì studio. |
+| 📆 mercoledì | Wednesday | mercoledì: M day name, invariable (often used without article) | Mercoledì nuoto. |
+| 📆 giovedì | Thursday | giovedì: M day name, invariable (often used without article) | Giovedì esco. |
+| 📆 venerdì | Friday | venerdì: M day name, invariable (often used without article) | Venerdì faccio sport. |
+| 📆 sabato | Saturday | sabato: M day name, invariable (often used without article) | Sabato gioco a calcio. |
+| 📆 domenica | Sunday | domenica: M day name, invariable (often used without article) | Domenica riposo. |
 
 ## 3. Interests and culture
 
-| Foto / visual · Italiano | English | فارسی | Original example |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Swimming%20Pool.jpg?width=120" width="54" alt="Photo of swimming pool"> **piscina** | swimming pool | استخر | Vado in piscina. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Classical%20Guitar.jpg?width=120" width="54" alt="Photo of guitar"> **chitarra** | guitar | گیتار | Suono la chitarra. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/PianoKeyboard2.jpg?width=120" width="54" alt="Photo of piano keys"> **pianoforte** | piano | پیانو | Suona il pianoforte. |
-| 🎸 basso | bass guitar | گیتار بیس | Suona il basso. |
-| 🎵 canzone | song | آهنگ | Ascolto una canzone. |
-| 🎵 musica classica | classical music | موسیقی کلاسیک | Mi piace la musica classica. |
-| 🎭 opera | opera | اپرا | Non mi piace l'opera. |
-| 📖 fumetto | comic book | کمیک | Leggo un fumetto. |
-| 🛸 fantascienza | science fiction | علمی‌تخیلی | Leggo fantascienza. |
-| 🎬 film gialli | detective films | فیلم‌های جنایی | Mi piacciono i film gialli. |
-| 🎨 arte moderna | modern art | هنر مدرن | Mi piace l'arte moderna. |
-| 🧑‍🦯 turista | tourist | گردشگر | Il turista visita Roma. |
-| 🏛️ museo | museum | موزه | Visito un museo. |
-| 🎨 capolavoro | masterpiece | شاهکار | È un capolavoro. |
-| 🎨 Rinascimento | Renaissance | رنسانس | Studio il Rinascimento. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20Swimming%20Pool.jpg?width=120" width="54" alt="Photo of swimming pool"> **piscina** | swimming pool | la piscina → le piscine (F) | Vado in piscina. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Classical%20Guitar.jpg?width=120" width="54" alt="Photo of guitar"> **chitarra** | guitar | la chitarra → le chitarre (F) | Suono la chitarra. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/PianoKeyboard2.jpg?width=120" width="54" alt="Photo of piano keys"> **pianoforte** | piano | il pianoforte → i pianoforti (M) | Suona il pianoforte. |
+| 🎸 basso | bass guitar | il basso → i bassi (M) | Suona il basso. |
+| 🎵 canzone | song | la canzone → le canzoni (F) | Ascolto una canzone. |
+| 🎵 musica classica | classical music | la musica classica → le musiche classiche | Mi piace la musica classica. |
+| 🎭 opera | opera | l'opera → le opere (F) | Non mi piace l'opera. |
+| 📖 fumetto | comic book | il fumetto → i fumetti (M) | Leggo un fumetto. |
+| 🛸 fantascienza | science fiction | la fantascienza → le fantascienze (F) | Leggo fantascienza. |
+| 🎬 film gialli | detective films | i film gialli (M pl) | Mi piacciono i film gialli. |
+| 🎨 arte moderna | modern art | l'arte moderna → le arti moderne | Mi piace l'arte moderna. |
+| 🧑‍🦯 turista | tourist | il/la turista → i turisti / le turiste | Il turista visita Roma. |
+| 🏛️ museo | museum | il museo → i musei (M) | Visito un museo. |
+| 🎨 capolavoro | masterpiece | il capolavoro → i capolavori (M) | È un capolavoro. |
+| 🎨 Rinascimento | Renaissance | il Rinascimento → i Rinascimenti (M) | Studio il Rinascimento. |
 
 ## 4. Preferences and conversations
 
-| Foto / visual · Italiano | English | فارسی | Original example |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **piacere** | to like | دوست داشتن | Mi piace leggere. |
-| 🙂 mi piace | I like (singular/infinitive) | دوست دارم | Mi piace il cinema. |
-| 🙂 mi piacciono | I like (plural) | دوست دارم | Mi piacciono i libri. |
-| 🙂 anche a me | me too | من هم | Anche a me piace. |
-| 😔 a me no | not me | من نه | A me no. |
-| 🙂 volontieri | gladly | با کمال میل | Volentieri, andiamo. |
-| 😔 odiare | to hate | متنفر بودن | Odio aspettare. |
-| 🔀 invece | whereas / instead | در عوض | Io leggo, lui invece dorme. |
-| 🤔 forse | perhaps | شاید | Forse esco stasera. |
-| 📅 domani sera | tomorrow evening | فردا شب | Usciamo domani sera? |
-| 🚶 uscire | to go out | بیرون رفتن | Esco con gli amici. |
-| 💜 preferire | to prefer | ترجیح دادن | Preferisco ballare. |
-| ❓ perché | why / because | چرا / چون | Perché studi italiano? |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Friends%20Shaking%20Hands.jpg?width=120" width="54" alt="Photo of greeting or meeting"> **piacere** | to like | Presente (io · tu · lui/lei · noi · voi · loro): piaccio · piaci · piace · piacciamo · piacete · piacciono | Mi piace leggere. |
+| 🙂 mi piace | I like (singular/infinitive) | piacere: mi piace + sg noun / infinitive | Mi piace il cinema. |
+| 🙂 mi piacciono | I like (plural) | piacere: mi piacciono + plural noun | Mi piacciono i libri. |
+| 🙂 anche a me | me too | l'anche a me → gli anche a mi (M) | Anche a me piace. |
+| 😔 a me no | not me | Fixed expression / function word: learn in context (no noun article) | A me no. |
+| 🙂 volontieri | gladly | Fixed or invariable expression: no noun article | Volentieri, andiamo. |
+| 😔 odiare | to hate | Presente (io · tu · lui/lei · noi · voi · loro): odio · odii · odia · odiiamo · odiate · odiano | Odio aspettare. |
+| 🔀 invece | whereas / instead | l'invece → gli inveci (M) | Io leggo, lui invece dorme. |
+| 🤔 forse | perhaps | Fixed expression / function word: learn in context (no noun article) | Forse esco stasera. |
+| 📅 domani sera | tomorrow evening | Fixed expression / function word: learn in context (no noun article) | Usciamo domani sera? |
+| 🚶 uscire | to go out | Presente (io · tu · lui/lei · noi · voi · loro): esco · esci · esce · usciamo · uscite · escono | Esco con gli amici. |
+| 💜 preferire | to prefer | Presente (io · tu · lui/lei · noi · voi · loro): preferisco · preferisci · preferisce · preferiamo · preferite · preferiscono | Preferisco ballare. |
+| ❓ perché | why / because | Fixed expression / function word: learn in context (no noun article) | Perché studi italiano? |
 
 ## 5. Time and organization
 
-| Foto / visual · Italiano | English | فارسی | Original example |
+| Foto / visual · Italiano | English | Italian grammar (articles, forms, conjugations) | Original example |
 |---|---|---|---|
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Analog%20Clock.jpg?width=120" width="54" alt="Photo of clock"> **ora** | hour / time | ساعت | Che ora è? |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Analog%20Clock.jpg?width=120" width="54" alt="Photo of clock"> **orologio** | clock / watch | ساعت | Guardo l'orologio. |
-| 🕰️ mezza | half (hour) | نیم | Sono le sei e mezza. |
-| 🕰️ un quarto | quarter | یک ربع | Sono le quattro e un quarto. |
-| 🌙 mezzanotte | midnight | نیمه‌شب | È mezzanotte. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Calendar%20(close-up%2C%20shallow%20depth%20of%20field).jpg?width=120" width="54" alt="Photo of calendar"> **agenda** | diary / planner | دفتر برنامه | Scrivo sull'agenda. |
-| 📅 impegno | commitment | قرار / کار | Ho un impegno oggi. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Analog%20Clock.jpg?width=120" width="54" alt="Photo of clock"> **alle otto** | at eight | ساعت هشت | Ci vediamo alle otto. |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Analog%20Clock.jpg?width=120" width="54" alt="Photo of clock"> **a che ora?** | at what time? | چه ساعتی؟ | A che ora usciamo? |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Analog%20Clock.jpg?width=120" width="54" alt="Photo of clock"> **ora** | hour / time | l'ora → le ore (F) | Che ora è? |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Analog%20Clock.jpg?width=120" width="54" alt="Photo of clock"> **orologio** | clock / watch | l'orologio → gli orologi (M) | Guardo l'orologio. |
+| 🕰️ mezza | half (hour) | Fixed or invariable expression: no noun article | Sono le sei e mezza. |
+| 🕰️ un quarto | quarter | il quarto → i quarti (M) | Sono le quattro e un quarto. |
+| 🌙 mezzanotte | midnight | il mezzanotte → i mezzanotti (M) | È mezzanotte. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Calendar%20(close-up%2C%20shallow%20depth%20of%20field).jpg?width=120" width="54" alt="Photo of calendar"> **agenda** | diary / planner | l'agenda → le agende (F) | Scrivo sull'agenda. |
+| 📅 impegno | commitment | l'impegno → gli impegni (M) | Ho un impegno oggi. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Analog%20Clock.jpg?width=120" width="54" alt="Photo of clock"> **alle otto** | at eight | Fixed expression / function word: learn in context (no noun article) | Ci vediamo alle otto. |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Analog%20Clock.jpg?width=120" width="54" alt="Photo of clock"> **a che ora?** | at what time? | Fixed expression / function word: learn in context (no noun article) | A che ora usciamo? |
 
 
 ## Visual memory prompts — say a sentence, not a translation
